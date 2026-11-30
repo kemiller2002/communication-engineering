@@ -1,0 +1,484 @@
+{
+  "standardVersion": "1.0.0",
+  "repository": "kemiller2002/communication-engineering",
+  "revision": "c5b883d7feb7e7a837e8b85271f7f165ceed9508",
+  "classification": "site-ui",
+  "surfaces": [
+    {
+      "id": "chrome",
+      "path": "/* (shared header on every page)",
+      "kind": "catalog",
+      "status": "fail",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "skip-link",
+          "control": {
+            "role": "link",
+            "name": "Skip to content"
+          },
+          "intent": "Move to #main",
+          "expectedOutcome": "URL hash becomes #main and main is in view",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: skip-link (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: skip-link (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /search/ link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /collections/artifact-type/ link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /research/communication-preflight-prototype-v0-1/ link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /404.html link destinations > chrome/skip-link is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "brand-home",
+          "control": {
+            "role": "link",
+            "name": "Communication Engineering Research"
+          },
+          "intent": "Navigate to /",
+          "expectedOutcome": "URL becomes / and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: brand-home (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: brand-home (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /search/ link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /collections/artifact-type/ link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /research/communication-preflight-prototype-v0-1/ link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /404.html link destinations > chrome/brand-home is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "nav-overview",
+          "control": {
+            "role": "link",
+            "name": "Overview"
+          },
+          "intent": "Navigate to /",
+          "expectedOutcome": "URL becomes / and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-overview (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-overview (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-overview is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /search/ link destinations > chrome/nav-overview is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /collections/artifact-type/ link destinations > chrome/nav-overview is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /research/communication-preflight-prototype-v0-1/ link destinations > chrome/nav-overview is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /404.html link destinations > chrome/nav-overview is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "nav-search",
+          "control": {
+            "role": "link",
+            "name": "Search"
+          },
+          "intent": "Navigate to /search/",
+          "expectedOutcome": "URL becomes /search/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-search (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-search (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-search is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /search/ link destinations > chrome/nav-search is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /collections/artifact-type/ link destinations > chrome/nav-search is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /research/communication-preflight-prototype-v0-1/ link destinations > chrome/nav-search is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /404.html link destinations > chrome/nav-search is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "nav-collections",
+          "control": {
+            "role": "link",
+            "name": "Collections"
+          },
+          "intent": "Navigate to /collections/artifact-type/",
+          "expectedOutcome": "URL becomes /collections/artifact-type/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > chrome: nav-collections (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > chrome: nav-collections (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > chrome/nav-collections is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /search/ link destinations > chrome/nav-collections is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /collections/artifact-type/ link destinations > chrome/nav-collections is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /research/communication-preflight-prototype-v0-1/ link destinations > chrome/nav-collections is valid (tests/ui-conformance/conformance.spec.mjs:153)",
+            "passed: chromium > conformance.spec.mjs > /404.html link destinations > chrome/nav-collections is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "failed: chromium > conformance.spec.mjs > at 320px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "failed: chromium > conformance.spec.mjs > at 390px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "failed: chromium > conformance.spec.mjs > at 768px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "failed: chromium > conformance.spec.mjs > at 768px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > every chrome action on a document page is reachable by keyboard (tests/ui-conformance/conformance.spec.mjs:325)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Templates, styles and the Pagefind search UI belong to research-publisher (@echelon-foundry/research-publisher 0.1.0); this repository cannot repair them locally."
+      ]
+    },
+    {
+      "id": "home",
+      "path": "/",
+      "kind": "catalog",
+      "status": "fail",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "home-search-all",
+          "control": {
+            "role": "link",
+            "name": "Search all research"
+          },
+          "intent": "Navigate to /search/",
+          "expectedOutcome": "URL becomes /search/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-search-all (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-search-all (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-search-all is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "home-browse",
+          "control": {
+            "role": "link",
+            "name": "Browse by collection"
+          },
+          "intent": "Navigate to /collections/artifact-type/",
+          "expectedOutcome": "URL becomes /collections/artifact-type/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-browse (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-browse (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-browse is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "home-artifact-types",
+          "control": {
+            "role": "link",
+            "name": "View artifact types"
+          },
+          "intent": "Navigate to /collections/artifact-type/",
+          "expectedOutcome": "URL becomes /collections/artifact-type/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-artifact-types (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-artifact-types (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-artifact-types is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "home-research-areas",
+          "control": {
+            "role": "link",
+            "name": "View research areas"
+          },
+          "intent": "Navigate to /collections/research-area/",
+          "expectedOutcome": "URL becomes /collections/research-area/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-research-areas (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-research-areas (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-research-areas is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "home-purposes",
+          "control": {
+            "role": "link",
+            "name": "View reader purposes"
+          },
+          "intent": "Navigate to /collections/purpose/",
+          "expectedOutcome": "URL becomes /collections/purpose/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-purposes (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-purposes (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-purposes is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "home-search-index",
+          "control": {
+            "role": "link",
+            "name": "Search the full index"
+          },
+          "intent": "Navigate to /search/",
+          "expectedOutcome": "URL becomes /search/ and the destination's level-one heading is shown",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-search-index (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-search-index (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-search-index is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        },
+        {
+          "id": "home-recent-document",
+          "control": {
+            "role": "link",
+            "name": "/^\\/research\\/[^/]+\\/$/ (href)"
+          },
+          "intent": "Open a recently updated research document",
+          "expectedOutcome": "Every instance has an accessible name and its href resolves (HTTP 200); the first instance is clicked and lands on its destination",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > home: home-recent-document (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > home: home-recent-document (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > / link destinations > home/home-recent-document is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 320px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "failed: chromium > conformance.spec.mjs > at 320px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 390px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "failed: chromium > conformance.spec.mjs > at 390px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 768px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > / renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > / renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > / reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > / has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:125)",
+        "failed: chromium > conformance.spec.mjs > the home page names this research site (tests/ui-conformance/conformance.spec.mjs:139)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Templates, styles and the Pagefind search UI belong to research-publisher (@echelon-foundry/research-publisher 0.1.0); this repository cannot repair them locally."
+      ]
+    },
+    {
+      "id": "search",
+      "path": "/search/",
+      "kind": "catalog",
+      "status": "fail",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "search-submit",
+          "control": {
+            "role": "button",
+            "name": "Search"
+          },
+          "intent": "Run a client-side Pagefind query with the selected filters",
+          "expectedOutcome": "The status line reports the number of results and the result list shows them; a query with no match reports \"0 results\" and lists nothing",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > search > a query reports and lists its results (tests/ui-conformance/conformance.spec.mjs:257)",
+            "passed: chromium > conformance.spec.mjs > search > a query with no match reports zero results and lists nothing (tests/ui-conformance/conformance.spec.mjs:277)",
+            "passed: chromium > conformance.spec.mjs > search > an artifact-type filter narrows the results (tests/ui-conformance/conformance.spec.mjs:296)",
+            "passed: chromium > conformance.spec.mjs > /search/ link destinations > search/search-submit is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ],
+          "resetStrategy": "Reload /search/ (no state persists)"
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /search/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "failed: chromium > conformance.spec.mjs > at 320px with 200% text > /search/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /search/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "failed: chromium > conformance.spec.mjs > at 390px with 200% text > /search/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "failed: chromium > conformance.spec.mjs > at 768px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /search/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /search/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /search/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /search/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /search/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > /search/ has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:125)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Templates, styles and the Pagefind search UI belong to research-publisher (@echelon-foundry/research-publisher 0.1.0); this repository cannot repair them locally.",
+        "Search results come from the Pagefind index built in the same run; relevance and ranking are not assessed."
+      ]
+    },
+    {
+      "id": "collections",
+      "path": "/collections/artifact-type/",
+      "kind": "catalog",
+      "status": "fail",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "collection-value",
+          "control": {
+            "role": "link",
+            "name": "/^\\/collections\\/artifact-type\\/[^/]+\\/$/ (href)"
+          },
+          "intent": "Open the documents of one artifact type",
+          "expectedOutcome": "Every instance has an accessible name and its href resolves (HTTP 200); the first instance is clicked and lands on its destination",
+          "status": "pass",
+          "evidence": [
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 390px > collections: collection-value (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > collections: collection-value (tests/ui-conformance/conformance.spec.mjs:204)",
+            "passed: chromium > conformance.spec.mjs > /collections/artifact-type/ link destinations > collections/collection-value is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        }
+      ],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /collections/artifact-type/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "failed: chromium > conformance.spec.mjs > at 320px with 200% text > /collections/artifact-type/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /collections/artifact-type/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /collections/artifact-type/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /collections/artifact-type/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /collections/artifact-type/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /collections/artifact-type/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /collections/artifact-type/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /collections/artifact-type/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > /collections/artifact-type/ has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:125)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Templates, styles and the Pagefind search UI belong to research-publisher (@echelon-foundry/research-publisher 0.1.0); this repository cannot repair them locally.",
+        "Only the artifact-type facet is exercised; the other seven facets share its template."
+      ]
+    },
+    {
+      "id": "research",
+      "path": "/research/communication-preflight-prototype-v0-1/ (representative research document)",
+      "kind": "catalog",
+      "status": "fail",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [
+        {
+          "id": "research-toc",
+          "control": {
+            "role": "link",
+            "name": "/^#[a-z0-9-]+$/ (href)"
+          },
+          "intent": "Jump to a section from the document's table of contents",
+          "expectedOutcome": "Every instance targets an element with that id; the first instance is clicked, the URL hash changes and the section is in view",
+          "status": "fail",
+          "evidence": [
+            "failed: chromium > conformance.spec.mjs > navigation outcomes at 390px > research: research-toc (tests/ui-conformance/conformance.spec.mjs:204)",
+            "failed: chromium > conformance.spec.mjs > navigation outcomes at 1280px > research: research-toc (tests/ui-conformance/conformance.spec.mjs:204)",
+            "failed: chromium > conformance.spec.mjs > /research/communication-preflight-prototype-v0-1/ link destinations > research/research-toc is valid (tests/ui-conformance/conformance.spec.mjs:153)"
+          ]
+        }
+      ],
+      "evidence": [
+        "failed: chromium > conformance.spec.mjs > at 320px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /research/communication-preflight-prototype-v0-1/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "failed: chromium > conformance.spec.mjs > at 320px with 200% text > /research/communication-preflight-prototype-v0-1/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "failed: chromium > conformance.spec.mjs > at 390px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /research/communication-preflight-prototype-v0-1/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "failed: chromium > conformance.spec.mjs > at 390px with 200% text > /research/communication-preflight-prototype-v0-1/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "failed: chromium > conformance.spec.mjs > at 768px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /research/communication-preflight-prototype-v0-1/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "failed: chromium > conformance.spec.mjs > at 768px with 200% text > /research/communication-preflight-prototype-v0-1/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /research/communication-preflight-prototype-v0-1/ renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /research/communication-preflight-prototype-v0-1/ renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /research/communication-preflight-prototype-v0-1/ reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "failed: chromium > conformance.spec.mjs > /research/communication-preflight-prototype-v0-1/ has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:125)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Templates, styles and the Pagefind search UI belong to research-publisher (@echelon-foundry/research-publisher 0.1.0); this repository cannot repair them locally.",
+        "Only /research/communication-preflight-prototype-v0-1/ is exercised; the other 84 generated research pages share its template and are not individually tested."
+      ]
+    },
+    {
+      "id": "not-found",
+      "path": "/404.html",
+      "kind": "catalog",
+      "status": "fail",
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1280
+      ],
+      "alignmentGroups": [],
+      "actions": [],
+      "evidence": [
+        "passed: chromium > conformance.spec.mjs > at 320px > /404.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 320px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "failed: chromium > conformance.spec.mjs > at 320px with 200% text > /404.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 390px > /404.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 390px with 200% text > /404.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 768px > /404.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 768px with 200% text > /404.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /404.html renders without overflow, with intact navigation labels (tests/ui-conformance/conformance.spec.mjs:69)",
+        "passed: chromium > conformance.spec.mjs > at 1280px > /404.html renders only declared actions (tests/ui-conformance/conformance.spec.mjs:84)",
+        "passed: chromium > conformance.spec.mjs > at 1280px with 200% text > /404.html reflows without overflow (tests/ui-conformance/conformance.spec.mjs:106)",
+        "passed: chromium > conformance.spec.mjs > /404.html has exactly one level-one heading (tests/ui-conformance/conformance.spec.mjs:125)"
+      ],
+      "unknownScope": [
+        "Translated and right-to-left text are not exercised (the site ships English only).",
+        "Long labels beyond the shipped content are not injected.",
+        "Browser page zoom is approximated by the contract widths plus a 200% default text size; WebKit and Firefox are not exercised.",
+        "Templates, styles and the Pagefind search UI belong to research-publisher (@echelon-foundry/research-publisher 0.1.0); this repository cannot repair them locally."
+      ]
+    }
+  ],
+  "exceptions": [],
+  "notes": "Known upstream defects (research-publisher): search-form-overflow-768: ULI-L05/L09: /search/ form (query, three selects, Search) does not wrap at 768px; document scrollWidth 875 > 768 | research-duplicate-h1: Research document pages render the document title as h1 and the Markdown body's own h1 again (81 of 85 generated research pages have two or more h1) | text-scale-narrow: ULI-L05: at 200% default text size, headings, lede, form labels, the Search button, list markers and the unwrapped site title escape their containers (320px: every route, the 404 page through the site title; 390px: /, /search/ and research pages) | research-long-token-overflow: ULI-L05: research document pages do not wrap long unbroken tokens: the metadata source path (dd) and inline code widen the reading column, so document scrollWidth is 405 at 320 and 390px and 824 at 768px on the sample page, and 794 at 768px with 200% text | toc-anchor-slug-mismatch: ULI-A01: table-of-contents links are slugged differently from heading ids for titles containing a dot (#communication-preflight-prototype-v0-1 targets id communication-preflight-prototype-v01), so the first TOC link goes nowhere | home-kicker-mislabel: The home page kicker reads \"Visual Engineering research archive\" on the Communication Engineering site. Contract visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 (kemiller2002/visual-engineering@8da8fbc). Helpers: @echelon-foundry/forma-conformance 0.1.0 vendored from kemiller2002/forma@f37be16. Generated by npm run ui:conformance against dist/ (research-publisher output); assertions marked as known research-publisher defects run as expected failures and are reported as fail; statuses derive only from executed Playwright tests. research-publisher declares Fraunces and Source Sans 3 but loads no web font; geometry is measured with the CI runner's fallback fonts."
+}

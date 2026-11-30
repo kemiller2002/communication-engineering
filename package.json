@@ -12,10 +12,13 @@
     "preflight:prototype:test": "node research/prototypes/communication-preflight-v0.1/test-preflight.mjs",
     "preflight:fsharp:build": "dotnet build research/prototypes/communication-preflight-fsharp-v0.1/src/CommunicationPreflight.fsproj --configuration Release",
     "preflight:fsharp:test": "dotnet run --project research/prototypes/communication-preflight-fsharp-v0.1/tests/CommunicationPreflight.Tests.fsproj --configuration Release",
-    "test:lifecycle": "node --test tests/communication-engineering-lifecycle.test.mjs"
+    "test:lifecycle": "node --test tests/communication-engineering-lifecycle.test.mjs",
+    "ui:conformance": "playwright test --config=playwright.ui-conformance.config.mjs && node tests/ui-conformance/validate-evidence.mjs"
   },
   "devDependencies": {
-    "@echelon-foundry/research-publisher": "^0.1.0"
+    "@echelon-foundry/research-publisher": "^0.1.0",
+    "@playwright/test": "1.56.1",
+    "ajv": "8.17.1"
   },
   "name": "@echelon-foundry/communication-engineering",
   "version": "1.0.0",
