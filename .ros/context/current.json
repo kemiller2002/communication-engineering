@@ -444,7 +444,27 @@
       "updatedAt": "2026-11-30T12:09:49Z",
       "telemetryExecutionIds": [
         "EXE-20261130T120950367Z-fa3b246a"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "3708800ce72e17dd2f48b600",
+        "recordedAt": "2026-11-30T12:20:03Z",
+        "executionId": "EXE-20261130T120950367Z-fa3b246a",
+        "repository": "communication-engineering",
+        "branch": "feat/ui-conformance-2026-10",
+        "commit": "5fe133eb84f15a76b10d69400f2a02cd271016ec",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/communication-engineering"
+        },
+        "remoteBranch": "feat/ui-conformance-2026-10",
+        "remoteCommit": "5fe133eb84f15a76b10d69400f2a02cd271016ec",
+        "summary": "UI conformance suite, blocking CI job and baseline evidence committed; draft PR #22",
+        "nextAction": "Drive PR #22 CI to green and mark ready",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ],
   "protocolVersion": "1.0.0",
