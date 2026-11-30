@@ -89,6 +89,9 @@ for (const width of CONTRACT_WIDTHS) {
       test(`${route.path} reflows without overflow`, async ({ page }) => {
         annotate("uli-surface", route.id);
         if (TEXT_SCALE_DEFECTS[width]?.includes(route.id)) upstream("text-scale-narrow");
+        // Measured on the CI runner (ubuntu-24.04 fallback fonts): the long
+        // tokens also escape at 768px once text is doubled. See FONT_NOTE.
+        if (route.id === "research" && width === 768) upstream("research-long-token-overflow");
         await page.goto(route.path);
         await scaleDefaultText(page, 2);
         await expectNoOverflowBesidesSkipLink(page);

@@ -73,6 +73,13 @@ export const declaredActionsFor = route => [
 // the affected assertions as expected failures (test.fail), so the evidence
 // records them as "fail" and CI turns red once the generator is fixed and the
 // expectation must be removed. They are not repaired locally.
+// research-publisher names Fraunces and Source Sans 3 but loads no web font,
+// so text renders in each machine's fallback fonts and wrap points differ
+// between machines. Expectations below are calibrated on the CI runner
+// (ubuntu-24.04), the enforcement environment; a workstation with other
+// fallback fonts can see a declared defect pass unexpectedly.
+export const FONT_NOTE = "research-publisher declares Fraunces and Source Sans 3 but loads no web font; geometry is measured with the CI runner's fallback fonts";
+
 // Routes whose 200% text reflow fails at a given width (observed at baseline).
 export const TEXT_SCALE_DEFECTS = Object.freeze({
   320: ["home", "search", "collections", "research", "not-found"],
@@ -83,7 +90,7 @@ export const UPSTREAM_DEFECTS = Object.freeze({
   "search-form-overflow-768": "ULI-L05/L09: /search/ form (query, three selects, Search) does not wrap at 768px; document scrollWidth 875 > 768",
   "research-duplicate-h1": "Research document pages render the document title as h1 and the Markdown body's own h1 again (81 of 85 generated research pages have two or more h1)",
   "text-scale-narrow": "ULI-L05: at 200% default text size, headings, lede, form labels, the Search button, list markers and the unwrapped site title escape their containers (320px: every route, the 404 page through the site title; 390px: /, /search/ and research pages)",
-  "research-long-token-overflow": "ULI-L05: research document pages do not wrap long unbroken tokens: the metadata source path (dd) and inline code widen the reading column, so document scrollWidth is 405 at 320 and 390px and 824 at 768px on the sample page",
+  "research-long-token-overflow": "ULI-L05: research document pages do not wrap long unbroken tokens: the metadata source path (dd) and inline code widen the reading column, so document scrollWidth is 405 at 320 and 390px and 824 at 768px on the sample page, and 794 at 768px with 200% text",
   "toc-anchor-slug-mismatch": "ULI-A01: table-of-contents links are slugged differently from heading ids for titles containing a dot (#communication-preflight-prototype-v0-1 targets id communication-preflight-prototype-v01), so the first TOC link goes nowhere",
   "home-kicker-mislabel": "The home page kicker reads \"Visual Engineering research archive\" on the Communication Engineering site"
 });
