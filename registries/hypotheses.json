@@ -68,6 +68,97 @@
     "title": "Procedural communication requires a purpose-bound outcome vector"
   },
   {
+    "author_agent": "claude-code",
+    "confidence": "medium",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-2436",
+    "path": "research/hypotheses/HY-COMM-2026-2436--findability-depends-on-entry-vocabulary-and-placement.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73",
+      "HY-COMM-2026-77D1",
+      "RP-COMM-2026-9D88"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-4505",
+      "EV-COMM-2026-95FE",
+      "EV-COMM-2026-494B",
+      "EV-COMM-2026-5864",
+      "EV-COMM-2026-B3F4"
+    ],
+    "title": "Rule findability depends on entry vocabulary, headings, and exception placement more than on prose readability"
+  },
+  {
+    "author_agent": "claude-code",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-40F3",
+    "path": "research/hypotheses/HY-COMM-2026-40F3--consult-and-remember-need-different-forms.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73",
+      "EX-COMM-2026-9D96",
+      "HY-COMM-2026-DE95",
+      "HY-COMM-2026-77D1"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-ADFB",
+      "EV-COMM-2026-494B",
+      "EV-COMM-2026-4505"
+    ],
+    "title": "Rules used across a campaign need two forms - a short sentence for memory and a table for consultation"
+  },
+  {
     "author_agent": "codex",
     "confidence": "medium",
     "contradicting_evidence": [],
@@ -89,6 +180,93 @@
       "EV-COMM-2026-2676"
     ],
     "title": "Literary technique transfer requires an explicit inference contract"
+  },
+  {
+    "author_agent": "claude-code",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-51DA",
+    "path": "research/hypotheses/HY-COMM-2026-51DA--rapid-ruling-protocol.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-DF3E",
+      "EV-COMM-2026-5864",
+      "EV-COMM-2026-C066",
+      "EV-COMM-2026-AC26"
+    ],
+    "title": "A written rapid-ruling protocol settles live rules questions faster, with fewer reopened rulings, than reading to consensus"
+  },
+  {
+    "author_agent": "claude-code",
+    "confidence": "medium",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-7749",
+    "path": "research/hypotheses/HY-COMM-2026-7749--rule-artifact-is-not-the-intervention.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73",
+      "HY-COMM-2026-2436"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-12E0",
+      "EV-COMM-2026-AC26",
+      "EV-COMM-2026-4505",
+      "EV-COMM-2026-C066"
+    ],
+    "title": "A better rule document changes play only when it is placed at the point of decision and rehearsed once"
   },
   {
     "author_agent": "claude-code",
@@ -316,6 +494,51 @@
       "EV-COMM-2026-7D8D"
     ],
     "title": "Proof obligation predicts progression better than surface style"
+  },
+  {
+    "author_agent": "claude-code",
+    "confidence": "medium",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-DE95",
+    "path": "research/hypotheses/HY-COMM-2026-DE95--decision-formats-for-exception-rules.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73",
+      "EX-COMM-2026-9D96",
+      "HY-COMM-2026-77D1"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-ADFB",
+      "EV-COMM-2026-AC26",
+      "EV-COMM-2026-FD89",
+      "EV-COMM-2026-494B"
+    ],
+    "title": "Decision tables beat prose for rules with exceptions or disjunctions, after first use, and not for simple rules"
   },
   {
     "author_agent": "codex",

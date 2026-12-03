@@ -270,6 +270,54 @@
     "title": "Durable learning claims require delayed or transfer-sensitive assessment"
   },
   {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-12E0",
+    "path": "research/evidence/EV-COMM-2026-12E0--rule-artifact-versus-implementation.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2014-03-13",
+    "source_title": "Haynes et al. 2009; Urbach et al. 2014; Stiell et al. 1992, 1994; Cameron & Naylor 1999; Graham et al. 2001; Bachmann et al. 2003",
+    "source_uri": "https://doi.org/10.1056/NEJMsa1308261",
+    "supports": [
+      "HY-COMM-2026-7749"
+    ],
+    "tags": [
+      "medicine",
+      "implementation",
+      "decision-rules",
+      "checklists"
+    ],
+    "title": "The rule document is not the intervention: checklists and the Ottawa ankle rules"
+  },
+  {
     "confidence": "high",
     "contradicts": [],
     "created_by_agent": "claude-code",
@@ -433,6 +481,58 @@
     "title": "Frost stages unresolved interpretation through concrete labor and countervoice"
   },
   {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-4505",
+    "path": "research/evidence/EV-COMM-2026-4505--lookup-cost-headings-vocabulary-and-indexes.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "1987-11-01",
+    "source_title": "Pirolli & Card 1999; Gray & Fu 2004; Wright, Creighton & Threlfall 1982; Novick & Ward 2006; Hartley & Trueman 1983; Klusewitz & Lorch 2000; Lorch 1989; Furnas et al. 1987; Abdullah & Gibb 2009; Redish 2000; Altmann & Trafton 2002; Trafton et al. 2003; Pernice 2017",
+    "source_uri": "https://doi.org/10.1145/32206.32212",
+    "supports": [
+      "HY-COMM-2026-2436",
+      "HY-COMM-2026-7749",
+      "HY-COMM-2026-40F3"
+    ],
+    "tags": [
+      "cognition",
+      "hci",
+      "indexing",
+      "headings",
+      "information-foraging",
+      "interruption"
+    ],
+    "title": "Lookup cost, headings, vocabulary mismatch, indexes, and the limits of readability formulas"
+  },
+  {
     "confidence": "high",
     "contradicts": [],
     "created_by_agent": "codex",
@@ -458,6 +558,57 @@
       "relationality"
     ],
     "title": "Indigenous literary methods are nation-specific and relational"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-494B",
+    "path": "research/evidence/EV-COMM-2026-494B--aviation-and-nuclear-procedure-design.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2017-01-10",
+    "source_title": "Degani & Wiener 1990 (NASA CR-177549), 1993; Burian 2014 (NASA/TM-2014-218382); FAA AC 120-71B (2017); NUREG-0899 via NUREG-0800 §13.5.2; Converse 1995 (NUREG/CR-6398); Xu et al. 2008",
+    "source_uri": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-71B.pdf",
+    "supports": [
+      "HY-COMM-2026-DE95",
+      "HY-COMM-2026-40F3",
+      "HY-COMM-2026-2436"
+    ],
+    "tags": [
+      "aviation",
+      "nuclear",
+      "checklists",
+      "procedures",
+      "memory-items"
+    ],
+    "title": "Aviation checklists and nuclear emergency procedures: memory items, condition-first steps, indexes, and medium effects"
   },
   {
     "confidence": "high",
@@ -537,6 +688,57 @@
       "translation"
     ],
     "title": "Descartes moves from narrated predicament to four compressed rules"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "primary",
+    "id": "EV-COMM-2026-5864",
+    "path": "research/evidence/EV-COMM-2026-5864--normative-language-drafting-standards-and-interpretation-channels.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2026-08-01",
+    "source_title": "RFC 2119; RFC 8174; IESG errata statement 2021; ISO/IEC Directives Part 2 (9th ed.); ASME B11 module 2024; ICC Policy CP#11; NFPA NEC Style Manual 2026; MIL-STD-38784B; ANSI Z535.6 via Kundinger 2008",
+    "source_uri": "https://docinfofiles.nfpa.org/files/AboutTheCodes/70/NEC_Style_Manual_2026.pdf",
+    "supports": [
+      "HY-COMM-2026-51DA",
+      "HY-COMM-2026-2436"
+    ],
+    "tags": [
+      "standards",
+      "drafting",
+      "modal-verbs",
+      "errata",
+      "interpretations",
+      "exceptions"
+    ],
+    "title": "Normative verbs, rule/note separation, exception placement, safety-message order, and formal interpretation channels"
   },
   {
     "confidence": "medium",
@@ -804,6 +1006,58 @@
   {
     "confidence": "medium",
     "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-95FE",
+    "path": "research/evidence/EV-COMM-2026-95FE--layered-labeling-user-testing-and-obligation-words.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2010-08-10",
+    "source_title": "FDA 2006 labeling rule; Directive 2001/83/EC art. 59(3); Dickinson et al. 2001, 2016; Pander Maat et al. 2015; Raynor et al. 2007; GRADE 14; Lomotan et al. 2010; Neumann et al. 2018; Kristiansen et al. 2015; Brandt et al. 2017; Vandvik et al. 2013; Shiffman et al. 2005",
+    "source_uri": "https://doi.org/10.1136/qshc.2009.032565",
+    "supports": [
+      "HY-COMM-2026-2436",
+      "HY-COMM-2026-77D1",
+      "HY-COMM-2026-CFF5"
+    ],
+    "tags": [
+      "medicine",
+      "labeling",
+      "user-testing",
+      "modal-verbs",
+      "layering",
+      "guidelines"
+    ],
+    "title": "Layered summaries, find-then-explain user testing, and the meaning of obligation words"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
     "created_by_agent": "codex",
     "evidence_type": "secondary",
     "id": "EV-COMM-2026-9B6C",
@@ -956,6 +1210,155 @@
       "provenance"
     ],
     "title": "Translation materially limits language-level comparison across non-US traditions"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-AC26",
+    "path": "research/evidence/EV-COMM-2026-AC26--cognitive-aids-readers-and-read-back.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2013-01-17",
+    "source_title": "Arriaga et al. 2013; Harrison et al. 2006; Burden et al. 2012; Marshall 2013; Goldhaber-Fiebert et al. 2013/2015/2020; Burian et al. 2018; Field et al. 2014; Corazza et al. 2022; Barenfanger et al. 2004; Leape et al. 1999",
+    "source_uri": "https://doi.org/10.1056/NEJMsa1204720",
+    "supports": [
+      "HY-COMM-2026-DE95",
+      "HY-COMM-2026-51DA",
+      "HY-COMM-2026-7749"
+    ],
+    "tags": [
+      "medicine",
+      "checklists",
+      "cognitive-aids",
+      "read-back",
+      "rulings"
+    ],
+    "title": "Cognitive aids, the dedicated reader, read-back, and embedded deciders in medicine"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-ADFB",
+    "path": "research/evidence/EV-COMM-2026-ADFB--decision-formats-negation-and-condition-order.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "1981-01-01",
+    "source_title": "Wright & Reid 1973; Kammann 1975; Krohn 1983; Holland & Rose 1981; Clark & Chase 1972; Carpenter & Just 1975; Wright & Wilcox 1979; Barnard, Wright & Wilcox 1979; Dixon 1982, 1987; Spoehr, Morris & Smith 1983; Bovair & Kieras 1991",
+    "source_uri": "https://files.eric.ed.gov/fulltext/ED213027.pdf",
+    "supports": [
+      "HY-COMM-2026-DE95",
+      "HY-COMM-2026-40F3"
+    ],
+    "tags": [
+      "cognition",
+      "flowcharts",
+      "decision-tables",
+      "negation",
+      "document-design"
+    ],
+    "title": "Decision tables and flowcharts versus prose; negation; condition-action order"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-B3F4",
+    "path": "research/evidence/EV-COMM-2026-B3F4--point-of-care-rule-questions-and-lookup.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2014-03-24",
+    "source_title": "Ely et al. 1999, 2002, 2005; Del Fiol et al. 2014; Hoogendam et al. 2008; Isaac et al. 2012; Shariff et al. 2013",
+    "source_uri": "https://doi.org/10.1001/jamainternmed.2014.368",
+    "supports": [
+      "HY-COMM-2026-2436"
+    ],
+    "tags": [
+      "medicine",
+      "lookup",
+      "point-of-care",
+      "question-types"
+    ],
+    "title": "Point-of-care questions: how often clinicians look up, how long they spend, and why they give up"
   },
   {
     "confidence": "medium",
@@ -1133,6 +1536,57 @@
     "title": "Minimalist instruction, browsing-based lookup, and split teach/reference conventions"
   },
   {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-C066",
+    "path": "research/evidence/EV-COMM-2026-C066--plain-legal-language-outcomes-and-limits.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2023-06-05",
+    "source_title": "Charrow & Charrow 1979; Elwork, Sales & Alfini; Diamond & Levi 1996; Severance & Loftus 1982; Randall c. 2014; Kimble 2012; Martínez, Mollica & Gibson 2022, 2023; Masson & Waldron 1994; Kalyuga et al. 2003; HMRC RR104 (2011); Smith & Richardson 1999; CA Rule of Court 2.1050; Plain Writing Act 2010; UK OPC Drafting Guidance 2024; RadLAX 2012; ILC art. 55",
+    "source_uri": "https://doi.org/10.1073/pnas.2302672120",
+    "supports": [
+      "HY-COMM-2026-2436",
+      "HY-COMM-2026-7749",
+      "HY-COMM-2026-0002"
+    ],
+    "tags": [
+      "law",
+      "plain-language",
+      "jury-instructions",
+      "drafting",
+      "lex-specialis"
+    ],
+    "title": "Plain legal language: measured comprehension gains, expert readers, and rewrites that did not simplify"
+  },
+  {
     "confidence": "high",
     "contradicts": [],
     "created_by_agent": "codex",
@@ -1159,6 +1613,60 @@
       "synthesis"
     ],
     "title": "Darwin builds natural selection through analogy, cases, and synthesis"
+  },
+  {
+    "confidence": "high",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "primary",
+    "id": "EV-COMM-2026-DF3E",
+    "path": "research/evidence/EV-COMM-2026-DF3E--rapid-ruling-systems-in-sport-and-competitive-games.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "2023-01-01",
+    "source_title": "R&A/USGA Rules of Golf 2023 and 2019 Modernisation pack; IFAB Laws of the Game 2016/17 and VAR protocol; Magic Comprehensive Rules (6 Nov 2026), Tournament Rules (27 Feb 2026), IPG (Sept 2024); FIDE Laws of Chess (2023); KeyForge Rulebook v1.3",
+    "source_uri": "https://www.randa.org/en/rog/the-rules-of-golf/rule-20",
+    "supports": [
+      "HY-COMM-2026-51DA",
+      "HY-COMM-2026-77D1"
+    ],
+    "tags": [
+      "sport",
+      "games",
+      "rulings",
+      "precedence",
+      "errata",
+      "golf",
+      "magic",
+      "chess",
+      "var"
+    ],
+    "title": "Rapid-ruling designs in golf, football, Magic, chess, and board games"
   },
   {
     "confidence": "medium",
@@ -1264,5 +1772,54 @@
       "edition-comparison"
     ],
     "title": "Pathfinder 2e pairs a counterfactual worked example with one-directional exception links"
+  },
+  {
+    "confidence": "medium",
+    "contradicts": [],
+    "created_by_agent": "claude-code",
+    "evidence_type": "secondary",
+    "id": "EV-COMM-2026-FD89",
+    "path": "research/evidence/EV-COMM-2026-FD89--controlled-language-and-documentation-use.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "retrieved": "2026-12-03",
+    "source_author": "multiple",
+    "source_date": "1995-10-01",
+    "source_title": "ASD-STE100 Issue 9 (2025); Shubert et al. 1995; Spyridakis et al. 1997; Chervak, Drury & Ouellette 1996; Treynor Sloss 2016 (SRE book); Meng et al. 2019; Robillard & DeLine 2011; Diátaxis",
+    "source_uri": "https://doi.org/10.2190/WG69-D74B-4DLL-2WBK",
+    "supports": [
+      "HY-COMM-2026-DE95",
+      "HY-COMM-2026-77D1"
+    ],
+    "tags": [
+      "controlled-language",
+      "simplified-english",
+      "api-documentation",
+      "software"
+    ],
+    "title": "Simplified Technical English outcomes and how developers actually use reference documentation"
   }
 ]

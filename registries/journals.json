@@ -117,6 +117,64 @@
     "title": "Modern American literary-function comparison"
   },
   {
+    "author_agent": "claude-code",
+    "created": "2026-12-03",
+    "evidence_ids": [
+      "EV-COMM-2026-B3F4",
+      "EV-COMM-2026-AC26",
+      "EV-COMM-2026-12E0",
+      "EV-COMM-2026-95FE",
+      "EV-COMM-2026-ADFB",
+      "EV-COMM-2026-4505",
+      "EV-COMM-2026-DF3E",
+      "EV-COMM-2026-C066",
+      "EV-COMM-2026-494B",
+      "EV-COMM-2026-5864",
+      "EV-COMM-2026-FD89"
+    ],
+    "hypothesis_ids": [
+      "HY-COMM-2026-DE95",
+      "HY-COMM-2026-2436",
+      "HY-COMM-2026-51DA",
+      "HY-COMM-2026-7749",
+      "HY-COMM-2026-40F3"
+    ],
+    "id": "JR-COMM-2026-4AD6",
+    "path": "research/journals/JR-COMM-2026-4AD6--plain-rules-fast-lookup-rapid-rulings.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_mission": "MS-COMM-2026-940A",
+    "related_package": "RP-COMM-2026-EA73",
+    "research_area": "comparative-communication",
+    "tags": [
+      "rule-lookup",
+      "rulings",
+      "plain-language",
+      "cross-discipline",
+      "journal"
+    ],
+    "theory_ids": [
+      "TH-COMM-2026-0001"
+    ],
+    "title": "Plain rules, fast lookup, and rapid rulings - cross-discipline investigation"
+  },
+  {
     "author_agent": "codex",
     "created": "2026-08-02",
     "evidence_ids": [

@@ -244,5 +244,64 @@
     "research_area": "comparative-communication",
     "status": "completed",
     "title": "Expand the literary corpus across marginalized and non-US traditions"
+  },
+  {
+    "artifact_tier": "full-rep",
+    "created": "2026-12-03",
+    "depends_on": [
+      "RP-COMM-2026-9D88",
+      "RP-COMM-2026-572D"
+    ],
+    "discipline": [
+      "technical-communication",
+      "human-factors",
+      "medical-informatics",
+      "legal-drafting",
+      "standards-engineering",
+      "game-studies",
+      "cognitive-psychology"
+    ],
+    "id": "MS-COMM-2026-940A",
+    "outputs": [
+      "research/packages/RP-COMM-2026-EA73--plain-rules-fast-lookup-rapid-rulings.md",
+      "research/journals/JR-COMM-2026-4AD6--plain-rules-fast-lookup-rapid-rulings.md",
+      "research/analyses/rule-lookup/CROSS-DISCIPLINE-REGISTER.md",
+      "research/analyses/rule-lookup/PLAYBOOK.md",
+      "research/analyses/rule-lookup/LOOKUP-DEMONSTRATION.md",
+      "research/analyses/rule-lookup/AEVOR-APPLICATION.md",
+      "research/experiments/EX-COMM-2026-9D96--rule-lookup-format-test.md"
+    ],
+    "owner_agent": "claude-code",
+    "path": "missions/completed/MS-COMM-2026-940A--plain-rules-fast-lookup-rapid-rulings.md",
+    "priority": "medium",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_projects": [
+      "PROJECT-CHARTER-communication-engineering"
+    ],
+    "required_framework": [
+      "framework/REP-SPECIFICATION.md",
+      "framework/policies/RESEARCH-POLICY.md",
+      "framework/policies/EVIDENCE-POLICY.md"
+    ],
+    "research_area": "comparative-communication",
+    "status": "completed",
+    "title": "Investigate how to write rules plainly, make them fast to look up, and resolve rules questions quickly, across games, medicine, engineering, law, and sport"
   }
 ]
