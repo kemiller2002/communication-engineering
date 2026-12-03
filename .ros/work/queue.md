@@ -15,3 +15,4 @@
 | WI-0010 | Upgrade to echelon-current 1.43.0 (Praxis 3.25.0 -> 3.26.0) | complete |  | medium |
 | WI-0011 | Adopt visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 conformance for the research site (GH-19) | complete |  | medium |
 | WI-0012 | Research how TTRPG rulebooks sustain voluntary reading, teach play, and support mid-session rulings | complete | research | medium |
+| WI-0013 | Research plain rule explanation, fast lookup, and rapid rulings across games, engineering, medicine, law, and sport | active | research | medium |

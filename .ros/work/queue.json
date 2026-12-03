@@ -255,6 +255,22 @@
       "createdBy": "unknown",
       "source": "manual",
       "sourceReference": null
+    },
+    {
+      "id": "WI-0013",
+      "title": "Research plain rule explanation, fast lookup, and rapid rulings across games, engineering, medicine, law, and sport",
+      "description": null,
+      "tags": [
+        "research"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-03T16:40:45.000Z",
+      "updatedAt": "2026-12-03T16:40:45.000Z",
+      "createdBy": "unknown",
+      "source": "manual",
+      "sourceReference": null
     }
   ]
 }
