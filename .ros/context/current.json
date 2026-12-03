@@ -533,18 +533,57 @@
     {
       "id": "WI-0013",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-03T16:40:44.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "report",
+          "path": "research/packages/RP-COMM-2026-EA73--plain-rules-fast-lookup-rapid-rulings.md"
+        },
+        {
+          "type": "implementation",
+          "path": "research/analyses/rule-lookup/PLAYBOOK.md"
+        },
+        {
+          "type": "tests",
+          "path": "research/analyses/rule-lookup/LOOKUP-DEMONSTRATION.md"
+        },
+        {
+          "type": "tests",
+          "path": "research/analyses/rule-lookup/CROSS-DISCIPLINE-REGISTER.md"
+        }
+      ],
+      "updatedAt": "2026-12-03T17:05:07.000Z",
       "telemetryExecutionIds": [
         "EXE-20261203T164044952Z-5b7b58d7"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "c9720aada704f1895ca57208",
+        "recordedAt": "2026-12-03T17:05:07.000Z",
+        "executionId": "EXE-20261203T164044952Z-5b7b58d7",
+        "repository": "communication-engineering",
+        "branch": "claude/rpg-rulebook-engagement-i17wy9",
+        "commit": "e85bc58f59b8803d56953c42ea05c6bd9b8ae0e2",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/communication-engineering"
+        },
+        "remoteBranch": "claude/rpg-rulebook-engagement-i17wy9",
+        "remoteCommit": "e85bc58f59b8803d56953c42ea05c6bd9b8ae0e2",
+        "summary": "Cross-discipline rule lookup and rulings package RP-COMM-2026-EA73 written, validated, pushed (e85bc58)",
+        "nextAction": "Run EX-COMM-2026-9D96 pilot after RQ-COMM-004 gate",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      },
+      "completedAt": "2026-12-03T17:05:07.000Z",
+      "conclusion": "Playbook, register, demonstration, Aevor application, proposed lookup test, 11 EV and 5 HY records complete; participant and table studies remain"
     }
   ],
   "protocolVersion": "1.0.0",
   "actor": "anthropic/claude-code",
-  "updatedAt": "2026-12-03T16:40:44.000Z",
+  "updatedAt": "2026-12-03T17:05:07.000Z",
   "startedAt": "2026-09-20T19:14:44Z",
   "baselineDirtyPaths": [
     ".ros/locks/57e6cb7412f4ae8ac889c97935eafdeb577425154fe81507a9ba201537ef403e.lock",
