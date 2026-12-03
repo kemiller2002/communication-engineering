@@ -489,7 +489,27 @@
       "updatedAt": "2026-12-03T14:11:33.000Z",
       "telemetryExecutionIds": [
         "EXE-20261203T141133358Z-b1d39e28"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "79e23ea18598835d8956b001",
+        "recordedAt": "2026-12-03T14:33:53.000Z",
+        "executionId": "EXE-20261203T141133358Z-b1d39e28",
+        "repository": "communication-engineering",
+        "branch": "claude/rpg-rulebook-engagement-i17wy9",
+        "commit": "5fd2854b8a639c9c7f69db01a83f5c5de7aeb1dd",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/communication-engineering"
+        },
+        "remoteBranch": "claude/rpg-rulebook-engagement-i17wy9",
+        "remoteCommit": "5fd2854b8a639c9c7f69db01a83f5c5de7aeb1dd",
+        "summary": "TTRPG rulebook research package, guide, demonstration, reader test, and records committed",
+        "nextAction": "Run EX-COMM-2026-C78D pilot after RQ-COMM-004 gate",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ],
   "protocolVersion": "1.0.0",
