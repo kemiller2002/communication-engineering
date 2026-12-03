@@ -234,3 +234,10 @@ In parallel:
 2. compare candidate tasks under the frozen measurement architecture;
 3. complete independent second-rater validation of explanatory progression;
 4. do not promote cross-cultural transfer claims without the required specialist/community/translation review.
+
+## TTRPG rulebook research (WI-0012, 2026-12-03)
+
+- **Objective:** an evidence-backed guide for rulebooks that readers keep reading, that teach play, and that support mid-session rulings.
+- **Completed:** `RP-COMM-2026-9D88` (synthesis), `MS-COMM-2026-74F9`, `JR-COMM-2026-6B58`, 10 evidence records, 4 hypotheses (CA84, CEE9, 77D1, 915E), proposed reader test `EX-COMM-2026-C78D`, and `research/analyses/ttrpg-rulebooks/` (register, author's guide with a one-page editorial pass, editorial demonstration, Aevor application).
+- **Not done:** no participant test has been run, and no second coder has checked the readings. Paid or print texts (CoC Keeper Rulebook, PF Beginner Box, Blades print book, MÖRK BORG) were not read.
+- **Next action:** freeze the optional continuation texts and filler rules, clear the RQ-COMM-004 gate, then run the 8-reader pilot of `EX-COMM-2026-C78D`.

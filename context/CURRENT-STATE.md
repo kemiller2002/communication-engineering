@@ -19,6 +19,7 @@ The legacy research corpus was preserved during modernization and verified by a 
 - `MS-COMM-2026-0004` is completed by `RP-COMM-2026-572D`: a five-domain explanatory-progression pilot with a frozen corpus/rubric, 12/15 internal recode agreement, and a conditional writer-function framework.
 - `MS-COMM-2026-0230` is completed by `RP-COMM-2026-8FB7`, adding bounded literary functions while explicitly rejecting persona imitation.
 - `MS-COMM-2026-827E` is completed by `RP-COMM-2026-EFC6`, adding situated-authority, translation, circulation, overlap, and nation-specific Indigenous guardrails.
+- `MS-COMM-2026-74F9` is completed by `RP-COMM-2026-9D88`: a 15-text, 10-game TTRPG rulebook study with an evidence-labeled author's guide, controlled editorial demonstration, Aevor application, and a proposed (not run) free-choice reader test `EX-COMM-2026-C78D`. No participant data exist.
 - Tooling modernization completed without changes to protected canonical research.
 - A first evidence-bounded operational context now exists under `agent-context/`.
 - The operational context deliberately excludes deterministic writer/persona selection and universal communication scoring.

@@ -91,6 +91,188 @@
     "title": "Literary technique transfer requires an explicit inference contract"
   },
   {
+    "author_agent": "claude-code",
+    "confidence": "medium",
+    "contradicting_evidence": [
+      "EV-COMM-2026-BBDB"
+    ],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-77D1",
+    "path": "research/hypotheses/HY-COMM-2026-77D1--single-spec-teach-and-reference-layers.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T141133358Z-b1d39e28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T14:33:10.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "TTRPG rulebook engagement research (WI-0012)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-9D88",
+      "EX-COMM-2026-C78D"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-5327",
+      "EV-COMM-2026-A405",
+      "EV-COMM-2026-8B01",
+      "EV-COMM-2026-2532",
+      "EV-COMM-2026-BFB8",
+      "EV-COMM-2026-3377"
+    ],
+    "title": "Teach and reference layers derived from one specification improve lookup and prevent drift"
+  },
+  {
+    "author_agent": "claude-code",
+    "confidence": "medium",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-915E",
+    "path": "research/hypotheses/HY-COMM-2026-915E--engagement-and-rule-accuracy-dissociate.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T141133358Z-b1d39e28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T14:33:10.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "TTRPG rulebook engagement research (WI-0012)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-9D88",
+      "EX-COMM-2026-C78D"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-8B01",
+      "EV-COMM-2026-A405",
+      "EV-COMM-2026-5327",
+      "EV-COMM-2026-795A",
+      "EV-COMM-2026-A13C"
+    ],
+    "title": "Reading engagement and rule accuracy dissociate in rulebooks"
+  },
+  {
+    "author_agent": "claude-code",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-CA84",
+    "path": "research/hypotheses/HY-COMM-2026-CA84--consequence-first-rule-explanation-raises-continuation.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T141133358Z-b1d39e28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T14:33:09.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "TTRPG rulebook engagement research (WI-0012)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-9D88",
+      "EX-COMM-2026-C78D"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-BBDB",
+      "EV-COMM-2026-8B01",
+      "EV-COMM-2026-795A",
+      "EV-COMM-2026-B741",
+      "EV-COMM-2026-5327"
+    ],
+    "title": "Consequence-first, choice-staged rule explanations raise voluntary continuation without lowering comprehension"
+  },
+  {
+    "author_agent": "claude-code",
+    "confidence": "medium",
+    "contradicting_evidence": [],
+    "created": "2026-12-03",
+    "id": "HY-COMM-2026-CEE9",
+    "path": "research/hypotheses/HY-COMM-2026-CEE9--counterfactual-choice-examples-improve-transfer.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T141133358Z-b1d39e28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T14:33:10.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "TTRPG rulebook engagement research (WI-0012)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-9D88",
+      "EX-COMM-2026-C78D"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "comparative-communication",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [
+      "EV-COMM-2026-F21D",
+      "EV-COMM-2026-2532",
+      "EV-COMM-2026-A405",
+      "EV-COMM-2026-A13C"
+    ],
+    "title": "Examples that stage a choice and name the controlling circumstance improve transfer"
+  },
+  {
     "author_agent": "codex",
     "confidence": "medium",
     "contradicting_evidence": [],

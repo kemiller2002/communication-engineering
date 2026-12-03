@@ -182,6 +182,82 @@
     "version": "1.0.0"
   },
   {
+    "author_agent": "claude-code",
+    "completion": "complete",
+    "confidence": "medium",
+    "created": "2026-12-03",
+    "discipline": [
+      "technical-communication",
+      "instructional-design",
+      "game-studies",
+      "reading-psychology",
+      "editing"
+    ],
+    "id": "RP-COMM-2026-9D88",
+    "keywords": [
+      "tabletop role-playing games",
+      "rulebook writing",
+      "voluntary continuation",
+      "worked examples",
+      "exception placement",
+      "teach and reference layers",
+      "Aevor"
+    ],
+    "path": "research/packages/RP-COMM-2026-9D88--ttrpg-rulebook-engagement.md",
+    "priority": "medium",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T141133358Z-b1d39e28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T14:33:05.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "TTRPG rulebook engagement research (WI-0012)"
+        }
+      }
+    },
+    "related_documents": [
+      "MS-COMM-2026-74F9",
+      "JR-COMM-2026-6B58",
+      "EX-COMM-2026-C78D",
+      "HY-COMM-2026-CA84",
+      "HY-COMM-2026-CEE9",
+      "HY-COMM-2026-77D1",
+      "HY-COMM-2026-915E",
+      "HY-COMM-2026-CFF5",
+      "HY-COMM-2026-45A8",
+      "HY-COMM-2026-0003",
+      "TH-COMM-2026-0001"
+    ],
+    "related_projects": [
+      "PROJECT-CHARTER-communication-engineering"
+    ],
+    "research_area": "comparative-communication",
+    "status": "review",
+    "superseded_by": [],
+    "supersedes": [],
+    "tags": [
+      "rulebooks",
+      "ttrpg",
+      "engagement",
+      "curiosity",
+      "examples",
+      "reference",
+      "lookup",
+      "editing"
+    ],
+    "title": "Tabletop RPG rulebooks - voluntary reading, teaching play, and live rulings",
+    "updated": "2026-12-03",
+    "version": "1.0.0"
+  },
+  {
     "author_agent": "codex",
     "completion": "complete",
     "confidence": "medium",

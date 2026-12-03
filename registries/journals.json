@@ -149,6 +149,61 @@
     "title": "Comparative explanatory-progression pilot"
   },
   {
+    "author_agent": "claude-code",
+    "created": "2026-12-03",
+    "evidence_ids": [
+      "EV-COMM-2026-5327",
+      "EV-COMM-2026-F21D",
+      "EV-COMM-2026-A405",
+      "EV-COMM-2026-8B01",
+      "EV-COMM-2026-BBDB",
+      "EV-COMM-2026-2532",
+      "EV-COMM-2026-795A",
+      "EV-COMM-2026-B741",
+      "EV-COMM-2026-A13C",
+      "EV-COMM-2026-BFB8"
+    ],
+    "hypothesis_ids": [
+      "HY-COMM-2026-CA84",
+      "HY-COMM-2026-CEE9",
+      "HY-COMM-2026-77D1",
+      "HY-COMM-2026-915E"
+    ],
+    "id": "JR-COMM-2026-6B58",
+    "path": "research/journals/JR-COMM-2026-6B58--ttrpg-rulebook-engagement.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T141133358Z-b1d39e28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T14:33:06.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "TTRPG rulebook engagement research (WI-0012)"
+        }
+      }
+    },
+    "related_mission": "MS-COMM-2026-74F9",
+    "related_package": "RP-COMM-2026-9D88",
+    "research_area": "comparative-communication",
+    "tags": [
+      "rulebooks",
+      "ttrpg",
+      "engagement",
+      "journal"
+    ],
+    "theory_ids": [
+      "TH-COMM-2026-0001"
+    ],
+    "title": "TTRPG rulebook engagement, teaching, and lookup investigation"
+  },
+  {
     "author_agent": "codex",
     "created": "2026-08-02",
     "evidence_ids": [

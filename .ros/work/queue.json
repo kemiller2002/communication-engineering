@@ -239,6 +239,22 @@
       },
       "source": "manual",
       "sourceReference": null
+    },
+    {
+      "id": "WI-0012",
+      "title": "Research how TTRPG rulebooks sustain voluntary reading, teach play, and support mid-session rulings",
+      "description": null,
+      "tags": [
+        "research"
+      ],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-03T14:11:38.000Z",
+      "updatedAt": "2026-12-03T14:11:38.000Z",
+      "createdBy": "unknown",
+      "source": "manual",
+      "sourceReference": null
     }
   ]
 }

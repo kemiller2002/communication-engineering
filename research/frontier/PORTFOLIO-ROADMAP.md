@@ -41,6 +41,7 @@ flowchart TD
     RQ009["RQ-COMM-009<br/>Design AI selection model"]
     RQ010["RQ-COMM-010<br/>Validate across contexts"]
     RQ013["RQ-COMM-013<br/>Compare explanatory progression"]
+    RQ014["RQ-COMM-014<br/>Rulebook engagement and lookup"]
     RQ001 --> RQ003
     RQ004 --> RQ001
     RQ001 --> RQ006
@@ -53,6 +54,8 @@ flowchart TD
     RQ010 --> RQ009
     RQ013 --> RQ008
     RQ013 --> RQ010
+    RQ004 --> RQ014
+    RQ014 --> RQ007
 ```
 
 ## Portfolio items
@@ -343,6 +346,33 @@ Preliminary outcome architecture:
 - **Exit evidence:** independent coding agreement and an outcome comparison with
   content parity, accessibility analysis, and falsification target
 - **Review trigger:** rubric failure, subgroup harm, or first audience result
+
+### RQ-COMM-014 — Rulebook engagement, teaching, and live lookup
+
+- **Parent:** comparative program mandate MS-COMM-2026-0003
+- **Children:** RQ-COMM-007 (a controlled variant comparison)
+- **Maturity:** Deep Investigation
+- **Priority:** P2; score 9/15 (leverage 2, uncertainty 3, unlock 2,
+  feasibility 1, risk reduction 1)
+- **Supporting evidence:** RP-COMM-2026-9D88; EV-COMM-2026-5327, F21D, A405,
+  8B01, BBDB, 2532, 795A, B741, A13C, BFB8
+- **Contradicting evidence:** no study measures voluntary continuation of
+  instructional text; corpus skews to free and independent texts
+- **Dependencies:** RQ-COMM-004 participant gate; RQ-COMM-003 measure guidance
+- **Related research:** curiosity and interest, worked examples, minimalism,
+  information retrieval, game studies
+- **Produced artifacts:** MS-COMM-2026-74F9, RP-COMM-2026-9D88,
+  JR-COMM-2026-6B58, EX-COMM-2026-C78D (proposed), HY-COMM-2026-CA84, CEE9,
+  77D1, 915E, research/analyses/ttrpg-rulebooks/
+- **Engineering enabled:** specification-first conformance checking for
+  multi-layer rules text; evidence-labeled editorial pass
+- **Confidence:** Medium for textual patterns; Low for reader effects
+- **Largest uncertainty:** whether consequence-first, choice-staged
+  explanations raise voluntary continuation without comprehension loss
+- **Next action:** run the EX-COMM-2026-C78D pilot after the RQ-COMM-004 gate
+- **Exit evidence:** continuation, comprehension, transfer, and lookup results
+  recorded separately with a dissociation table
+- **Review trigger:** first pilot result or any comprehension loss in B variants
 
 ## Stage gates
 
