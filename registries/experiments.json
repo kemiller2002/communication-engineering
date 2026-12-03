@@ -1,1 +1,111 @@
-[]
+[
+  {
+    "author_agent": "claude-code",
+    "created": "2026-12-03",
+    "id": "EX-COMM-2026-9D96",
+    "inputs": [
+      "research/analyses/rule-lookup/LOOKUP-DEMONSTRATION.md",
+      "research/analyses/ttrpg-rulebooks/EDITORIAL-DEMONSTRATION.md"
+    ],
+    "outputs": [],
+    "path": "research/experiments/EX-COMM-2026-9D96--rule-lookup-format-test.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T164044952Z-5b7b58d7": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T17:04:24.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "Plain rules, fast lookup, and rapid rulings research (WI-0013)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-EA73",
+      "MS-COMM-2026-940A",
+      "EX-COMM-2026-C78D",
+      "HY-COMM-2026-0003"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "communication-measurement",
+    "status": "proposed",
+    "tags": [
+      "reader-test",
+      "lookup",
+      "rulebooks",
+      "decision-tables",
+      "find-then-explain",
+      "preregistration-draft"
+    ],
+    "tests_hypotheses": [
+      "HY-COMM-2026-DE95",
+      "HY-COMM-2026-40F3",
+      "HY-COMM-2026-77D1"
+    ],
+    "title": "Rule lookup format test - find-then-explain accuracy, time, and delayed recall for prose, structured entries, and decision tables"
+  },
+  {
+    "author_agent": "claude-code",
+    "created": "2026-12-03",
+    "id": "EX-COMM-2026-C78D",
+    "inputs": [
+      "research/analyses/ttrpg-rulebooks/EDITORIAL-DEMONSTRATION.md"
+    ],
+    "outputs": [],
+    "path": "research/experiments/EX-COMM-2026-C78D--rulebook-passage-reader-test.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261203T141133358Z-b1d39e28": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-03T14:33:06.000Z",
+          "operations": [
+            "created"
+          ],
+          "reason": "TTRPG rulebook engagement research (WI-0012)"
+        }
+      }
+    },
+    "related_documents": [
+      "RP-COMM-2026-9D88",
+      "MS-COMM-2026-74F9",
+      "HY-COMM-2026-0003",
+      "HY-COMM-2026-CFF5"
+    ],
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "communication-measurement",
+    "status": "proposed",
+    "tags": [
+      "reader-test",
+      "rulebooks",
+      "engagement",
+      "comprehension",
+      "transfer",
+      "lookup",
+      "preregistration-draft"
+    ],
+    "tests_hypotheses": [
+      "HY-COMM-2026-CA84",
+      "HY-COMM-2026-CEE9",
+      "HY-COMM-2026-77D1",
+      "HY-COMM-2026-915E"
+    ],
+    "title": "Rulebook passage reader test - continuation, enjoyment, comprehension, transfer, and lookup"
+  }
+]

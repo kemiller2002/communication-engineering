@@ -234,3 +234,28 @@ In parallel:
 2. compare candidate tasks under the frozen measurement architecture;
 3. complete independent second-rater validation of explanatory progression;
 4. do not promote cross-cultural transfer claims without the required specialist/community/translation review.
+
+## TTRPG rulebook research (WI-0012, 2026-12-03)
+
+- **Objective:** an evidence-backed guide for rulebooks that readers keep reading, that teach play, and that support mid-session rulings.
+- **Completed:** `RP-COMM-2026-9D88` (synthesis), `MS-COMM-2026-74F9`, `JR-COMM-2026-6B58`, 10 evidence records, 4 hypotheses (CA84, CEE9, 77D1, 915E), proposed reader test `EX-COMM-2026-C78D`, and `research/analyses/ttrpg-rulebooks/` (register, author's guide with a one-page editorial pass, editorial demonstration, Aevor application).
+- **Not done:** no participant test has been run, and no second coder has checked the readings. Paid or print texts (CoC Keeper Rulebook, PF Beginner Box, Blades print book, MÖRK BORG) were not read.
+- **Next action:** freeze the optional continuation texts and filler rules, clear the RQ-COMM-004 gate, then run the 8-reader pilot of `EX-COMM-2026-C78D`.
+
+## Plain rules, fast lookup, and rapid rulings (WI-0013, 2026-12-03)
+
+- **Objective:** research how to explain rules plainly, make them fast to look up, and resolve rules questions quickly, drawing on medicine, engineering, law and sport as well as games.
+- **Completed:**
+  - `RP-COMM-2026-EA73` (synthesis), `MS-COMM-2026-940A`, `JR-COMM-2026-4AD6`;
+  - 11 evidence records;
+  - 5 hypotheses (DE95, 2436, 51DA, 7749, 40F3);
+  - proposed lookup test `EX-COMM-2026-9D96`;
+  - `research/analyses/rule-lookup/`: the cross-discipline register, the playbook with a one-page pass, a format demonstration with a table ruling card, and an Aevor application.
+- **Corrections recorded:**
+  - Register §7 corrects widely repeated claims.
+  - The new demonstration records an unevenly applied R7 check in WI-0012's demonstration. The WI-0012 file is unchanged.
+- **Not done:**
+  - No participant or table data.
+  - No second coder.
+  - Several landmark studies and paywalled standards were read only second-hand (marked S).
+- **Next action:** clear RQ-COMM-004, then run the 12-reader pilot of `EX-COMM-2026-9D96`, alongside the `EX-COMM-2026-C78D` pilot.

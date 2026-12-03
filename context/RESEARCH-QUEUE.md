@@ -14,6 +14,7 @@ The model is governed by `DF-COMM-2026-0001`.
 | P1 | RQ-COMM-006 | Is the proposed experiment feasible and sensitive? | Idea | Low | RQ-001, RQ-003, RQ-004 | pilot without floor/ceiling effects |
 | P1 | RQ-COMM-012 | What boundaries distinguish ethical persuasion from manipulation? | Idea | Low | representative use cases | abuse cases and red lines |
 | P1 | RQ-COMM-013 | Which explanatory-progression mechanisms recur across domains, and where do they fail to transfer? | Deep Investigation | Medium for textual patterns; Low for effects | independent coding and RP-002 measures | second-rater rubric check, then preregister one audience comparison |
+| P2 | RQ-COMM-014 | When a reader already understands a rulebook passage, what makes them choose to read on — without losing comprehension, transfer, or lookup? How are rules made fast to find and settled quickly in live use? | Deep Investigation | Medium for textual patterns and lab format effects; Low for reader effects and ruling protocols | RQ-004 gate for participants; RQ-003 measures | run EX-COMM-2026-C78D pilot (8 readers) and EX-COMM-2026-9D96 pilot (12 readers), then main runs |
 | P2 | RQ-COMM-002 | What does Communication Engineering add beyond adjacent fields? | Idea | Low | two empirical cycles | comparative boundary analysis |
 | P2 | RQ-COMM-007 | What effects do controlled communication variants cause? | Idea | Low | RQ-006 | controlled comparison |
 | P2 | RQ-COMM-008 | What functional communication taxonomy is useful and reliable? | Idea | Low | RQ-002, RQ-007 | classification criteria and agreement test |
@@ -25,6 +26,12 @@ The model is governed by `DF-COMM-2026-0001`.
 
 - **Highest-value work:** obtain named-audience/task evidence for RQ-COMM-001,
   then use it to complete task-specific validation for RQ-COMM-003.
+- **Rulebook stream:** `MS-COMM-2026-74F9` is complete as `RP-COMM-2026-9D88`
+  (TTRPG rulebooks: engagement, teaching, lookup). Its guide is evidence-labeled;
+  reader effects await `EX-COMM-2026-C78D`. `MS-COMM-2026-940A` extends it
+  as `RP-COMM-2026-EA73` (plain rules, fast lookup and rapid rulings, drawing on
+  medicine, engineering, law and sport), with a labeled playbook; format effects
+  await `EX-COMM-2026-9D96`.
 - **Comparative stream:** `MS-COMM-2026-0003` is the approved program mandate;
   `MS-COMM-2026-0004` is complete as `RP-COMM-2026-572D`. Its patterns are
   textual hypotheses until independent coding and audience testing.
