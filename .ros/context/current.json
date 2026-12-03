@@ -483,10 +483,27 @@
     {
       "id": "WI-0012",
       "type": "task",
-      "state": "active",
-      "semanticState": "active",
-      "evidence": [],
-      "updatedAt": "2026-12-03T14:11:33.000Z",
+      "state": "complete",
+      "semanticState": "complete",
+      "evidence": [
+        {
+          "type": "report",
+          "path": "research/packages/RP-COMM-2026-9D88--ttrpg-rulebook-engagement.md"
+        },
+        {
+          "type": "implementation",
+          "path": "research/analyses/ttrpg-rulebooks/AUTHORS-GUIDE.md"
+        },
+        {
+          "type": "tests",
+          "path": "research/analyses/ttrpg-rulebooks/EDITORIAL-DEMONSTRATION.md"
+        },
+        {
+          "type": "tests",
+          "path": "research/analyses/ttrpg-rulebooks/CORPUS-AND-EVIDENCE-REGISTER.md"
+        }
+      ],
+      "updatedAt": "2026-12-03T14:34:13.000Z",
       "telemetryExecutionIds": [
         "EXE-20261203T141133358Z-b1d39e28"
       ],
@@ -509,12 +526,14 @@
           "status": "verified",
           "mechanism": "git-remote-observation"
         }
-      }
+      },
+      "completedAt": "2026-12-03T14:34:13.000Z",
+      "conclusion": "Research package and guide delivered; specification conformance and source re-checks recorded; reader test proposed, not run"
     }
   ],
   "protocolVersion": "1.0.0",
   "actor": "anthropic/claude-code",
-  "updatedAt": "2026-12-03T14:11:33.000Z",
+  "updatedAt": "2026-12-03T14:34:13.000Z",
   "startedAt": "2026-09-20T19:14:44Z",
   "baselineDirtyPaths": [
     ".ros/locks/57e6cb7412f4ae8ac889c97935eafdeb577425154fe81507a9ba201537ef403e.lock",
