@@ -40,7 +40,7 @@ The Understanding page is informative, not normative; conformance is not a compr
 
 ## Counterevidence
 
-M-20 (better messages did not change outcomes in one setting).
+EV-COMM-2026-BB40 (better messages did not change outcomes in one setting).
 
 ## Reproduction or verification notes
 

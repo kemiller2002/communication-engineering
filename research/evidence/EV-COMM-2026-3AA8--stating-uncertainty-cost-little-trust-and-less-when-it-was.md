@@ -42,7 +42,7 @@ Abstract only. General public and public statistics, not professional peers or c
 
 ## Counterevidence
 
-F-17 finds negative effects when the uncertainty is disagreement among experts.
+EV-COMM-2026-4106 finds negative effects when the uncertainty is disagreement among experts.
 
 ## Reproduction or verification notes
 

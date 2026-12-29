@@ -40,7 +40,7 @@ Mostly fictitious vignettes; moderated by sample, vignette and measure. Reputati
 
 ## Counterevidence
 
-M-14 and M-15 show that timing and self-explanation can still matter.
+EV-COMM-2026-6849 and EV-COMM-2026-08CB show that timing and self-explanation can still matter.
 
 ## Reproduction or verification notes
 

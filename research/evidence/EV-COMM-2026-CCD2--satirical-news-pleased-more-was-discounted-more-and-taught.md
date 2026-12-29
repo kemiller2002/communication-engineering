@@ -40,7 +40,7 @@ Abstract only. News satire, not wit within a serious document.
 
 ## Counterevidence
 
-Persuasion effects were stronger in some groups. M-23: deadpan satire can be read as sincere.
+Persuasion effects were stronger in some groups. EV-COMM-2026-E1CF: deadpan satire can be read as sincere.
 
 ## Reproduction or verification notes
 

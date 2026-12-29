@@ -40,7 +40,7 @@ Short scientific explanations, laypeople, abstract only. The abstract limits the
 
 ## Counterevidence
 
-G-14 shows the opposite surface, simplicity, also raising confidence, so neither register is safe evidence of understanding.
+EV-COMM-2026-F149 shows the opposite surface, simplicity, also raising confidence, so neither register is safe evidence of understanding.
 
 ## Reproduction or verification notes
 

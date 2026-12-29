@@ -40,7 +40,7 @@ Abstract only. The r = .42 figure comes from a selected combination of moderator
 
 ## Counterevidence
 
-C-15 finds larger effects for extended concepts, which conflicts with the single, non-extended optimum here.
+EV-COMM-2026-395B finds larger effects for extended concepts, which conflicts with the single, non-extended optimum here.
 
 ## Reproduction or verification notes
 

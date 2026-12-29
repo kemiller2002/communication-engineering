@@ -40,7 +40,7 @@ Models from before ChatGPT; short profiles. Abstract only; methods and secondary
 
 ## Counterevidence
 
-B-15: experienced users detect well.
+EV-COMM-2026-AE58: experienced users detect well.
 
 ## Reproduction or verification notes
 

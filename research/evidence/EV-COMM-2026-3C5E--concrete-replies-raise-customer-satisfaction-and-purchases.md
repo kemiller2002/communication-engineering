@@ -42,7 +42,7 @@ Customer service speech and messages; field portions are correlational; predates
 
 ## Counterevidence
 
-Particulars can be wrong or irrelevant; see B-10 and B-21.
+Particulars can be wrong or irrelevant; see EV-COMM-2026-2195 and EV-COMM-2026-28A0.
 
 ## Reproduction or verification notes
 

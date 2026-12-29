@@ -40,7 +40,7 @@ We read published extracts, not the whole essay. We searched for a controlled te
 
 ## Counterevidence
 
-C-08 found no advantage for second position when both clauses were independent.
+EV-COMM-2026-6B27 found no advantage for second position when both clauses were independent.
 
 ## Reproduction or verification notes
 

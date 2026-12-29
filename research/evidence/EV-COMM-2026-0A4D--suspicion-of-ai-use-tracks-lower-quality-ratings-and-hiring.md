@@ -40,7 +40,7 @@ Style was randomized; suspicion was measured, so the suspicion-to-quality link i
 
 ## Counterevidence
 
-B-05 and B-06 show unlabeled AI text rated higher than human text.
+EV-COMM-2026-F920 and EV-COMM-2026-02E7 show unlabeled AI text rated higher than human text.
 
 ## Reproduction or verification notes
 

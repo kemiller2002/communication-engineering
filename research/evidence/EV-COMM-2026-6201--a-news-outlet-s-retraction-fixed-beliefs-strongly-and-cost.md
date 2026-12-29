@@ -40,7 +40,7 @@ One disputed story and one outlet (CBC). The baseline is a control group that sa
 
 ## Counterevidence
 
-F-19 finds higher trust, against a different comparison.
+EV-COMM-2026-2822 finds higher trust, against a different comparison.
 
 ## Reproduction or verification notes
 

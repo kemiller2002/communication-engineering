@@ -40,7 +40,7 @@ The company sells the detector and uses its own threshold. Search-based sample. 
 
 ## Counterevidence
 
-F-04 cites a different 2026 estimate of more than 40% of long posts, from another detector and definition. Reddit was measured far lower (abstract only, doi 10.1016/j.osnem.2026.100355).
+EV-COMM-2026-6BFD cites a different 2026 estimate of more than 40% of long posts, from another detector and definition. Reddit was measured far lower (abstract only, doi 10.1016/j.osnem.2026.100355).
 
 ## Reproduction or verification notes
 

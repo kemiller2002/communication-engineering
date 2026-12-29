@@ -40,7 +40,7 @@ Famous poems, some centuries old, are hard for non-experts; imitations are easie
 
 ## Counterevidence
 
-B-07: MFA-trained readers strongly preferred human writing over prompted AI.
+EV-COMM-2026-7B66: MFA-trained readers strongly preferred human writing over prompted AI.
 
 ## Reproduction or verification notes
 

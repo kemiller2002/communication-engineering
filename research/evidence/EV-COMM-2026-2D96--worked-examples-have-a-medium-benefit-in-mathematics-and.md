@@ -40,7 +40,7 @@ Mathematics only; abstract read through ERIC; applying it to rulebooks is an ext
 
 ## Counterevidence
 
-E-08: help of this kind reverses for experts. E-09: trying first can win when teaching follows.
+EV-COMM-2026-2690: help of this kind reverses for experts. EV-COMM-2026-41BA: trying first can win when teaching follows.
 
 ## Reproduction or verification notes
 

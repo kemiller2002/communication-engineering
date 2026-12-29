@@ -40,7 +40,7 @@ Older models; diversity metrics rather than reader judgments.
 
 ## Counterevidence
 
-H-18 argues that style adoption reaches the person's writing too.
+EV-COMM-2026-1DBD argues that style adoption reaches the person's writing too.
 
 ## Reproduction or verification notes
 

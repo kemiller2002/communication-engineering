@@ -40,7 +40,7 @@ Fictional reports, one laboratory group. Not tested for defamatory, private or d
 
 ## Counterevidence
 
-Practitioner advice to avoid repetition; M-29 finds that repetition before correction makes the task harder.
+Practitioner advice to avoid repetition; EV-COMM-2026-21A1 finds that repetition before correction makes the task harder.
 
 ## Reproduction or verification notes
 

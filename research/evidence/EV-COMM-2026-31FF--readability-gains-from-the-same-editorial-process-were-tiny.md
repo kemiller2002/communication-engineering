@@ -40,7 +40,7 @@ No control group; formula scores rather than comprehension; one journal in 1992.
 
 ## Counterevidence
 
-H-04 finds a significant Flesch gain at the editing step in another journal.
+EV-COMM-2026-D33D finds a significant Flesch gain at the editing step in another journal.
 
 ## Reproduction or verification notes
 

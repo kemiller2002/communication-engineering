@@ -40,7 +40,7 @@ Abstract only. Short, unfamiliar sayings about behavior, not arguments or docume
 
 ## Counterevidence
 
-C-03 found that a similar instruction did not reduce the effect.
+EV-COMM-2026-DBDC found that a similar instruction did not reduce the effect.
 
 ## Reproduction or verification notes
 

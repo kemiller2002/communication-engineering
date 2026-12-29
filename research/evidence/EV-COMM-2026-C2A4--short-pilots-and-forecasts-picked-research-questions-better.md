@@ -40,7 +40,7 @@ Single-author preprint, not peer reviewed; abstract only. One narrow field where
 
 ## Counterevidence
 
-Distant transfer matched plain prompting here, which is milder than the negative result in A-05.
+Distant transfer matched plain prompting here, which is milder than the negative result in EV-COMM-2026-C9D3.
 
 ## Reproduction or verification notes
 

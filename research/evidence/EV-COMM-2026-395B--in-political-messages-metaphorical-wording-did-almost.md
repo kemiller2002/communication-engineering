@@ -40,7 +40,7 @@ Political topics only. The authors report mixed publication-bias diagnostics.
 
 ## Counterevidence
 
-C-13 found the largest effects for single, non-extended metaphors.
+EV-COMM-2026-E4EC found the largest effects for single, non-extended metaphors.
 
 ## Reproduction or verification notes
 

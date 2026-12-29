@@ -40,7 +40,7 @@ Undated documentation; it does not describe the paid longer-post limit. X's Help
 
 ## Counterevidence
 
-F-26 reports longer formats.
+EV-COMM-2026-B3C1 reports longer formats.
 
 ## Reproduction or verification notes
 

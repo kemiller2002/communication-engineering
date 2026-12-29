@@ -40,7 +40,7 @@ Undated page; year taken from the page footer. States intent, not enforcement or
 
 ## Counterevidence
 
-F-04 shows such requests were associated with more engagement in data to February 2026.
+EV-COMM-2026-6BFD shows such requests were associated with more engagement in data to February 2026.
 
 ## Reproduction or verification notes
 

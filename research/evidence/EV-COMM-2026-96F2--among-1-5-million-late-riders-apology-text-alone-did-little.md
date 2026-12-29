@@ -40,7 +40,7 @@ Figures are from the December 2018 preprint, not the published version, which st
 
 ## Counterevidence
 
-M-11 (positive stated intentions).
+EV-COMM-2026-168D (positive stated intentions).
 
 ## Reproduction or verification notes
 

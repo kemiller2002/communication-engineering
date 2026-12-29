@@ -40,7 +40,7 @@ Read in Croatian with the authors' English abstract. The modified gap is numeric
 
 ## Counterevidence
 
-C-01 reports attenuation under a caution.
+EV-COMM-2026-790F reports attenuation under a caution.
 
 ## Reproduction or verification notes
 

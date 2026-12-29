@@ -40,7 +40,7 @@ Abstract only. Not a within-author design. Engagement only.
 
 ## Counterevidence
 
-F-04 finds a small negative hashtag coefficient within authors.
+EV-COMM-2026-6BFD finds a small negative hashtag coefficient within authors.
 
 ## Reproduction or verification notes
 

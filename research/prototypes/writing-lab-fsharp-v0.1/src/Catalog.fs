@@ -145,6 +145,10 @@ let dispositionProblems exists (expected: string list) (rows: JsonNode list) =
           for a in strings "artifacts" r do
               if a.Contains '/' && not (exists a) then $"""{f "label" r}: artifact not found: {a}""" ]
 
+/// Replace bare workstream keys in running text with canonical identifiers.
+let resolveKeys (known: string -> string option) (text: string) =
+    Regex.Replace(text, @"\b[A-M]-(\d{2}|P\d+)\b", fun (m: Match) -> if m.Value.Contains "-P" then patternId m.Value else known m.Value |> Option.defaultValue m.Value)
+
 // ---- effects --------------------------------------------------------------------------------------------------
 
 let private read (path: string) = File.ReadAllText path
@@ -181,11 +185,14 @@ let evidence (root: string) =
         |> List.map (fun v -> f "key" v, f "status" v) |> Map.ofList
     let target = Path.Combine(root, "research/evidence")
     let owners = ids |> Map.toList |> List.map fst
+    let resolveBody (text: string) =
+        let cut = text.LastIndexOf "Workstream key:"
+        resolveKeys (fun k -> Map.tryFind k alias |> Option.bind (fun o -> Map.tryFind o ids)) (text.Substring(0, cut)) + text.Substring cut
     owners
     |> List.iter (fun key ->
         let extra = records |> List.filter (fun r -> alias[f "key" r] = key && f "key" r <> key)
         let note = Json.field key notes |> Option.bind Json.asString
-        File.WriteAllText(Path.Combine(target, fileName ids byKey key), evidenceFile ids[key] extra note (Map.tryFind key verdicts |> Option.defaultValue "not run") byKey[key]))
+        File.WriteAllText(Path.Combine(target, fileName ids byKey key), evidenceFile ids[key] extra note (Map.tryFind key verdicts |> Option.defaultValue "not run") byKey[key] |> resolveBody))
     File.WriteAllText(idFile, Json.render (Json.obj' (ids |> Map.toList |> List.map (fun (k, v) -> k, Json.str v))) + "\n")
     printfn "%d evidence records written, %d duplicate readings merged" owners.Length (records.Length - owners.Length)
 
@@ -239,7 +246,8 @@ let patterns (root: string) =
         "| ID | Pattern | Use it to | Maturity |\n|---|---|---|---|\n"
         + (all |> List.map (fun p -> $"""| {patternId (f "key" p)} | {f "name" p} | {f "purpose" p} | {(f "maturity" p).Split([| ' '; ';' |])[0]} |""") |> String.concat "\n")
     let body = groups |> List.map (fun (title, s) -> $"## {title}\n\n" + (all |> List.filter (fun p -> (f "key" p).StartsWith s) |> List.map card |> String.concat "\n"))
-    File.WriteAllText(Path.Combine(root, "research/frameworks/writing/WRITING-PATTERN-LIBRARY.md"), preface.TrimEnd() + "\n\n## Index\n\n" + index + "\n\n" + (String.concat "\n" body).TrimEnd() + "\n")
+    let resolve = resolveKeys (fun k -> Map.tryFind k alias |> Option.bind (fun o -> Map.tryFind o ids))
+    File.WriteAllText(Path.Combine(root, "research/frameworks/writing/WRITING-PATTERN-LIBRARY.md"), preface.TrimEnd() + "\n\n## Index\n\n" + index + "\n\n" + resolve ((String.concat "\n" body).TrimEnd()) + "\n")
     printfn "%d patterns, %d problems" all.Length problems.Length
     problems.Length
 
@@ -266,6 +274,6 @@ let matrix (root: string) =
     let preface = Path.Combine(work, "traceability-preface.md") |> read
     File.WriteAllText(Path.Combine(work, "REQUIREMENTS-TRACEABILITY-MATRIX.md"),
                       preface.TrimEnd() + "\n\n## Counts\n\n| Status | Labels |\n|---|---|\n" + counts
-                      + "\n\n## Matrix\n\n| Label | Requirement (shortened) | Status | What we found or built | Gap | Next | Artifacts |\n|---|---|---|---|---|---|---|\n" + (lines |> List.map snd |> String.concat "\n") + "\n")
+                      + "\n\n## Matrix\n\n| Label | Requirement (shortened) | Status | What we found or built | Gap | Next | Artifacts |\n|---|---|---|---|---|---|---|\n" + resolveKeys (fun k -> Map.tryFind k alias |> Option.bind (fun o -> Map.tryFind o ids)) (lines |> List.map snd |> String.concat "\n") + "\n")
     printfn "%d labels, %d problems" expected.Length problems.Length
     problems.Length

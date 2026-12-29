@@ -40,7 +40,7 @@ Reasoning benchmarks and 2023 models; writing was not tested. Newer models may d
 
 ## Counterevidence
 
-H-20 reports gains on preference tasks.
+EV-COMM-2026-EC8B reports gains on preference tasks.
 
 ## Reproduction or verification notes
 

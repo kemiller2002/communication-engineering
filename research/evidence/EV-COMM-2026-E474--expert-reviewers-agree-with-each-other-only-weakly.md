@@ -40,7 +40,7 @@ Judgments of scientific merit, not prose. Some disagreement is deliberate becaus
 
 ## Counterevidence
 
-H-11 found moderate agreement (Kendall's W 0.505) among professional writers ranking variants of the same paragraph.
+EV-COMM-2026-B7A2 found moderate agreement (Kendall's W 0.505) among professional writers ranking variants of the same paragraph.
 
 ## Reproduction or verification notes
 

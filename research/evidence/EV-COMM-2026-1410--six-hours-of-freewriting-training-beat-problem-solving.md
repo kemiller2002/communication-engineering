@@ -40,7 +40,7 @@ Dissertation abstract only. Tiny sample, no untrained control reported in the ab
 
 ## Counterevidence
 
-A-15 and A-18 favor planning before drafting.
+EV-COMM-2026-C6D8 and EV-COMM-2026-5BAD favor planning before drafting.
 
 ## Reproduction or verification notes
 

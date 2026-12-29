@@ -40,7 +40,7 @@ One field, one model generation. Human ideas were written within ten days and se
 
 ## Counterevidence
 
-A-23 reverses the ranking on several measures after execution.
+EV-COMM-2026-FDEA reverses the ranking on several measures after execution.
 
 ## Reproduction or verification notes
 

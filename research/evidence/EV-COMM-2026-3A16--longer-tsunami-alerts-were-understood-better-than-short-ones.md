@@ -40,7 +40,7 @@ Length and content changed together. Intentions under no threat. Study class inf
 
 ## Counterevidence
 
-M-20 (longer, clearer messages did not help novices).
+EV-COMM-2026-BB40 (longer, clearer messages did not help novices).
 
 ## Reproduction or verification notes
 

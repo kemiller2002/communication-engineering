@@ -40,7 +40,7 @@ Abstract only. Cases were chosen because they were famous, so the pattern was no
 
 ## Counterevidence
 
-A-08 shows how an interesting claim can spread on contested data.
+EV-COMM-2026-E3B5 shows how an interesting claim can spread on contested data.
 
 ## Reproduction or verification notes
 

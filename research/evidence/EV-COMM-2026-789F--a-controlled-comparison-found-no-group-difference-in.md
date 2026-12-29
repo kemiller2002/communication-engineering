@@ -40,7 +40,7 @@ Advanced graduate writers only; a null result in a sample of unreported size is 
 
 ## Counterevidence
 
-M-03 finds that rhetorical convention does change what readers recall, so writer transfer and reader effect must be kept apart.
+EV-COMM-2026-6D11 finds that rhetorical convention does change what readers recall, so writer transfer and reader effect must be kept apart.
 
 ## Reproduction or verification notes
 

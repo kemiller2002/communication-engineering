@@ -162,3 +162,28 @@ let ideaStyle judges checker topicFile outDir =
                       let mine = finals |> List.filter (fun ((x, _, _, _), _) -> x = k) |> List.map snd
                       Json.obj' [ "cell", Json.str k; "pieces", Json.int' mine.Length; "meanWords", Json.num (mine |> List.map (Text.wordCount >> float) |> Stats.mean)
                                   "unsupportedPerPiece", Json.num (issues |> List.filter (fun (x, _) -> x = k) |> List.map snd |> Stats.mean); "habitsPer1000Words", habits mine ] ] ])
+
+// ---- EX-W6 ----------------------------------------------------------------------------------------------------
+
+/// The finished portfolio samples against the ordinary drafts already produced by EX-W2.
+let portfolio judges checker packDir finalsDir (seven: string) outDir =
+    let packs = Packs.load packDir
+    let finals = packs |> List.map (fun p -> p, (File.ReadAllText(Path.Combine(finalsDir, p.Id + ".md"))).Trim())
+    let ordinary = [ for p in packs do for w in Runs.writers do for s in samples -> (p, w, s), Runs.request $"w2|A|{p.Id}|{s}" w Packs.writerSystem (Packs.ordinaryPrompt p) ]
+    let drafts = texts ordinary (ordinary |> List.map snd |> Runs.run seven "pieces.jsonl")
+    let final' = finals |> List.map (fun (p, t) -> p.Id, t) |> Map.ofList
+    let items = drafts |> List.map (fun ((p, w, s), t) -> (p.Id, w), Calibration.readerQuestion p, ({ Id = $"final|{p.Id}|{w}|{s}"; A = final'[p.Id]; B = t }: Judging.Comparison))
+    let scores, judgeReplies = judgeAll outDir judges true items
+    let checks = finals |> List.map (fun (p, t) -> p.Id, Runs.request $"w6|check|{p.Id}" checker Calibration.checkSystem (Calibration.checkPrompt p t))
+    let checkReplies = checks |> List.map snd |> Runs.run outDir "checks.jsonl"
+    let row label keep =
+        let rows = scores |> List.filter (fun (j, (p, w), _) -> keep (j, p, w)) |> List.map (fun (_, (p, _), s) -> p, s)
+        Json.obj' ([ "slice", Json.str label; "judgments", Json.int' rows.Length ] @ estimate ("w6" + label) (grouped id rows))
+    let found =
+        texts checks checkReplies
+        |> List.choose (fun (id, t) -> Calibration.parseCheck t |> Option.map (fun c -> id, c))
+        |> List.map (fun (id, c) -> Json.obj' [ "pack", Json.str id; "distorted", Json.arr (c.Distorted |> List.map Json.str); "unsupported", Json.arr (c.Unsupported |> List.map Json.str); "omittedLimits", Json.arr (c.OmittedLimits |> List.map Json.str); "words", Json.int' (Text.wordCount final'[id]) ])
+    Runs.writeSummary outDir "summary.json"
+        (Json.obj' [ "experiment", Json.str "EX-W6 portfolio samples against ordinary drafts"; "costUsd", Json.num (Model.totalCost (judgeReplies @ checkReplies))
+                     "comparisons", Json.arr ([ row "all" (fun _ -> true) ] @ (judges |> List.map (fun j -> row $"judge {j}" (fun (x, _, _) -> x = j))) @ (Runs.writers |> List.map (fun w -> row $"writer {w}" (fun (_, _, x) -> x = w))) @ (packs |> List.map (fun p -> row p.Id (fun (_, q, _) -> q = p.Id))))
+                     "checks", Json.arr found ])

@@ -40,7 +40,7 @@ Read in version 3, results and ablation sections. Python repositories; issue-fix
 
 ## Counterevidence
 
-J-20 found lower runtime with AGENTS.md. The knowledge-store literature note records +4% for developer files, from an earlier version; version 3 says 2.4%, not significant.
+EV-COMM-2026-1F02 found lower runtime with AGENTS.md. The knowledge-store literature note records +4% for developer files, from an earlier version; version 3 says 2.4%, not significant.
 
 ## Reproduction or verification notes
 

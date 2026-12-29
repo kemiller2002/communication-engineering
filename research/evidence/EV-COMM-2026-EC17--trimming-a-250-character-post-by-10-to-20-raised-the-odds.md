@@ -40,7 +40,7 @@ The outcome is raters' guess about retweets, not actual sharing or comprehension
 
 ## Counterevidence
 
-F-02 finds longer versions shared more; F-04 finds longer LinkedIn posts drew more engagement.
+EV-COMM-2026-C8A2 finds longer versions shared more; EV-COMM-2026-6BFD finds longer LinkedIn posts drew more engagement.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ No study cited on the page read; page undated, so the year is the year of retrie
 
 ## Counterevidence
 
-E-01 combined learning and later reference in one manual and did well.
+EV-COMM-2026-A20B combined learning and later reference in one manual and did well.
 
 ## Reproduction or verification notes
 

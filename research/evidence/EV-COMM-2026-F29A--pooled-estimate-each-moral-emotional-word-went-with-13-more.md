@@ -40,7 +40,7 @@ Abstract only. Observational. Shares, not trust or accuracy. Political topics. A
 
 ## Counterevidence
 
-F-12.
+EV-COMM-2026-6569.
 
 ## Reproduction or verification notes
 

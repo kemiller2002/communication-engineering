@@ -40,7 +40,7 @@ Abstract only. Describes what writers do, not what helps readers.
 
 ## Counterevidence
 
-J-05: at the scale of a clause, smoothing is well supported.
+EV-COMM-2026-5027: at the scale of a clause, smoothing is well supported.
 
 ## Reproduction or verification notes
 

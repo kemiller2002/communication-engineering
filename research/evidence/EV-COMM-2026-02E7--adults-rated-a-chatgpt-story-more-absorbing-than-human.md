@@ -40,7 +40,7 @@ Small number of stories, so story choice may drive the text effect. Abstract onl
 
 ## Counterevidence
 
-B-07 expert readers.
+EV-COMM-2026-7B66 expert readers.
 
 ## Reproduction or verification notes
 

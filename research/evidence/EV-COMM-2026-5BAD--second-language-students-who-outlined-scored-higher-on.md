@@ -24,7 +24,7 @@ Outlining improved overall quality, content and organization; freewriting improv
 
 ## Exact claim supported or contradicted
 
-Contradicts A-17 on content, in a different population and task.
+Contradicts EV-COMM-2026-1410 on content, in a different population and task.
 
 ## Source provenance
 
@@ -40,7 +40,7 @@ Effects this large are implausible for a brief instruction and call for replicat
 
 ## Counterevidence
 
-A-17.
+EV-COMM-2026-1410.
 
 ## Reproduction or verification notes
 

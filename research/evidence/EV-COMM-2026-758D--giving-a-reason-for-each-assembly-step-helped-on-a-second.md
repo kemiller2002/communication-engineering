@@ -40,7 +40,7 @@ Abstract only; assembly tasks; immediate transfer.
 
 ## Counterevidence
 
-E-06.
+EV-COMM-2026-B443.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Hypothetical company, stated intentions, immediate measurement. Effect sizes not
 
 ## Counterevidence
 
-M-09, M-10 and M-12.
+EV-COMM-2026-7D99, EV-COMM-2026-A618 and EV-COMM-2026-96F2.
 
 ## Reproduction or verification notes
 

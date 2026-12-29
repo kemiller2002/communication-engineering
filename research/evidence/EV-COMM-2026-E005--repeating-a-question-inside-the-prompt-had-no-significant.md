@@ -40,7 +40,7 @@ Abstract only; repeats the question, not the document.
 
 ## Counterevidence
 
-J-17 reports gains from repeating the full prompt.
+EV-COMM-2026-3607 reports gains from repeating the full prompt.
 
 ## Reproduction or verification notes
 

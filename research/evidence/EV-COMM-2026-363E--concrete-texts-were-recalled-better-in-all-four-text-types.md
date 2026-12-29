@@ -40,7 +40,7 @@ Abstract only. Different texts, not matched versions, so topic and concreteness 
 
 ## Counterevidence
 
-C-20: concrete interest that is irrelevant lowers learning. D-12: concreteness also raises perceived truth.
+EV-COMM-2026-01E1: concrete interest that is irrelevant lowers learning. EV-COMM-2026-4422: concreteness also raises perceived truth.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Abstract only, working-paper version. Print advertising.
 
 ## Counterevidence
 
-C-13 and C-14 pool mostly attentive readers.
+EV-COMM-2026-E4EC and EV-COMM-2026-A0BB pool mostly attentive readers.
 
 ## Reproduction or verification notes
 

@@ -44,7 +44,7 @@ The article could not be opened. Numbers are second-hand and should be checked b
 
 ## Counterevidence
 
-C-20 found harm reduced when details came at the end. Wesenberg et al. (2025, doi 10.1111/bjep.70022, abstract read) found that marking details as separate from the topic mitigated the harm to transfer.
+EV-COMM-2026-01E1 found harm reduced when details came at the end. Wesenberg et al. (2025, doi 10.1111/bjep.70022, abstract read) found that marking details as separate from the topic mitigated the harm to transfer.
 
 ## Reproduction or verification notes
 

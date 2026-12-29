@@ -40,7 +40,7 @@ The publisher sells LinkedIn posting software. Sample is not random. Monthly key
 
 ## Counterevidence
 
-F-04 found a comment-request advantage in earlier data.
+EV-COMM-2026-6BFD found a comment-request advantage in earlier data.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Abstract only. Two older experiments. Measures judgment bias, not idea quality.
 
 ## Counterevidence
 
-A-14 finds that assigned opposition is weaker than real dissent.
+EV-COMM-2026-5FEC finds that assigned opposition is weaker than real dissent.
 
 ## Reproduction or verification notes
 

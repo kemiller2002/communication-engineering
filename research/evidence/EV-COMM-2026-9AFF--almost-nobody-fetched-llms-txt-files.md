@@ -40,7 +40,7 @@ Read through a page-extraction tool. Vendor customers skew technical; a fetch do
 
 ## Counterevidence
 
-J-23 attributes agents' tolerance of a broken link partly to a full-text machine file.
+EV-COMM-2026-ABB8 attributes agents' tolerance of a broken link partly to a full-text machine file.
 
 ## Reproduction or verification notes
 

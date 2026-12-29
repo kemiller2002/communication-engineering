@@ -40,7 +40,7 @@ Read through a fetch tool that summarizes the page, because direct download was 
 
 ## Counterevidence
 
-Freelance platform studies show much sharper falls (L-04, L-05).
+Freelance platform studies show much sharper falls (EV-COMM-2026-E214, EV-COMM-2026-109F).
 
 ## Reproduction or verification notes
 

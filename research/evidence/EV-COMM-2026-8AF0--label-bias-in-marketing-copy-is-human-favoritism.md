@@ -40,7 +40,7 @@ Perceived quality, not sales; one 2023 model. No participant count in the abstra
 
 ## Counterevidence
 
-B-02 and B-04 report penalties for AI use itself.
+EV-COMM-2026-E596 and EV-COMM-2026-8190 report penalties for AI use itself.
 
 ## Reproduction or verification notes
 

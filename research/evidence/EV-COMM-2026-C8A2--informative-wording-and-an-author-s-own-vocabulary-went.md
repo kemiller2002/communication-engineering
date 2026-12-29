@@ -28,7 +28,7 @@ Supports adding information and keeping one's own vocabulary. It contradicts the
 
 ## Source provenance
 
-quasi-experiment; Same as F-01. Read at the source, by section where the source is long.
+quasi-experiment; Same as EV-COMM-2026-78FC. Read at the source, by section where the source is long.
 
 ## Relevant excerpt or data
 
@@ -40,7 +40,7 @@ Correlational within pairs. Direction of effect is reported here but not size, b
 
 ## Counterevidence
 
-F-13 finds that shortening long posts raises predicted retweets. F-05 finds that a request for engagement can become a penalty.
+EV-COMM-2026-EC17 finds that shortening long posts raises predicted retweets. EV-COMM-2026-1136 finds that a request for engagement can become a penalty.
 
 ## Reproduction or verification notes
 

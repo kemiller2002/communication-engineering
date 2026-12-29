@@ -40,7 +40,7 @@ Abstract only. Small repository sample.
 
 ## Counterevidence
 
-J-19 found higher cost on different benchmarks.
+EV-COMM-2026-18DE found higher cost on different benchmarks.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Two small student samples and one kind of enriched text. Abstract only; effect s
 
 ## Counterevidence
 
-G-03 finds an overall advantage for narrative over exposition across a much larger literature.
+EV-COMM-2026-DE33 finds an overall advantage for narrative over exposition across a much larger literature.
 
 ## Reproduction or verification notes
 

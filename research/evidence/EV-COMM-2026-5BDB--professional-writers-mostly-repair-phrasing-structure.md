@@ -40,7 +40,7 @@ Judges were the same population as the editors; no lay readers and no comprehens
 
 ## Counterevidence
 
-B-05 to B-07 lay readers.
+EV-COMM-2026-F920 to EV-COMM-2026-7B66 lay readers.
 
 ## Reproduction or verification notes
 

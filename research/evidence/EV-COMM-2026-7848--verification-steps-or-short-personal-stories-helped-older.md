@@ -40,7 +40,7 @@ Small sample across three versions; abstract says "can positively affect" and do
 
 ## Counterevidence
 
-E-10. Earlier work by the same group (10.1109/IPCC.2007.4464078) found effects depended on task and users.
+EV-COMM-2026-81FF. Earlier work by the same group (10.1109/IPCC.2007.4464078) found effects depended on task and users.
 
 ## Reproduction or verification notes
 

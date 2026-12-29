@@ -40,7 +40,7 @@ Abstract only; single author preprint.
 
 ## Counterevidence
 
-J-16 reports up to 20x compression with little performance loss on four datasets.
+EV-COMM-2026-254D reports up to 20x compression with little performance loss on four datasets.
 
 ## Reproduction or verification notes
 

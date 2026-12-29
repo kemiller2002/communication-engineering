@@ -40,7 +40,7 @@ Abstract only. Compares synthesis against self-directed search, so it confounds 
 
 ## Counterevidence
 
-J-01 found summaries superior for retaining main points.
+EV-COMM-2026-CFDA found summaries superior for retaining main points.
 
 ## Reproduction or verification notes
 

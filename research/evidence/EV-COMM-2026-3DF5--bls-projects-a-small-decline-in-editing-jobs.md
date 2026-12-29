@@ -40,7 +40,7 @@ Read through a fetch tool that summarizes the page, because direct download was 
 
 ## Counterevidence
 
-L-05 found no significant fall in one platform's editing cluster.
+EV-COMM-2026-109F found no significant fall in one platform's editing cluster.
 
 ## Reproduction or verification notes
 

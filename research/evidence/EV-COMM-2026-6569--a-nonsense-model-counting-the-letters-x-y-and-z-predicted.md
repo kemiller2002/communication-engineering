@@ -36,11 +36,11 @@ XYZ contagion appeared in four of six corpora and beat the multi-variable moral 
 
 ## Limitations
 
-The accepted manuscript was read by targeted sections. The later meta-analysis (F-11) reports that moral contagion beats nonsense models.
+The accepted manuscript was read by targeted sections. The later meta-analysis (EV-COMM-2026-F29A) reports that moral contagion beats nonsense models.
 
 ## Counterevidence
 
-F-11.
+EV-COMM-2026-F29A.
 
 ## Reproduction or verification notes
 

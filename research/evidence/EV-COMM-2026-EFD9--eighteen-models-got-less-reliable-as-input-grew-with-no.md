@@ -40,7 +40,7 @@ Vendor technical report read through a page-extraction tool, not peer reviewed. 
 
 ## Counterevidence
 
-J-14 found a strong position effect in 2023 models.
+EV-COMM-2026-D4A1 found a strong position effect in 2023 models.
 
 ## Reproduction or verification notes
 

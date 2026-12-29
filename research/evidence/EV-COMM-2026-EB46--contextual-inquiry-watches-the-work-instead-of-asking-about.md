@@ -40,7 +40,7 @@ Practitioner argument by the method's authors.
 
 ## Counterevidence
 
-None tested here; I-14 points the same way.
+None tested here; EV-COMM-2026-FF1E points the same way.
 
 ## Reproduction or verification notes
 

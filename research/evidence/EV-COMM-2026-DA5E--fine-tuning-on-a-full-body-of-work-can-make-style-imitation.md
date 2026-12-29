@@ -24,7 +24,7 @@ With prompting alone, expert readers strongly preferred human writers on stylist
 
 ## Exact claim supported or contradicted
 
-The limit in H-15 belongs to prompting, not to models in general. That makes consent and revocation more important, because the capability is real and cheap.
+The limit in EV-COMM-2026-963F belongs to prompting, not to models in general. That makes consent and revocation more important, because the capability is real and cheap.
 
 ## Source provenance
 

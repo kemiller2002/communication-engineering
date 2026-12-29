@@ -40,7 +40,7 @@ Vendor survey; the method section does not say how respondents were recruited. S
 
 ## Counterevidence
 
-L-25: a third of assistant questions still could not be fully answered.
+EV-COMM-2026-E14C: a third of assistant questions still could not be fully answered.
 
 ## Reproduction or verification notes
 

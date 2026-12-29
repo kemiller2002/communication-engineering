@@ -40,7 +40,7 @@ Weak statistical evidence; stated engagement. Abstract only; methods and seconda
 
 ## Counterevidence
 
-B-02 and B-04.
+EV-COMM-2026-E596 and EV-COMM-2026-8190.
 
 ## Reproduction or verification notes
 

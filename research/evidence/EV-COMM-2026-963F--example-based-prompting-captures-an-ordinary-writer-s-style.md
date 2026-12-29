@@ -40,7 +40,7 @@ Success is judged by classifiers trained on the authors, not by readers or the a
 
 ## Counterevidence
 
-H-16 shows that training on complete works can reverse the result for published novelists.
+EV-COMM-2026-DA5E shows that training on complete works can reverse the result for published novelists.
 
 ## Reproduction or verification notes
 

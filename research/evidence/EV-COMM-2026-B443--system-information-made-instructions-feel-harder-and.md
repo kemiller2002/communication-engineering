@@ -40,7 +40,7 @@ Abstract only; fictitious machine; immediate use; sample not seen.
 
 ## Counterevidence
 
-E-04 and E-05 report gains when the explanation supports inference.
+EV-COMM-2026-5663 and EV-COMM-2026-758D report gains when the explanation supports inference.
 
 ## Reproduction or verification notes
 

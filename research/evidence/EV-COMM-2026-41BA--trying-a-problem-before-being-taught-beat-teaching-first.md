@@ -40,7 +40,7 @@ Classroom learning with instruction guaranteed; one author founded the method.
 
 ## Counterevidence
 
-E-07 favors worked examples for novices.
+EV-COMM-2026-2D96 favors worked examples for novices.
 
 ## Reproduction or verification notes
 

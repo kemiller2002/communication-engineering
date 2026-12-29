@@ -40,7 +40,7 @@ One text, one student sample, abstract only. The abstract hedges: mitigated and 
 
 ## Counterevidence
 
-G-04 supports removal as the safer default.
+EV-COMM-2026-81FF supports removal as the safer default.
 
 ## Reproduction or verification notes
 

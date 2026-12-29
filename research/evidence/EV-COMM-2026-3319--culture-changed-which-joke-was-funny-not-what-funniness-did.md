@@ -40,7 +40,7 @@ Two countries, invented advertisements, attitudes only. Abstract only.
 
 ## Counterevidence
 
-M-23 shows perceived funniness can coexist with misreading.
+EV-COMM-2026-E1CF shows perceived funniness can coexist with misreading.
 
 ## Reproduction or verification notes
 

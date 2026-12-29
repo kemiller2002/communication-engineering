@@ -42,7 +42,7 @@ Very high heterogeneity; signs of publication bias for memory; no lookup or task
 
 ## Counterevidence
 
-E-10; and the controlled-content interval includes zero.
+EV-COMM-2026-81FF; and the controlled-content interval includes zero.
 
 ## Reproduction or verification notes
 

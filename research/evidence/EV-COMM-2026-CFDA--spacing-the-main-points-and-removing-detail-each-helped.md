@@ -40,7 +40,7 @@ Abstract only, no effect sizes seen. Outcome is retention of central ideas, not 
 
 ## Counterevidence
 
-A reader who must apply or check a detail gains nothing from its removal; J-02 and J-13 show other outcomes on which less explicit help or less summary does better.
+A reader who must apply or check a detail gains nothing from its removal; EV-COMM-2026-F95E and EV-COMM-2026-EFD9 show other outcomes on which less explicit help or less summary does better.
 
 ## Reproduction or verification notes
 

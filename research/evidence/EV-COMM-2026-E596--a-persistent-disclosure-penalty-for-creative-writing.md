@@ -40,7 +40,7 @@ Creative writing only; stated evaluations. Abstract only; methods and secondary 
 
 ## Counterevidence
 
-B-29 found no disclosure penalty for research blogs; B-20 found human favoritism and no AI aversion.
+EV-COMM-2026-4000 found no disclosure penalty for research blogs; EV-COMM-2026-8AF0 found human favoritism and no AI aversion.
 
 ## Reproduction or verification notes
 

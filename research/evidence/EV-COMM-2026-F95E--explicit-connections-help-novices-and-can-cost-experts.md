@@ -44,7 +44,7 @@ School students and science learning; small literature on professional prose. Sa
 
 ## Counterevidence
 
-B-08 writers cut redundant exposition; they are expert readers, which fits.
+EV-COMM-2026-5BDB writers cut redundant exposition; they are expert readers, which fits.
 
 ## Reproduction or verification notes
 

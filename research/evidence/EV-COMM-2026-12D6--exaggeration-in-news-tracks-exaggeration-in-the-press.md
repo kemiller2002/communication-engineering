@@ -40,7 +40,7 @@ Abstract only. Retrospective and correlational.
 
 ## Counterevidence
 
-The randomized follow-up (J-10) moved news far less when analyzed as assigned.
+The randomized follow-up (EV-COMM-2026-B922) moved news far less when analyzed as assigned.
 
 ## Reproduction or verification notes
 

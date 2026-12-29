@@ -40,7 +40,7 @@ Individual professionals confessing, not service incidents or published correcti
 
 ## Counterevidence
 
-M-14 (benefit lost when the move is exposed as strategic).
+EV-COMM-2026-6849 (benefit lost when the move is exposed as strategic).
 
 ## Reproduction or verification notes
 

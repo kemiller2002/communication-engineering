@@ -40,7 +40,7 @@ Only the top and bottom 5% of pairs by retweet difference were kept, so accuracy
 
 ## Counterevidence
 
-F-03 finds content features nearly useless across authors.
+EV-COMM-2026-3E16 finds content features nearly useless across authors.
 
 ## Reproduction or verification notes
 

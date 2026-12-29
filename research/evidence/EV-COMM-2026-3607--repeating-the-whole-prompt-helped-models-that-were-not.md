@@ -40,7 +40,7 @@ Abstract only. Restricted by its own title to non-reasoning use; most coding age
 
 ## Counterevidence
 
-J-18 found no statistically significant effect of repeating the question.
+EV-COMM-2026-E005 found no statistically significant effect of repeating the question.
 
 ## Reproduction or verification notes
 

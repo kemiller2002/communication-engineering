@@ -36,11 +36,11 @@ Post twice as long as the author's others: 24% more engagement. Post with a link
 
 ## Limitations
 
-Observational preprint. AI use is inferred by a detector (EditLens; mean score 0.504). No impressions or shares. No measure of comprehension, credibility or comment quality. Data end five months before the change in F-05.
+Observational preprint. AI use is inferred by a detector (EditLens; mean score 0.504). No impressions or shares. No measure of comprehension, credibility or comment quality. Data end five months before the change in EV-COMM-2026-1136.
 
 ## Counterevidence
 
-F-05 shows the comment-request advantage reversing. F-25 reports more reactions with hashtags.
+EV-COMM-2026-1136 shows the comment-request advantage reversing. EV-COMM-2026-AC8A reports more reactions with hashtags.
 
 ## Reproduction or verification notes
 

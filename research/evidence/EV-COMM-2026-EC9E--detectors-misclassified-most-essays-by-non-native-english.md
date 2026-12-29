@@ -40,7 +40,7 @@ Small sample and 2023 detectors; current tools may do better. Read by targeted s
 
 ## Counterevidence
 
-B-15 reports a commercial detector near 99% TPR and 2.7% FPR on news-style articles, a different population.
+EV-COMM-2026-AE58 reports a commercial detector near 99% TPR and 2.7% FPR on news-style articles, a different population.
 
 ## Reproduction or verification notes
 

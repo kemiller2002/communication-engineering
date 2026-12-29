@@ -40,7 +40,7 @@ Abstract only; old models.
 
 ## Counterevidence
 
-J-13 found no notable variation across 11 positions in 18 later models.
+EV-COMM-2026-EFD9 found no notable variation across 11 positions in 18 later models.
 
 ## Reproduction or verification notes
 

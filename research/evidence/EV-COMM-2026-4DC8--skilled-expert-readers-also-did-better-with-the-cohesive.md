@@ -36,11 +36,11 @@ The knowledge by cohesion interaction appeared on text-based questions. Low-know
 
 ## Limitations
 
-One text pair and one college sample; the pattern of which question type shows the effect differs from G-09, so the literature is not consistent. Abstract only.
+One text pair and one college sample; the pattern of which question type shows the effect differs from EV-COMM-2026-F95E, so the literature is not consistent. Abstract only.
 
 ## Counterevidence
 
-G-09.
+EV-COMM-2026-F95E.
 
 ## Reproduction or verification notes
 

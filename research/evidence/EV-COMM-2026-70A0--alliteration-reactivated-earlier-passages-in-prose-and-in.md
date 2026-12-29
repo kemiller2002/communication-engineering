@@ -40,7 +40,7 @@ Abstract only. Shows memory reactivation, not better understanding.
 
 ## Counterevidence
 
-C-05: sound patterning can lower semantic ease.
+EV-COMM-2026-D7D5: sound patterning can lower semantic ease.
 
 ## Reproduction or verification notes
 

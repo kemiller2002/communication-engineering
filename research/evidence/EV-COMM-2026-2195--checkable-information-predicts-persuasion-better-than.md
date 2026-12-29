@@ -40,7 +40,7 @@ Wide interval on the correlation; political chat, not prose documents; preprint 
 
 ## Counterevidence
 
-B-21: raters do not reliably punish wrong particulars.
+EV-COMM-2026-28A0: raters do not reliably punish wrong particulars.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Not peer reviewed; one formulaic genre; scored mainly by GPT-4o (r = .70 with tw
 
 ## Counterevidence
 
-I-22 and I-26 show harm in other tasks; I-25 found no clear transfer in seven days.
+EV-COMM-2026-3AA2 and EV-COMM-2026-339B show harm in other tasks; EV-COMM-2026-0371 found no clear transfer in seven days.
 
 ## Reproduction or verification notes
 

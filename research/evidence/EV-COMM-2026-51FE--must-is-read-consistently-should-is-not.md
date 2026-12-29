@@ -40,7 +40,7 @@ Survey of health professionals judging authors' intent, not behavior.
 
 ## Counterevidence
 
-E-20 defines "SHOULD" exactly, for readers who know the convention.
+EV-COMM-2026-15FA defines "SHOULD" exactly, for readers who know the convention.
 
 ## Reproduction or verification notes
 

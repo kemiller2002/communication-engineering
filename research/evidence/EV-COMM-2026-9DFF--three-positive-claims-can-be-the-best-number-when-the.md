@@ -40,7 +40,7 @@ Counts of claims, not rhetorical rhythm; no replication checked. Abstract only; 
 
 ## Counterevidence
 
-B-26: models use tricolon at nearly twice the expert rate.
+EV-COMM-2026-3557: models use tricolon at nearly twice the expert rate.
 
 ## Reproduction or verification notes
 

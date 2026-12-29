@@ -40,7 +40,7 @@ Students, one corruption scenario, bare statements without explanation, no follo
 
 ## Counterevidence
 
-M-11 (two preregistered experiments with the opposite net result).
+EV-COMM-2026-168D (two preregistered experiments with the opposite net result).
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Five selected experts; whole unedited AI articles, not mixed drafts; detection i
 
 ## Counterevidence
 
-B-05, B-06 and B-17 found chance performance among general readers.
+EV-COMM-2026-F920, EV-COMM-2026-02E7 and EV-COMM-2026-8417 found chance performance among general readers.
 
 ## Reproduction or verification notes
 

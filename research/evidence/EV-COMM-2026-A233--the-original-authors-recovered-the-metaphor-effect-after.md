@@ -40,7 +40,7 @@ Work by the authors of the original claim (doi 10.1371/journal.pone.0016782). Co
 
 ## Counterevidence
 
-C-16.
+EV-COMM-2026-4772.
 
 ## Reproduction or verification notes
 

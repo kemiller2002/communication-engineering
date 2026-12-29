@@ -40,7 +40,7 @@ Single-author preprint; automated annotation; no reader outcome. Abstract only; 
 
 ## Counterevidence
 
-B-23 on the usefulness of three claims.
+EV-COMM-2026-9DFF on the usefulness of three claims.
 
 ## Reproduction or verification notes
 

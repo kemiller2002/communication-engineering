@@ -40,7 +40,7 @@ Two of the studies use self-report. Not a test of email or of written business d
 
 ## Counterevidence
 
-M-01 (directness propositions in the contexting literature often fail).
+EV-COMM-2026-288A (directness propositions in the contexting literature often fail).
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Hypothetical accused individuals, single exposure, trust ratings. Abstract only.
 
 ## Counterevidence
 
-M-11 found apology better than denial for a morally loaded corporate accusation.
+EV-COMM-2026-168D found apology better than denial for a morally loaded corporate accusation.
 
 ## Reproduction or verification notes
 

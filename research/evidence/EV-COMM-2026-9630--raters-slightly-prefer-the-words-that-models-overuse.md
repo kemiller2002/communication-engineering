@@ -40,7 +40,7 @@ Small effect; the sample was chosen to resemble annotation workers; the "nuanced
 
 ## Counterevidence
 
-B-01: rare and long words raised suspicion among US readers.
+EV-COMM-2026-0A4D: rare and long words raised suspicion among US readers.
 
 ## Reproduction or verification notes
 

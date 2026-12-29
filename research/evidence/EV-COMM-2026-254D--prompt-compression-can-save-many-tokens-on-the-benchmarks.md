@@ -40,7 +40,7 @@ Abstract only; authors evaluate their own method; 2023 models.
 
 ## Counterevidence
 
-J-15 shows steep losses at a 0.33 keep rate outside English.
+EV-COMM-2026-D42A shows steep losses at a 0.33 keep rate outside English.
 
 ## Reproduction or verification notes
 

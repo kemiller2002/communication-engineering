@@ -40,7 +40,7 @@ Three annotators; coefficients are close together; correlational. Read by target
 
 ## Counterevidence
 
-B-08 weights sentence-level problems more heavily.
+EV-COMM-2026-5BDB weights sentence-level problems more heavily.
 
 ## Reproduction or verification notes
 

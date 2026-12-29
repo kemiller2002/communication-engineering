@@ -40,7 +40,7 @@ A simple artificial device; abstract only.
 
 ## Counterevidence
 
-E-06 found system information mostly added load.
+EV-COMM-2026-B443 found system information mostly added load.
 
 ## Reproduction or verification notes
 

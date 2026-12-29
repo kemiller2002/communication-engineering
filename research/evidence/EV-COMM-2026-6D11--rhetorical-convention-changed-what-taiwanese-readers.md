@@ -40,7 +40,7 @@ The abstract does not state the direction in so many words or give an effect siz
 
 ## Counterevidence
 
-M-02 (no writer-side difference).
+EV-COMM-2026-789F (no writer-side difference).
 
 ## Reproduction or verification notes
 

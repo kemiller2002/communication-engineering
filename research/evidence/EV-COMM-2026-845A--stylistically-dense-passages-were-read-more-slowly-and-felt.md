@@ -40,7 +40,7 @@ Correlational across segments, so content and style are not separated. Student r
 
 ## Counterevidence
 
-C-12 did not find that literariness drives growing appreciation on rereading.
+EV-COMM-2026-9FAA did not find that literariness drives growing appreciation on rereading.
 
 ## Reproduction or verification notes
 

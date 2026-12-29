@@ -40,7 +40,7 @@ Synthetic errors, 40 questions, raters without a stake in the answer. Read by ta
 
 ## Counterevidence
 
-B-09: copy editors did weigh factuality, most of all in question answering.
+EV-COMM-2026-AC5E: copy editors did weigh factuality, most of all in question answering.
 
 ## Reproduction or verification notes
 

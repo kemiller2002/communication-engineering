@@ -40,7 +40,7 @@ Read in part (results tables). Public datasets; instruction files injected autom
 
 ## Counterevidence
 
-J-19: reading those files did not reliably improve success.
+EV-COMM-2026-18DE: reading those files did not reliably improve success.
 
 ## Reproduction or verification notes
 

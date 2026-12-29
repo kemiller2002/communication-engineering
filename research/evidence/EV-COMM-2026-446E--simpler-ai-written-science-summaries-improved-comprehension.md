@@ -40,7 +40,7 @@ Pairs chosen for large differences in common words; free responses scored by lan
 
 ## Counterevidence
 
-B-24: high-knowledge readers can learn more from less explicit text; B-29 specialists preferred slightly more technical blogs.
+EV-COMM-2026-F95E: high-knowledge readers can learn more from less explicit text; EV-COMM-2026-4000 specialists preferred slightly more technical blogs.
 
 ## Reproduction or verification notes
 

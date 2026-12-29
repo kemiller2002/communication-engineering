@@ -40,7 +40,7 @@ A growing collection, not a rate. The maintainer calls it a work in progress and
 
 ## Counterevidence
 
-The same maintainer offers a checking tool (L-24).
+The same maintainer offers a checking tool (EV-COMM-2026-436A).
 
 ## Reproduction or verification notes
 

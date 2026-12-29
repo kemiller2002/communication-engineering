@@ -40,7 +40,7 @@ Abstract only. Proverbs, which readers expect to be patterned.
 
 ## Counterevidence
 
-C-02 found no comprehensibility difference for rhyme alone.
+EV-COMM-2026-1753 found no comprehensibility difference for rhyme alone.
 
 ## Reproduction or verification notes
 

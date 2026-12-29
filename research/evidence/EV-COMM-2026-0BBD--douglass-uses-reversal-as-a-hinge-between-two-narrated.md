@@ -40,7 +40,7 @@ Passage read in context, not the whole work. No reader evidence.
 
 ## Counterevidence
 
-C-04 suggests that the form itself also adds perceived truth.
+EV-COMM-2026-3329 suggests that the form itself also adds perceived truth.
 
 ## Reproduction or verification notes
 

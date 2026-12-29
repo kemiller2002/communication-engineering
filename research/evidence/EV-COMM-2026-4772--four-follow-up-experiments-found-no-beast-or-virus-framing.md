@@ -40,7 +40,7 @@ One topic and one stimulus passage.
 
 ## Counterevidence
 
-C-17 attributes the null to outdated coding of one response option.
+EV-COMM-2026-A233 attributes the null to outdated coding of one response option.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Abstract only. Learning from short science passages, not essays or news.
 
 ## Counterevidence
 
-C-21 is reported to show the largest harm at the end.
+EV-COMM-2026-81FF is reported to show the largest harm at the end.
 
 ## Reproduction or verification notes
 

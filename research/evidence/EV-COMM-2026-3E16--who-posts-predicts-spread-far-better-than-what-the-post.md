@@ -40,7 +40,7 @@ Content features were coarse (domain, topic, time) and did not measure prose qua
 
 ## Counterevidence
 
-F-01 shows wording is detectable once author and topic are fixed.
+EV-COMM-2026-78FC shows wording is detectable once author and topic are fixed.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Bundled treatment; the designers tested their own method; 1980s office software;
 
 ## Counterevidence
 
-E-05 and E-06 show that some explanation can help construction and speed.
+EV-COMM-2026-758D and EV-COMM-2026-B443 show that some explanation can help construction and speed.
 
 ## Reproduction or verification notes
 

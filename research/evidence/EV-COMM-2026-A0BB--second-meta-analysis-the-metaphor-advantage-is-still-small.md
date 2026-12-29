@@ -40,7 +40,7 @@ Abstract only. Message format was the strongest predictor of variation.
 
 ## Counterevidence
 
-C-16 found no effect in four experiments on a prominent case.
+EV-COMM-2026-4772 found no effect in four experiments on a prominent case.
 
 ## Reproduction or verification notes
 

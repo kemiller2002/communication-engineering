@@ -40,7 +40,7 @@ A methods description by its developers. A 1998 review (10.1518/0018720987794804
 
 ## Counterevidence
 
-I-04 found it the weaker of two named methods for training.
+EV-COMM-2026-DA26 found it the weaker of two named methods for training.
 
 ## Reproduction or verification notes
 

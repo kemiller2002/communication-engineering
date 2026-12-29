@@ -40,7 +40,7 @@ Abstract only. It concerns speakers' production of one optional word, not the co
 
 ## Counterevidence
 
-J-06 shows long texts are not uniform and that discourse structure explains part of the variation.
+EV-COMM-2026-3507 shows long texts are not uniform and that discourse structure explains part of the variation.
 
 ## Reproduction or verification notes
 

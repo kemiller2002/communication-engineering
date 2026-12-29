@@ -105,7 +105,7 @@ Find a thesis in material you already hold.
 - **Why it should work:** Explaining why two results differ forces a condition or a cause into the open.
 - **Structure:** Result one; result two; the difference between their conditions; the claim that difference supports; what would show it wrong.
 - **Fails when:** Fails when the results differ by chance or by measurement. Rule those out first.
-- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-D0EF](../../evidence/EV-COMM-2026-D0EF--comparing-two-cases-teaches-a-transferable-principle-better.md), [EV-COMM-2026-A4A3](../../evidence/EV-COMM-2026-A4A3--generating-several-problem-statements-works-better-when.md). **Against:** [EV-COMM-2026-C2A4](../../evidence/EV-COMM-2026-C2A4--short-pilots-and-forecasts-picked-research-questions-better.md). A-25 found that plain prompting matched more elaborate ways of generating questions, so the comparison step may add little for a strong model.
+- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-D0EF](../../evidence/EV-COMM-2026-D0EF--comparing-two-cases-teaches-a-transferable-principle-better.md), [EV-COMM-2026-A4A3](../../evidence/EV-COMM-2026-A4A3--generating-several-problem-statements-works-better-when.md). **Against:** [EV-COMM-2026-C2A4](../../evidence/EV-COMM-2026-C2A4--short-pilots-and-forecasts-picked-research-questions-better.md). EV-COMM-2026-C2A4 found that plain prompting matched more elaborate ways of generating questions, so the comparison step may add little for a strong model.
 - **Measure:** blind rating of thesis support and specificity; reader can state the condition. **Needs:** at least two comparable results.
 - **Test:** Same source set, thesis written with and without the comparison step, blind raters choose; drop the pattern if the preference is near even.
 
@@ -156,7 +156,7 @@ Borrow a mechanism from another field without borrowing its authority.
 - **Why it should work:** A comparison that maps relations and states where they stop can be checked.
 - **Structure:** Shared mechanism; what maps to what; where it breaks; a prediction in the new field that could fail.
 - **Fails when:** Fails when readers know neither field, or when the plain statement is already clear.
-- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-C9D3](../../evidence/EV-COMM-2026-C9D3--on-an-innovation-platform-nearer-sources-predicted-better.md), [EV-COMM-2026-D0EF](../../evidence/EV-COMM-2026-D0EF--comparing-two-cases-teaches-a-transferable-principle-better.md). **Against:** [EV-COMM-2026-C2A4](../../evidence/EV-COMM-2026-C2A4--short-pilots-and-forecasts-picked-research-questions-better.md). Distance is disputed: near sources did better in A-05, while distant transfer matched plain prompting in A-25.
+- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-C9D3](../../evidence/EV-COMM-2026-C9D3--on-an-innovation-platform-nearer-sources-predicted-better.md), [EV-COMM-2026-D0EF](../../evidence/EV-COMM-2026-D0EF--comparing-two-cases-teaches-a-transferable-principle-better.md). **Against:** [EV-COMM-2026-C2A4](../../evidence/EV-COMM-2026-C2A4--short-pilots-and-forecasts-picked-research-questions-better.md). Distance is disputed: near sources did better in EV-COMM-2026-C9D3, while distant transfer matched plain prompting in EV-COMM-2026-C2A4.
 - **Measure:** readers can restate the mechanism; readers can name the limit. **Needs:** knowledge of both domains.
 - **Test:** Compare comprehension and overextension errors for the analogy with and without its breaking point.
 
@@ -227,7 +227,7 @@ Give a reader something to check and something to do in each main paragraph.
 - **Structure:** State the claim, give the one particular that best supports or limits it, then what follows for the reader.
 - **Fails when:** Fails where particulars are confidential, unverified or beside the point, and in ritual or lyrical writing.
 - **Maturity:** `human-observational`. **Evidence:** [EV-COMM-2026-2195](../../evidence/EV-COMM-2026-2195--checkable-information-predicts-persuasion-better-than.md), [EV-COMM-2026-3C5E](../../evidence/EV-COMM-2026-3C5E--concrete-replies-raise-customer-satisfaction-and-purchases.md), [EV-COMM-2026-AC5E](../../evidence/EV-COMM-2026-AC5E--copy-editors-slop-judgments-track-relevance-density-and.md). **Against:** [EV-COMM-2026-28A0](../../evidence/EV-COMM-2026-28A0--raters-forgave-factual-errors-more-readily-than-brevity-or.md), [EV-COMM-2026-2195](../../evidence/EV-COMM-2026-2195--checkable-information-predicts-persuasion-better-than.md). Density raised persuasion even as accuracy fell.
-- **Measure:** decision accuracy; recall of the particular; satisfaction. **Needs:** B-P1.
+- **Measure:** decision accuracy; recall of the particular; satisfaction. **Needs:** WP-B1.
 - **Test:** Randomize presence of the particular with length held constant.
 
 > **Example.** Hypothetical: "Text renewal took most of the load off the phones: calls fell from 610 to 240 in a month. Do not close the line yet, because 62 of the people still calling could not find the text option."
@@ -365,7 +365,7 @@ Use antithesis to show a real relation between two facts
 - **Structure:** State or narrate both halves. Then compress them once, at the hinge.
 - **Fails when:** Fails when the facts are lopsided, when it recurs in one piece, or when one half is a straw man
 - **Maturity:** `practitioner`. **Evidence:** [EV-COMM-2026-3329](../../evidence/EV-COMM-2026-3329--reversal-of-the-a-b-b-a-kind-raised-judged-accuracy-in.md), [EV-COMM-2026-0BBD](../../evidence/EV-COMM-2026-0BBD--douglass-uses-reversal-as-a-hinge-between-two-narrated.md), [EV-COMM-2026-88A1](../../evidence/EV-COMM-2026-88A1--johnson-uses-repetition-as-an-inventory-of-reasons.md). **Against:** [EV-COMM-2026-3329](../../evidence/EV-COMM-2026-3329--reversal-of-the-a-b-b-a-kind-raised-judged-accuracy-in.md). One of four experiments did not show the accuracy effect, and the effect itself is a reason for caution.
-- **Measure:** Correct restatement of both relations; Rated fairness. **Needs:** C-P2.
+- **Measure:** Correct restatement of both relations; Rated fairness. **Needs:** WP-C2.
 - **Test:** Readers restate the relation after an earned reversal or a plain pair; kill it if restatement is worse with the reversal.
 
 > **Example.** Hypothetical: "The audit was meant to find the missing invoices. It found the missing auditor." Both events have been reported.
@@ -867,7 +867,7 @@ Keep a good story that does not carry the argument.
 - **Fails when:** Procedures, warnings and screens read by voice where a box has no audible boundary; an aside that is longer than the section it interrupts.
 - **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-81FF](../../evidence/EV-COMM-2026-81FF--a-meta-analysis-of-58-studies-confirms-that-seductive.md), [EV-COMM-2026-84A6](../../evidence/EV-COMM-2026-84A6--labeling-a-digression-as-separate-can-offset-its-cost.md). **Against:** [EV-COMM-2026-DE33](../../evidence/EV-COMM-2026-DE33--stories-are-understood-and-remembered-better-than-essays.md). Narrative is remembered well, so a story that carries the causal point should be in the main text.
 - **Measure:** transfer question on the main mechanism; recall of the aside; interest rating. **Needs:** Accessible markup for the boundary.
-- **Test:** Replicate G-05 with voluntary adult readers and a completion measure. Kill if transfer matches the unfenced version.
+- **Test:** Replicate EV-COMM-2026-84A6 with voluntary adult readers and a completion measure. Kill if transfer matches the unfenced version.
 
 > **Example.** In a hypothetical piece on why bridges need expansion joints, the story of a painter employed on one bridge for thirty years sits in a box titled "The painter," after the paragraph on thermal movement is complete.
 >
@@ -918,7 +918,7 @@ Stop a style edit from quietly changing what the text claims.
 - **Why it should work:** Listing what may not change turns an impression ('this reads better') into a check that can fail.
 - **Structure:** Before editing, list the numbers, named scope, conditions, negations, hedges and untested items. Edit. Then find each one in the new version or write down why it left.
 - **Fails when:** Too heavy for a two-line message. A ledger also misses changes of emphasis and implication, which need a second reader.
-- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-D576](../../evidence/EV-COMM-2026-D576--models-asked-only-to-fix-grammar-still-changed-meaning.md), [EV-COMM-2026-5BA6](../../evidence/EV-COMM-2026-5BA6--repeated-model-passes-shed-facts-and-hedges.md), [EV-COMM-2026-4390](../../evidence/EV-COMM-2026-4390--peer-review-plus-editing-improved-manuscript-quality-mostly.md). **Against:** [EV-COMM-2026-9021](../../evidence/EV-COMM-2026-9021--a-specialist-reviewer-improved-papers-checklists-and.md). H-05 found that a checklist did not improve final manuscripts in two trials. This pattern is a comparison against a source rather than a list of virtues, but nobody has tested whether that difference matters.
+- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-D576](../../evidence/EV-COMM-2026-D576--models-asked-only-to-fix-grammar-still-changed-meaning.md), [EV-COMM-2026-5BA6](../../evidence/EV-COMM-2026-5BA6--repeated-model-passes-shed-facts-and-hedges.md), [EV-COMM-2026-4390](../../evidence/EV-COMM-2026-4390--peer-review-plus-editing-improved-manuscript-quality-mostly.md). **Against:** [EV-COMM-2026-9021](../../evidence/EV-COMM-2026-9021--a-specialist-reviewer-improved-papers-checklists-and.md). EV-COMM-2026-9021 found that a checklist did not improve final manuscripts in two trials. This pattern is a comparison against a source rather than a list of virtues, but nobody has tested whether that difference matters.
 - **Measure:** injected claim changes caught; false alarms per page; minutes per page. **Needs:** an unedited original.
 - **Test:** Inject eight known claim changes into each of ten passages. Kill the pattern if editors using the ledger catch no more than editors reading side by side in the same time.
 
@@ -935,7 +935,7 @@ Get a model's help without handing it the sentences.
 - **Why it should work:** The model points and the author writes, so the new words stay the author's.
 - **Structure:** Ask for at most ten marks. Each quotes the words, names the problem and says what a reader would misunderstand. No replacement text. The author accepts, rejects or answers each one.
 - **Fails when:** Fails for a writer who cannot repair a marked sentence without help, and for low-stakes text where nobody cares whose sentence it is.
-- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-B7A2](../../evidence/EV-COMM-2026-B7A2--professional-edits-beat-model-edits-and-finding-the-flaw.md), [EV-COMM-2026-81B5](../../evidence/EV-COMM-2026-81B5--the-sameness-comes-from-the-model-s-words-not-from-the.md), [EV-COMM-2026-E3B3](../../evidence/EV-COMM-2026-E3B3--a-general-model-made-three-times-as-many-corrections-as-a.md), [EV-COMM-2026-DF1C](../../evidence/EV-COMM-2026-DF1C--editing-generated-text-builds-ownership-but-not-as-much-as.md), [EV-COMM-2026-B9EB](../../evidence/EV-COMM-2026-B9EB--capping-model-access-kept-ownership-without-a-visible.md). **Against:** [EV-COMM-2026-B7A2](../../evidence/EV-COMM-2026-B7A2--professional-edits-beat-model-edits-and-finding-the-flaw.md). H-11 also shows that model rewrites beat unedited model text, so for model drafts a direct rewrite can be the better bargain.
+- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-B7A2](../../evidence/EV-COMM-2026-B7A2--professional-edits-beat-model-edits-and-finding-the-flaw.md), [EV-COMM-2026-81B5](../../evidence/EV-COMM-2026-81B5--the-sameness-comes-from-the-model-s-words-not-from-the.md), [EV-COMM-2026-E3B3](../../evidence/EV-COMM-2026-E3B3--a-general-model-made-three-times-as-many-corrections-as-a.md), [EV-COMM-2026-DF1C](../../evidence/EV-COMM-2026-DF1C--editing-generated-text-builds-ownership-but-not-as-much-as.md), [EV-COMM-2026-B9EB](../../evidence/EV-COMM-2026-B9EB--capping-model-access-kept-ownership-without-a-visible.md). **Against:** [EV-COMM-2026-B7A2](../../evidence/EV-COMM-2026-B7A2--professional-edits-beat-model-edits-and-finding-the-flaw.md). EV-COMM-2026-B7A2 also shows that model rewrites beat unedited model text, so for model drafts a direct rewrite can be the better bargain.
 - **Measure:** share of final sentences written by the author; author's voice rating; errors remaining. **Needs:** a complete draft.
 - **Test:** Randomize 40 writers to marks only or rewrite, on their own drafts. Kill it if blind readers prefer the rewrites and authors report no difference in voice.
 
@@ -969,7 +969,7 @@ End revision before it consumes what was good.
 - **Why it should work:** Outside evidence ends the loop, not the editor's satisfaction.
 - **Structure:** Name the defect each round is meant to fix. Allow two rounds for one named defect. Start a third only if a source, a reader or the author supplies new information. Keep every version and compare the last with the first, not with the one before.
 - **Fails when:** The number two is a convention. New facts reopen the text however many rounds it has had.
-- **Maturity:** `house-preference`. **Evidence:** [EV-COMM-2026-EC8B](../../evidence/EV-COMM-2026-EC8B--self-critique-loops-help-most-in-the-first-rounds-on-tasks.md), [EV-COMM-2026-3E36](../../evidence/EV-COMM-2026-3E36--self-refinement-can-raise-the-model-s-own-score-while.md), [EV-COMM-2026-1D1F](../../evidence/EV-COMM-2026-1D1F--without-outside-information-model-self-correction-made.md), [EV-COMM-2026-31FF](../../evidence/EV-COMM-2026-31FF--readability-gains-from-the-same-editorial-process-were-tiny.md). **Against:** [EV-COMM-2026-EC8B](../../evidence/EV-COMM-2026-EC8B--self-critique-loops-help-most-in-the-first-rounds-on-tasks.md). H-20 reports continuing though shrinking gains through three or four rounds on constrained tasks.
+- **Maturity:** `house-preference`. **Evidence:** [EV-COMM-2026-EC8B](../../evidence/EV-COMM-2026-EC8B--self-critique-loops-help-most-in-the-first-rounds-on-tasks.md), [EV-COMM-2026-3E36](../../evidence/EV-COMM-2026-3E36--self-refinement-can-raise-the-model-s-own-score-while.md), [EV-COMM-2026-1D1F](../../evidence/EV-COMM-2026-1D1F--without-outside-information-model-self-correction-made.md), [EV-COMM-2026-31FF](../../evidence/EV-COMM-2026-31FF--readability-gains-from-the-same-editorial-process-were-tiny.md). **Against:** [EV-COMM-2026-EC8B](../../evidence/EV-COMM-2026-EC8B--self-critique-loops-help-most-in-the-first-rounds-on-tasks.md). EV-COMM-2026-EC8B reports continuing though shrinking gains through three or four rounds on constrained tasks.
 - **Measure:** defects fixed per round; claims changed per round; blind preference by version. **Needs:** version history; defect list.
 - **Test:** Have blind readers compare rounds one to five of 20 texts. Kill the cap if preference and factual fidelity both keep rising after round two.
 
@@ -1003,7 +1003,7 @@ Build a profile that can be wrong and can be withdrawn.
 - **Why it should work:** Several genres separate the person from the form. A counterexample shows which features are free to vary. Expiry forces consent to be renewed.
 - **Structure:** Permission and scope; three or more pieces in at least two genres; five observed features, each with a quoted instance and an exception; what the author says is wrong; expiry date; deletion steps.
 - **Fails when:** Fails when only one genre exists, when the author wants to sound different from before, or when the sample was itself model-edited.
-- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-963F](../../evidence/EV-COMM-2026-963F--example-based-prompting-captures-an-ordinary-writer-s-style.md), [EV-COMM-2026-B5FA](../../evidence/EV-COMM-2026-B5FA--how-much-text-a-style-profile-needs-varies-by-author-from.md), [EV-COMM-2026-97EC](../../evidence/EV-COMM-2026-97EC--people-sign-ai-text-they-do-not-feel-they-wrote.md), [EV-COMM-2026-A92F](../../evidence/EV-COMM-2026-A92F--asking-a-model-to-keep-the-voice-shrinks-the-drift-but.md). **Against:** [EV-COMM-2026-DA5E](../../evidence/EV-COMM-2026-DA5E--fine-tuning-on-a-full-body-of-work-can-make-style-imitation.md). H-16 shows that training on complete works can imitate style convincingly. A small descriptive profile gives up that power on purpose.
+- **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-963F](../../evidence/EV-COMM-2026-963F--example-based-prompting-captures-an-ordinary-writer-s-style.md), [EV-COMM-2026-B5FA](../../evidence/EV-COMM-2026-B5FA--how-much-text-a-style-profile-needs-varies-by-author-from.md), [EV-COMM-2026-97EC](../../evidence/EV-COMM-2026-97EC--people-sign-ai-text-they-do-not-feel-they-wrote.md), [EV-COMM-2026-A92F](../../evidence/EV-COMM-2026-A92F--asking-a-model-to-keep-the-voice-shrinks-the-drift-but.md). **Against:** [EV-COMM-2026-DA5E](../../evidence/EV-COMM-2026-DA5E--fine-tuning-on-a-full-body-of-work-can-make-style-imitation.md). EV-COMM-2026-DA5E shows that training on complete works can imitate style convincingly. A small descriptive profile gives up that power on purpose.
 - **Measure:** blind attribution by people who know the author; author approval; features the author rejects. **Needs:** written consent.
 - **Test:** Ask five people who know the author to pick the author's text from three edited versions. Kill the profile if it does no better than the instruction 'change as little as possible'.
 
@@ -1057,7 +1057,7 @@ Stop a guess from hardening into a published fact.
 - **Structure:** Claim; status; source line; what would confirm it; permitted use.
 - **Fails when:** Becomes clerical work on short pieces; use it for claims that will be published, not for every remark.
 - **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-22BC](../../evidence/EV-COMM-2026-22BC--the-cognitive-interview-adds-many-correct-details-and-a-few.md), [EV-COMM-2026-27E4](../../evidence/EV-COMM-2026-27E4--a-model-summarizing-transcripts-often-invented-the.md). **Against:** none recorded. No study here tests tagging itself.
-- **Measure:** unsupported claims reaching the published draft; minutes of tagging per draft. **Needs:** I-P1.
+- **Measure:** unsupported claims reaching the published draft; minutes of tagging per draft. **Needs:** WP-I1.
 - **Test:** Same transcripts drafted with and without tags; blind check of each published claim against the transcript.
 
 > **Example.** "Restart cleared the backlog. Recalled. Transcript line 41. Confirm: incident ticket. Article only until confirmed."
@@ -1074,7 +1074,7 @@ Get a real check from a busy expert.
 - **Structure:** Show the claim with its source line; ask which part is wrong or too strong; ask who would object; record changes.
 - **Fails when:** Invites endless polishing; limit the request to facts and permission.
 - **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-F106](../../evidence/EV-COMM-2026-F106--people-tend-to-say-yes-when-a-chatbot-asks-them-to-confirm.md). **Against:** none recorded. Acquiescence was shown for survey labels; the better wording has not been tested here.
-- **Measure:** planted errors caught per review. **Needs:** I-P3.
+- **Measure:** planted errors caught per review. **Needs:** WP-I3.
 - **Test:** Plant three errors in a summary; compare catches under the two wordings.
 
 > **Example.** "Which of these five sentences would a colleague who was there dispute?"
@@ -1127,7 +1127,7 @@ Publish one fact set at several lengths without changing its meaning.
 - **Structure:** Fact table first, then the longest rung, then shorter ones, each from the table.
 - **Fails when:** Not worth it for facts used once, or when the rungs have different owners who will not maintain the table.
 - **Maturity:** `conjecture`. **Evidence:** [EV-COMM-2026-CECB](../../evidence/EV-COMM-2026-CECB--model-summaries-overgeneralized-science-and-asking-for.md), [EV-COMM-2026-09C9](../../evidence/EV-COMM-2026-09C9--model-rewriting-raises-expressed-certainty-and-the-shift.md), [EV-COMM-2026-98DA](../../evidence/EV-COMM-2026-98DA--compiled-packages-helped-only-when-requirements-were.md). **Against:** none recorded. No study found tested a retained-or-omitted table on readers.
-- **Measure:** qualifiers lost per rung; agreement between rungs on a fixed question set. **Needs:** J-P1.
+- **Measure:** qualifiers lost per rung; agreement between rungs on a fixed question set. **Needs:** WP-J1.
 - **Test:** Blind raters answer the same scope questions from ladder rungs and from ordinary summaries of equal length.
 
 > **Example.** The knowledge-store ladder in INFORMATION-DENSITY-HANDBOOK.md.

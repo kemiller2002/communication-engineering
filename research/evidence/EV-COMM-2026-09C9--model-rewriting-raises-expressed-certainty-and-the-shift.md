@@ -40,7 +40,7 @@ Abstract only. Certainty was scored by a model-based metric. Paraphrase chains a
 
 ## Counterevidence
 
-Prompting did reduce distortion here, while in J-07 a generic accuracy prompt did not help; the interventions differ.
+Prompting did reduce distortion here, while in EV-COMM-2026-CECB a generic accuracy prompt did not help; the interventions differ.
 
 ## Reproduction or verification notes
 

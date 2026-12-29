@@ -40,7 +40,7 @@ Online sample recruited around autism; self-report; one condition.
 
 ## Counterevidence
 
-M-28 (Dutch majority goes the other way).
+EV-COMM-2026-85D9 (Dutch majority goes the other way).
 
 ## Reproduction or verification notes
 

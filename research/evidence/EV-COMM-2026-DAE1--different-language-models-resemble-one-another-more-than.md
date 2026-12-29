@@ -40,7 +40,7 @@ Abstract only. Standard creativity tasks, not theses.
 
 ## Counterevidence
 
-A-28 shows that prompting can bring one model close to human-group variety on one task. EV-PME-L-2026-0020 reports that prompt changes did not remove the gap for essays.
+EV-COMM-2026-ED1C shows that prompting can bring one model close to human-group variety on one task. EV-PME-L-2026-0020 reports that prompt changes did not remove the gap for essays.
 
 ## Reproduction or verification notes
 

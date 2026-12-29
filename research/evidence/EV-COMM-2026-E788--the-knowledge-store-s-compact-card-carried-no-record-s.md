@@ -40,7 +40,7 @@ Deterministic string probe: a limit paraphrased in the first paragraph would be 
 
 ## Counterevidence
 
-An agent can open the full record, and J-25 found no accuracy loss from compiled delivery on its questions, which did not ask about limitations.
+An agent can open the full record, and EV-COMM-2026-CE39 found no accuracy loss from compiled delivery on its questions, which did not ask about limitations.
 
 ## Reproduction or verification notes
 

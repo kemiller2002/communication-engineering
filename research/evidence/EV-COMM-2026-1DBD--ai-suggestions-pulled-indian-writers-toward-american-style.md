@@ -42,7 +42,7 @@ Autocomplete with one model, not whole-draft editing. Similarity measured with e
 
 ## Counterevidence
 
-H-19 finds the text people wrote themselves was unaffected; the sameness came from the model's words.
+EV-COMM-2026-81B5 finds the text people wrote themselves was unaffected; the sameness came from the model's words.
 
 ## Reproduction or verification notes
 

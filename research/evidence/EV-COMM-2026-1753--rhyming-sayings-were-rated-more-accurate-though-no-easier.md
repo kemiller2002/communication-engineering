@@ -40,7 +40,7 @@ Small sample, one kind of text, ratings only. By-items test for the planned comp
 
 ## Counterevidence
 
-C-05 finds that rhyme with meter and brevity makes proverbs harder to comprehend.
+EV-COMM-2026-D7D5 finds that rhyme with meter and brevity makes proverbs harder to comprehend.
 
 ## Reproduction or verification notes
 

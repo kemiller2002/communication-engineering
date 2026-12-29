@@ -40,7 +40,7 @@ Tests label and belief, so it does not show that warm wording itself harms. Abst
 
 ## Counterevidence
 
-AI-generated warmth raises trust in chatbots in other work; see limitations of B-27.
+AI-generated warmth raises trust in chatbots in other work; see limitations of EV-COMM-2026-DFE3.
 
 ## Reproduction or verification notes
 

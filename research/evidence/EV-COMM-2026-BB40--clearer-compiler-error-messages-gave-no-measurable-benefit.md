@@ -40,7 +40,7 @@ Novice programmers in one course; messages may have been too long, unread or aim
 
 ## Counterevidence
 
-The abstract cites an earlier study with a measurable behavior change. M-19 also changed behavior.
+The abstract cites an earlier study with a measurable behavior change. EV-COMM-2026-91D0 also changed behavior.
 
 ## Reproduction or verification notes
 

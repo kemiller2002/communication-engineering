@@ -40,7 +40,7 @@ Idea generation, not editing of text.
 
 ## Counterevidence
 
-None seen in the abstract; H-26 notes later work in which the neglect varied by task.
+None seen in the abstract; EV-COMM-2026-4A82 notes later work in which the neglect varied by task.
 
 ## Reproduction or verification notes
 

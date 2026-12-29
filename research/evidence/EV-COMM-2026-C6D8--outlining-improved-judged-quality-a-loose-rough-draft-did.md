@@ -40,7 +40,7 @@ Abstract only, from the author's institutional repository. Measures document qua
 
 ## Counterevidence
 
-Kellogg 1987 (10.1177/0741088387004003003, abstract) found better letters from outlining but no overall efficiency gain. A-17 favors freewriting.
+Kellogg 1987 (10.1177/0741088387004003003, abstract) found better letters from outlining but no overall efficiency gain. EV-COMM-2026-1410 favors freewriting.
 
 ## Reproduction or verification notes
 

@@ -40,7 +40,7 @@ Short outputs and older models; no essay or report editing. Specific feedback di
 
 ## Counterevidence
 
-H-21 and H-22 show the loop failing without outside information.
+EV-COMM-2026-1D1F and EV-COMM-2026-3E36 show the loop failing without outside information.
 
 ## Reproduction or verification notes
 

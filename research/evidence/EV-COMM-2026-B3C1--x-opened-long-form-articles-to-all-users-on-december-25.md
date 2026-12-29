@@ -40,7 +40,7 @@ Journalism quoting an X employee's post. X's Help Center refused access here, so
 
 ## Counterevidence
 
-F-08 still documents 280 characters for ordinary posts.
+EV-COMM-2026-08D8 still documents 280 characters for ordinary posts.
 
 ## Reproduction or verification notes
 

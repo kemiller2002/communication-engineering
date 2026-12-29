@@ -40,7 +40,7 @@ Compares groups that differ in much more than revision. No text-quality outcome 
 
 ## Counterevidence
 
-Fitzgerald's review (H-08) treats revision as occurring at any point in writing, which weakens any fixed sequence.
+Fitzgerald's review (EV-COMM-2026-0285) treats revision as occurring at any point in writing, which weakens any fixed sequence.
 
 ## Reproduction or verification notes
 

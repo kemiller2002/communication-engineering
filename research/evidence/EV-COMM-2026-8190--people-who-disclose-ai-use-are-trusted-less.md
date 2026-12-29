@@ -40,7 +40,7 @@ Trust in the discloser, not in a specific text. Abstract only; methods and secon
 
 ## Counterevidence
 
-B-29: disclosure offset a small penalty for AI-generated blogs.
+EV-COMM-2026-4000: disclosure offset a small penalty for AI-generated blogs.
 
 ## Reproduction or verification notes
 
