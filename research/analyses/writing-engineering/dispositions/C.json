@@ -1,0 +1,311 @@
+[
+ {
+  "label": "WE-025",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-05",
+   "C-12",
+   "C-28",
+   "C-30"
+  ],
+  "finding": "Eloquence is defined as form that carries part of the meaning, with a flat-restatement test.",
+  "gap": "Contrasting examples exist for prose in general, not separately for exposition, argument, narrative, persuasion, technical and poetic-adjacent prose.",
+  "next": "Write one contrast pair for each of the six forms."
+ },
+ {
+  "label": "WE-026",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-01",
+   "C-13",
+   "C-25",
+   "C-32"
+  ],
+  "finding": "Emphasis and register have some measured effects; metaphor did not raise perceived competence or character.",
+  "gap": "No classical source was read, and ethos, pathos, logos and arrangement were not treated systematically.",
+  "next": "Read Aristotle and Quintilian in public-domain translation and map each function to a modern test."
+ },
+ {
+  "label": "WE-027",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-04",
+   "C-08",
+   "C-09",
+   "C-10",
+   "C-P1",
+   "C-P3"
+  ],
+  "finding": "Clause rank changed scrutiny while sentence position did not; no controlled test of the stress position or of sentence-length variation was found.",
+  "gap": "No ease or perceived-elegance test was run; periodic sentences, fragments and cadence lack exercises.",
+  "next": "Run the rank-by-position memo experiment."
+ },
+ {
+  "label": "WE-028",
+  "status": "deferred",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md"
+  ],
+  "finding": "No evidence on paragraph length, closure or white space was gathered in this stream.",
+  "gap": "Everything the acceptance text asks for, including examples across marketing and manuals.",
+  "next": "Assign with the structure or instruction stream and search for paragraph-level experiments."
+ },
+ {
+  "label": "WE-029",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-13",
+   "C-14",
+   "C-15",
+   "C-16",
+   "C-17",
+   "C-18",
+   "C-19",
+   "C-20",
+   "C-21",
+   "C-P4",
+   "C-P6"
+  ],
+  "finding": "Concreteness helps recall when relevant; metaphor persuades slightly; analogy can inflate confidence.",
+  "gap": "Analogy was not compared with literal explanation; strong verbs and abstraction ladders were not studied.",
+  "next": "Run the three-arm analogy test in C-P4."
+ },
+ {
+  "label": "WE-030",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-08",
+   "C-15",
+   "C-32"
+  ],
+  "finding": "Subordinate placement shields a claim from scrutiny, which makes clause rank part of argument honesty.",
+  "gap": "No argument maps and no before/after evidence-fidelity audit.",
+  "next": "Audit one existing Echelon document with claim, warrant and caveat marked by clause rank."
+ },
+ {
+  "label": "WE-031",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-11",
+   "C-27",
+   "C-29",
+   "C-33"
+  ],
+  "finding": "Leaving recoverable inferences unstated made a fictional narrator easier to understand.",
+  "gap": "Scene, tension, pacing, revelation and motif were not studied beyond existing comparative-writing records.",
+  "next": "Extend the literary-function comparison with nonfiction scenes and a reader check."
+ },
+ {
+  "label": "WE-032",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-01",
+   "C-02",
+   "C-03",
+   "C-04",
+   "C-05",
+   "C-22",
+   "C-24",
+   "C-25",
+   "C-P2",
+   "C-P3"
+  ],
+  "finding": "Patterned phrasing raises perceived truth and may lower comprehension; memorable film lines are lexically odd, syntactically plain and portable.",
+  "gap": "Recall and comprehension tests of our own examples were not run.",
+  "next": "Test recall and conditions-retained for a quotable line with and without its operational twin."
+ },
+ {
+  "label": "WE-033",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-06",
+   "C-07"
+  ],
+  "finding": "Needless complexity lowered judged intelligence, and lawyers did worse with and disliked legalese.",
+  "gap": "No glossary of contextual choices; idiom, connotation and ambiguity were not studied.",
+  "next": "Build the glossary from one real document family and its readers."
+ },
+ {
+  "label": "WE-034",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-06",
+   "C-08",
+   "C-32"
+  ],
+  "finding": "Qualifications in subordinate clauses are less likely to be questioned, so conviction and honesty meet in the grammar.",
+  "gap": "No calibrated rewriting trials.",
+  "next": "Use the memo experiment to test whether rank changes stated confidence. Coordinate with F-16 to F-18."
+ },
+ {
+  "label": "WE-035",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-28",
+   "C-29",
+   "C-30",
+   "C-31",
+   "C-32",
+   "C-33"
+  ],
+  "finding": "Six public-domain passages were annotated by function, with observation separated from causation.",
+  "gap": "Small corpus by one analyst; no journalism, criticism or business writing; no second coder.",
+  "next": "Add criticism, journalism and business passages and an independent coder."
+ },
+ {
+  "label": "WE-036",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-26",
+   "C-P7"
+  ],
+  "finding": "An order of passes is recommended because later polish can disguise earlier faults; only the read-aloud pass has evidence.",
+  "gap": "Two dispositions disagree; the acceptance condition is an isolated comparison of passes, and none was run.",
+  "next": "Compare editing-pass orders on seeded drafts and count faults remaining."
+ },
+ {
+  "label": "WE-037",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-26",
+   "C-P7"
+  ],
+  "finding": "Reading aloud improved detection of typos and contextual errors in two experiments.",
+  "gap": "Prediction of stumbling, overload, tone mismatch or rhythm trouble is untested; accessibility limits are stated, not studied.",
+  "next": "Compare aloud, silent and text-to-speech review of writers' own drafts, scored against reader stumbles."
+ },
+ {
+  "label": "WE-038",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-02",
+   "C-05",
+   "C-20",
+   "C-25",
+   "D-13"
+  ],
+  "finding": "Liking, memory, perceived truth and comprehension diverge often enough that no device improves all four.",
+  "gap": "No purpose-specific tradeoff matrix; the handbook argues the tradeoffs in prose.",
+  "next": "Turn the device findings into a matrix by purpose after the memo and analogy tests."
+ },
+ {
+  "label": "WE-039",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md"
+  ],
+  "finding": "The handbook gives four techniques in weak, adequate, excellent and overworked versions with matched facts.",
+  "gap": "Four techniques only, with no exercises beyond \"rank them\" and no evaluation instructions per technique.",
+  "next": "Have blind readers rank the sixteen versions and replace any that do not separate."
+ },
+ {
+  "label": "WE-191",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-05",
+   "C-06",
+   "C-12"
+  ],
+  "finding": "Fluency, liking and felt comprehension are distinct, and readers value feeling that they understood.",
+  "gap": "No layered rubric; durable impact has no evidence here.",
+  "next": "Draft the rubric with separate scores and no total, then test agreement between raters."
+ },
+ {
+  "label": "WE-192",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-08",
+   "C-09",
+   "C-20",
+   "C-P1"
+  ],
+  "finding": "Hierarchy within a sentence is set by clause rank and by the question in play.",
+  "gap": "No paragraph or chapter treatments and no task outcomes.",
+  "next": "Extend the memo experiment to paragraph placement of the caveat."
+ },
+ {
+  "label": "WE-193",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-20",
+   "C-21",
+   "C-31"
+  ],
+  "finding": "Irrelevant openings harmed learning in one set of experiments; the position effect is disputed.",
+  "gap": "No genre-specific comparisons and no cases showing when a conclusion is unnecessary.",
+  "next": "Compare openings by genre with a relevance manipulation."
+ },
+ {
+  "label": "WE-194",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-01",
+   "C-02",
+   "C-03",
+   "C-05",
+   "C-34"
+  ],
+  "finding": "Sound affects silent readers of prose, reactivating earlier text and lending credibility.",
+  "gap": "No reader or linguistic analysis of original examples; euphony, stress and awkward clusters were not studied.",
+  "next": "Build matched prose passages with and without accidental echoes and measure misattribution."
+ },
+ {
+  "label": "WE-195",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-22",
+   "C-23",
+   "C-27",
+   "M-23",
+   "M-24"
+  ],
+  "finding": "Humor persuades weakly with an inverted U, and satire is enjoyed and discounted at once.",
+  "gap": "No original examples of irony, timing or wit; cross-cultural limits rest on stream M records.",
+  "next": "Write and test original examples of understatement with two audiences."
+ },
+ {
+  "label": "WE-196",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-19",
+   "C-27",
+   "C-32",
+   "C-33",
+   "C-P5"
+  ],
+  "finding": "Verifiable particulars can carry feeling without adjectives, on close reading and one fiction experiment.",
+  "gap": "No reader interpretation check and no author authenticity check.",
+  "next": "Run the C-P5 test with nonfiction readers."
+ },
+ {
+  "label": "WE-197",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
+   "C-24",
+   "D-13"
+  ],
+  "finding": "Liked and remembered slogans use opposite word properties, and portable lines lose their conditions.",
+  "gap": "No naming exercises; pronunciation and unwanted associations were not studied. The review requirement is stated and no clearance is claimed.",
+  "next": "Run a naming exercise with recall, association and pronunciation checks before any search and trademark review."
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "status": "Stand-in author material. Written by the AI lead of this campaign from the fact packs alone, before any comparison output existed. These are not the words or opinions of any person.",
+  "voice": "Plain and dry, like an experienced engineer talking to a peer. States the awkward fact early and does not apologize for it. Prefers a concrete case to an adjective. Will use one understated joke at most, and only when it carries information. Never sells. Contractions are fine. No slogans.",
+  "points": {
+    "FP-01": "The honest reason to talk to us is that we write down what we do not know. Everything else on this page should make that believable, including the benchmark where our own framework made no difference.",
+    "FP-02": "An agent saying it is done is a claim, and a repository should be able to refuse a claim. Praxis is a refusal mechanism. It says nothing about whether the code is any good.",
+    "FP-03": "The browser already paginates. Folio is a vocabulary for telling it what your document is, so its limits are the browser's limits, and you should check those first.",
+    "FP-04": "The step people will trip on is the order: commit and push first, then checkpoint. The tool refuses if you do it backwards, and that refusal is the point of it.",
+    "FP-05": "The interesting choice comes after a miss. Teach the roll in a few lines, then spend the space on the moment a player decides whether success is worth one of three Resolve that will not come back.",
+    "FP-06": "We thought we were comparing prompts. The router was comparing models. Any prompt comparison that does not log which model answered may be measuring something else.",
+    "FP-07": "We hoped a better format would help agents. The format barely mattered. What mattered was whether the needed fact was easy to find, and that is an argument about where you put things, not what you write them in.",
+    "FP-08": "Guidance could not improve a request that already contained its own answers. Where the request had holes, guidance mostly bought better questions. So spend the effort on the brief before the style guide.",
+    "FP-09": "Our simulated players are made of the same stuff as the author, so they can find a scene that ends too fast but cannot tell us whether anyone would be bored. That is why the next test needs people.",
+    "FP-10": "Do not package it. The evidence we have is about written guidance, not about this tool, so releasing the tool on that evidence would be a category mistake. Run the workflow test first.",
+    "FP-11": "What you are buying is a disagreement made explicit: which explanation each team holds, what evidence would separate them, and what to do next. We cannot tell you it finds causes more accurately, because we tested that on AI models and it did not.",
+    "FP-12": "The risk is not a dramatic lie. It is one page made faster turning into five years of making busy pages faster. Read an AI draft as if it were about someone else and ask where each line came from."
+  }
+}

@@ -1,1 +1,400 @@
-[]
+[
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-0F93",
+    "inputs": [
+      "experiments/writing-portfolio-samples-01/final/",
+      "research/analyses/writing-engineering/source-facts/"
+    ],
+    "outputs": [
+      "experiments/writing-portfolio-samples-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-0F93--portfolio-samples-against-ordinary-drafts.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:51:40.946Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "writing-evaluation",
+    "status": "completed",
+    "tags": [
+      "portfolio",
+      "samples"
+    ],
+    "tests_hypotheses": [],
+    "title": "Do the finished portfolio samples beat ordinary drafts?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-1C52",
+    "inputs": [
+      "experiments/writing-seven-conditions-01/",
+      "research/frameworks/writing/agent-instructions/EDIT.md"
+    ],
+    "outputs": [
+      "experiments/writing-edit-controls-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-1C52--was-it-the-editing-guidance.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T07:09:00.949Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "writing-evaluation",
+    "status": "completed",
+    "tags": [
+      "editing",
+      "control",
+      "follow-up"
+    ],
+    "tests_hypotheses": [],
+    "title": "Was it the editing guidance, or any second pass?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-205A",
+    "inputs": [
+      "research/prototypes/writing-lab-fsharp-v0.1/fixtures/idea-style-topics.json"
+    ],
+    "outputs": [
+      "experiments/writing-idea-style-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-205A--idea-against-style.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:50.033Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "writing-evaluation",
+    "status": "completed",
+    "tags": [
+      "original-thought",
+      "eloquence",
+      "factorial"
+    ],
+    "tests_hypotheses": [
+      "HY-COMM-2026-6B87"
+    ],
+    "title": "Is a better idea or a better style worth more to the reader?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-2A09",
+    "inputs": [
+      "research/prototypes/writing-lab-fsharp-v0.1/fixtures/qualifiers.json"
+    ],
+    "outputs": [
+      "experiments/writing-qualifier-survival-02/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-2A09--limits-under-hard-compression.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:50.348Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "writing-engineering",
+    "status": "completed",
+    "tags": [
+      "qualification",
+      "compression",
+      "follow-up"
+    ],
+    "tests_hypotheses": [
+      "HY-COMM-2026-71BF"
+    ],
+    "title": "Do limits survive when there is no room for them?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-8EF7",
+    "inputs": [
+      "Project Gutenberg public-domain books 16722 35793 8092 365 15210 1434 13739 37660 1956 67628 78310 1325"
+    ],
+    "outputs": [
+      "experiments/writing-voice-editing-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-8EF7--voice-under-repeated-editing.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:50.737Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "authorial-voice",
+    "status": "completed",
+    "tags": [
+      "voice",
+      "editing",
+      "stylometry",
+      "homogenization"
+    ],
+    "tests_hypotheses": [
+      "HY-COMM-2026-8175"
+    ],
+    "title": "Does repeated AI polishing erase authorial voice?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-93A4",
+    "inputs": [
+      "Upworthy Research Archive exploratory packages 2020-12-03"
+    ],
+    "outputs": [
+      "experiments/writing-judge-validity-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-93A4--model-judges-against-reader-behavior.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:51.106Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "writing-evaluation",
+    "status": "completed",
+    "tags": [
+      "judge-validity",
+      "headlines",
+      "human-outcomes"
+    ],
+    "tests_hypotheses": [],
+    "title": "Do model judges agree with what readers did?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-D032",
+    "inputs": [
+      "research/prototypes/writing-lab-fsharp-v0.1/fixtures/qualifiers.json"
+    ],
+    "outputs": [
+      "experiments/writing-qualifier-survival-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-D032--survival-of-limiting-conditions.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:51.462Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "information-density",
+    "status": "completed",
+    "tags": [
+      "compression",
+      "qualifiers",
+      "fidelity",
+      "channel-transformation"
+    ],
+    "tests_hypotheses": [
+      "HY-COMM-2026-71BF"
+    ],
+    "title": "Do limiting conditions survive when a report is shortened?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-E267",
+    "inputs": [
+      "research/analyses/writing-engineering/source-facts/",
+      "agent-context/",
+      "research/frameworks/writing/agent-instructions/",
+      "research/prototypes/writing-lab-fsharp-v0.1/fixtures/author-notes.json",
+      "research/analyses/writing-engineering/patterns/"
+    ],
+    "outputs": [
+      "experiments/writing-seven-conditions-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-E267--seven-ways-to-ask.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:51.807Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "writing-evaluation",
+    "status": "completed",
+    "tags": [
+      "comparison",
+      "held-out",
+      "guidance"
+    ],
+    "tests_hypotheses": [
+      "HY-COMM-2026-0700"
+    ],
+    "title": "Seven ways to ask for the same piece of writing"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "EX-COMM-2026-F615",
+    "inputs": [
+      "research/analyses/writing-engineering/source-facts/"
+    ],
+    "outputs": [
+      "experiments/writing-planted-faults-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-F615--planted-fault-calibration.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:52.189Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "writing-evaluation",
+    "status": "completed",
+    "tags": [
+      "judge-validity",
+      "planted-faults"
+    ],
+    "tests_hypotheses": [],
+    "title": "Do model judges and checkers notice faults we planted?"
+  }
+]

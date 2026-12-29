@@ -1,0 +1,502 @@
+{
+  "experiment": "EX-W3 idea against style",
+  "topics": 12,
+  "calls": 2304,
+  "costUsd": 32.30618,
+  "contrasts": [
+    {
+      "contrast": "idea, plain finish",
+      "slice": "all",
+      "judgments": 288,
+      "winRate": 0.46528,
+      "ci95": [
+        0.38194,
+        0.54514
+      ],
+      "clusters": 12,
+      "signFlipP": 0.49561
+    },
+    {
+      "contrast": "idea, plain finish",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.47222,
+      "ci95": [
+        0.39583,
+        0.54167
+      ],
+      "clusters": 12,
+      "signFlipP": 0.59766
+    },
+    {
+      "contrast": "idea, plain finish",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.45833,
+      "ci95": [
+        0.32639,
+        0.57639
+      ],
+      "clusters": 12,
+      "signFlipP": 0.61719
+    },
+    {
+      "contrast": "idea, plain finish",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.53125,
+      "ci95": [
+        0.41667,
+        0.64583
+      ],
+      "clusters": 12,
+      "signFlipP": 0.73145
+    },
+    {
+      "contrast": "idea, plain finish",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.40625,
+      "ci95": [
+        0.27083,
+        0.55208
+      ],
+      "clusters": 12,
+      "signFlipP": 0.28906
+    },
+    {
+      "contrast": "idea, plain finish",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.45833,
+      "ci95": [
+        0.33333,
+        0.57292
+      ],
+      "clusters": 12,
+      "signFlipP": 0.64453
+    },
+    {
+      "contrast": "idea, styled finish",
+      "slice": "all",
+      "judgments": 288,
+      "winRate": 0.44444,
+      "ci95": [
+        0.35417,
+        0.53125
+      ],
+      "clusters": 12,
+      "signFlipP": 0.2876
+    },
+    {
+      "contrast": "idea, styled finish",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.48611,
+      "ci95": [
+        0.35417,
+        0.60417
+      ],
+      "clusters": 12,
+      "signFlipP": 0.91406
+    },
+    {
+      "contrast": "idea, styled finish",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.40278,
+      "ci95": [
+        0.29861,
+        0.5
+      ],
+      "clusters": 12,
+      "signFlipP": 0.13086
+    },
+    {
+      "contrast": "idea, styled finish",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.57292,
+      "ci95": [
+        0.47917,
+        0.66667
+      ],
+      "clusters": 12,
+      "signFlipP": 0.25977
+    },
+    {
+      "contrast": "idea, styled finish",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.36458,
+      "ci95": [
+        0.21875,
+        0.52083
+      ],
+      "clusters": 12,
+      "signFlipP": 0.1333
+    },
+    {
+      "contrast": "idea, styled finish",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.39583,
+      "ci95": [
+        0.30208,
+        0.48958
+      ],
+      "clusters": 12,
+      "signFlipP": 0.09375
+    },
+    {
+      "contrast": "style, main point",
+      "slice": "all",
+      "judgments": 288,
+      "winRate": 0.42014,
+      "ci95": [
+        0.35069,
+        0.48611
+      ],
+      "clusters": 12,
+      "signFlipP": 0.04785
+    },
+    {
+      "contrast": "style, main point",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.43403,
+      "ci95": [
+        0.35764,
+        0.51389
+      ],
+      "clusters": 12,
+      "signFlipP": 0.16895
+    },
+    {
+      "contrast": "style, main point",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.40625,
+      "ci95": [
+        0.31944,
+        0.50347
+      ],
+      "clusters": 12,
+      "signFlipP": 0.10156
+    },
+    {
+      "contrast": "style, main point",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.59375,
+      "ci95": [
+        0.51042,
+        0.67188
+      ],
+      "clusters": 12,
+      "signFlipP": 0.06738
+    },
+    {
+      "contrast": "style, main point",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.32812,
+      "ci95": [
+        0.23958,
+        0.41146
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00391
+    },
+    {
+      "contrast": "style, main point",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.33854,
+      "ci95": [
+        0.20312,
+        0.47396
+      ],
+      "clusters": 12,
+      "signFlipP": 0.06445
+    },
+    {
+      "contrast": "style, found point",
+      "slice": "all",
+      "judgments": 288,
+      "winRate": 0.46354,
+      "ci95": [
+        0.37847,
+        0.55903
+      ],
+      "clusters": 12,
+      "signFlipP": 0.48584
+    },
+    {
+      "contrast": "style, found point",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.48611,
+      "ci95": [
+        0.39236,
+        0.59375
+      ],
+      "clusters": 12,
+      "signFlipP": 0.85352
+    },
+    {
+      "contrast": "style, found point",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.44097,
+      "ci95": [
+        0.34028,
+        0.55903
+      ],
+      "clusters": 12,
+      "signFlipP": 0.37207
+    },
+    {
+      "contrast": "style, found point",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.61458,
+      "ci95": [
+        0.54688,
+        0.67708
+      ],
+      "clusters": 12,
+      "signFlipP": 0.01172
+    },
+    {
+      "contrast": "style, found point",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.40625,
+      "ci95": [
+        0.34375,
+        0.47917
+      ],
+      "clusters": 12,
+      "signFlipP": 0.04297
+    },
+    {
+      "contrast": "style, found point",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.36979,
+      "ci95": [
+        0.19271,
+        0.5625
+      ],
+      "clusters": 12,
+      "signFlipP": 0.23926
+    },
+    {
+      "contrast": "idea against style",
+      "slice": "all",
+      "judgments": 288,
+      "winRate": 0.48264,
+      "ci95": [
+        0.38889,
+        0.56944
+      ],
+      "clusters": 12,
+      "signFlipP": 0.78809
+    },
+    {
+      "contrast": "idea against style",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.53472,
+      "ci95": [
+        0.44444,
+        0.625
+      ],
+      "clusters": 12,
+      "signFlipP": 0.56348
+    },
+    {
+      "contrast": "idea against style",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.43056,
+      "ci95": [
+        0.29861,
+        0.55556
+      ],
+      "clusters": 12,
+      "signFlipP": 0.38965
+    },
+    {
+      "contrast": "idea against style",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.59375,
+      "ci95": [
+        0.46875,
+        0.70833
+      ],
+      "clusters": 12,
+      "signFlipP": 0.2168
+    },
+    {
+      "contrast": "idea against style",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.42708,
+      "ci95": [
+        0.28125,
+        0.57292
+      ],
+      "clusters": 12,
+      "signFlipP": 0.43164
+    },
+    {
+      "contrast": "idea against style",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.42708,
+      "ci95": [
+        0.29167,
+        0.54167
+      ],
+      "clusters": 12,
+      "signFlipP": 0.37109
+    },
+    {
+      "contrast": "points alone",
+      "slice": "all",
+      "judgments": 288,
+      "winRate": 0.62847,
+      "ci95": [
+        0.5191,
+        0.73958
+      ],
+      "clusters": 12,
+      "signFlipP": 0.05664
+    },
+    {
+      "contrast": "points alone",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.63889,
+      "ci95": [
+        0.50347,
+        0.77083
+      ],
+      "clusters": 12,
+      "signFlipP": 0.09229
+    },
+    {
+      "contrast": "points alone",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.61806,
+      "ci95": [
+        0.51389,
+        0.73611
+      ],
+      "clusters": 12,
+      "signFlipP": 0.08984
+    },
+    {
+      "contrast": "points alone",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.65625,
+      "ci95": [
+        0.5625,
+        0.76042
+      ],
+      "clusters": 12,
+      "signFlipP": 0.01562
+    },
+    {
+      "contrast": "points alone",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.57292,
+      "ci95": [
+        0.41146,
+        0.72917
+      ],
+      "clusters": 12,
+      "signFlipP": 0.43164
+    },
+    {
+      "contrast": "points alone",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.65625,
+      "ci95": [
+        0.52083,
+        0.78125
+      ],
+      "clusters": 12,
+      "signFlipP": 0.06055
+    }
+  ],
+  "cells": [
+    {
+      "cell": "main+copyedit",
+      "pieces": 48,
+      "meanWords": 354.27083,
+      "unsupportedPerPiece": 0.35417,
+      "habitsPer1000Words": {
+        "bold": 4.62461,
+        "contrast-formula": 0.46285,
+        "em-dash": 0,
+        "heading": 2.40327,
+        "list-marker": 3.95749,
+        "rhetorical-question": 1.87575,
+        "triad": 0.62887
+      }
+    },
+    {
+      "cell": "main+style",
+      "pieces": 48,
+      "meanWords": 374.25,
+      "unsupportedPerPiece": 0.5,
+      "habitsPer1000Words": {
+        "bold": 4.38146,
+        "contrast-formula": 0.31244,
+        "em-dash": 0,
+        "heading": 2.26632,
+        "list-marker": 3.75048,
+        "rhetorical-question": 1.8798,
+        "triad": 0.69905
+      }
+    },
+    {
+      "cell": "found+copyedit",
+      "pieces": 48,
+      "meanWords": 354.77083,
+      "unsupportedPerPiece": 0.35417,
+      "habitsPer1000Words": {
+        "bold": 3.53657,
+        "contrast-formula": 0.24516,
+        "em-dash": 0,
+        "heading": 2.22736,
+        "list-marker": 3.78719,
+        "rhetorical-question": 1.52412,
+        "triad": 0.52763
+      }
+    },
+    {
+      "cell": "found+style",
+      "pieces": 48,
+      "meanWords": 369.5625,
+      "unsupportedPerPiece": 0.39583,
+      "habitsPer1000Words": {
+        "bold": 3.37668,
+        "contrast-formula": 0.18703,
+        "em-dash": 0,
+        "heading": 2.13725,
+        "list-marker": 3.61859,
+        "rhetorical-question": 1.47082,
+        "triad": 0.50047
+      }
+    }
+  ]
+}

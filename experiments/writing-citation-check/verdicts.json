@@ -1,0 +1,2527 @@
+{
+  "checked": 359,
+  "byStatus": {
+    "doi-title-differs": 1,
+    "doi-title-match": 249,
+    "http-403": 9,
+    "http-404": 4,
+    "http-502": 1,
+    "page-reachable": 28,
+    "page-title-match": 67
+  },
+  "records": [
+    {
+      "key": "A-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/bul0000432",
+      "registeredTitle": "The impact of creativity training on creative performance: A meta-analytic review and critical evaluation of 5 decades of creativity training studies. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/a0014212",
+      "registeredTitle": "Does incubation enhance problem solving? A meta-analytic review. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s15324834basp1201_1",
+      "registeredTitle": "Productivity Loss in Brainstorming Groups: A Meta-Analytic Integration ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1287/mnsc.1090.1144",
+      "registeredTitle": "Idea Generation and the Quality of the Best Idea ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-05",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.destud.2014.08.001",
+      "registeredTitle": "Do the best design ideas (really) come from conceptually distant sources of inspiration? ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0022-0663.95.2.393",
+      "registeredTitle": "Learning and transfer: A general role for analogical encoding. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-07",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1126/science.1240474",
+      "registeredTitle": "Atypical Combinations and Scientific Impact ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-08",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2402.14583",
+      "registeredTitle": "Dataset Artefacts are the Hidden Drivers of the Declining Disruptiveness in Science",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1287/mnsc.2015.2285",
+      "registeredTitle": "Looking Across and Looking Beyond the Knowledge Frontier: Intellectual Distance, Novelty, and Resource Allocation in Science ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-10",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/004839317100100211",
+      "registeredTitle": "That's Interesting! Towards a Phenomenology of Sociology and a Sociology of Phenomenology",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-11",
+      "status": "page-reachable",
+      "uri": "https://openscholar.uga.edu/record/21269",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "A-12",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/aca0000513",
+      "registeredTitle": "The utility of divergent and convergent thinking in the problem construction processes during creative problem-solving. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-13",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0022-3514.47.6.1231",
+      "registeredTitle": "Considering the opposite: A corrective strategy for social judgment. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-14",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1002/ejsp.58",
+      "registeredTitle": "Devil's advocate versus authentic dissent: stimulating quantity and quality ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-15",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0278-7393.14.2.355",
+      "registeredTitle": "Attentional overload and writing performance: Effects of rough draft and outline strategies. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/07370008.2018.1456431",
+      "registeredTitle": "Discovery Through Writing: Relationships with Writing Processes and Text Quality ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-17",
+      "status": "page-reachable",
+      "uri": "https://scholarspace.manoa.hawaii.edu/bitstream/10125/10181/2/uhm_phd_8100670_r.pdf",
+      "registeredTitle": "Checking your browser",
+      "titleOverlap": 0
+    },
+    {
+      "key": "A-18",
+      "status": "page-reachable",
+      "uri": "https://files.eric.ed.gov/fulltext/EJ1227258.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "A-19",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0022-0663.99.3.445",
+      "registeredTitle": "A meta-analysis of writing instruction for adolescent students. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3102/0034654320914744",
+      "registeredTitle": "The Effects of Writing on Learning in Science, Social Studies, and Mathematics: A Meta-Analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-21",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1126/sciadv.adn5290",
+      "registeredTitle": "Generative AI enhances individual creativity but reduces the collective diversity of novel content ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-22",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2409.04109",
+      "registeredTitle": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-23",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2506.20803",
+      "registeredTitle": "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-24",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.18653/v1/2025.acl-long.1249",
+      "registeredTitle": "All That Glitters is Not Novel: Plagiarism in AI Generated Research ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.5281/zenodo.24208709",
+      "registeredTitle": "Generating and choosing research questions with AI agents",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-26",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s11606-008-0667-0",
+      "registeredTitle": "Formal Art Observation Training Improves Medical Students’ Visual Diagnostic Skills ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-27",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/pnasnexus/pgag042",
+      "registeredTitle": "Large language models are homogeneously creative ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-28",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2402.01727",
+      "registeredTitle": "Prompting Diverse Ideas: Increasing AI Idea Variance ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "A-29",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2505.13360",
+      "registeredTitle": "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-01",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2410.00906",
+      "registeredTitle": "[2410.00906] Generative AI and Perceptual Harms: Who&#39;s Suspected of using LLMs?",
+      "titleOverlap": 0.875
+    },
+    {
+      "key": "B-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/xge0001889",
+      "registeredTitle": "The artificial intelligence disclosure penalty: Humans persistently devalue AI-generated creative writing. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41562-025-02247-w",
+      "registeredTitle": "Comparing the value of perceived human versus AI-generated empathy ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.obhdp.2025.104405",
+      "registeredTitle": "The transparency dilemma: How AI disclosure erodes trust ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-05",
+      "status": "doi-title-match",
+      "uri": "https://www.nature.com/articles/s41598-024-76900-1",
+      "registeredTitle": "AI-generated poetry is indistinguishable from human-written poetry and is rated more favorably ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1017/jdm.2026.10042",
+      "registeredTitle": "Bot or not: Can people tell the difference between stories written by a human or by an AI system? ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-07",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2510.13939",
+      "registeredTitle": "[2510.13939] Readers Prefer Outputs of AI Trained on Copyrighted Books over Expert Human Writers",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-08",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2409.14509",
+      "registeredTitle": "[2409.14509] Can AI writing be salvaged? Mitigating Idiosyncrasies and Improving Human-AI Alignment in the Writing Process through Edits",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-09",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2509.19163",
+      "registeredTitle": "[2509.19163] Measuring AI &#34;Slop&#34; in Text",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-10",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2507.13919",
+      "registeredTitle": "The levers of political persuasion with conversational artificial intelligence ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/pnasnexus/pgae387",
+      "registeredTitle": "From complexity to clarity: How AI enhances perceptions of scientists and the public's understanding of science ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-12",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2508.01930",
+      "registeredTitle": "[2508.01930] Word Overuse and Alignment in Large Language Models: The Influence of Learning from Human Feedback",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-13",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2410.16107",
+      "registeredTitle": "Do LLMs write like humans? Variation in grammatical and rhetorical styles ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-14",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2406.07016",
+      "registeredTitle": "Delving into LLM-assisted writing in biomedical publications through excess vocabulary ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-15",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2501.15654",
+      "registeredTitle": "[2501.15654] People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-16",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2304.02819",
+      "registeredTitle": "GPT detectors are biased against non-native English writers ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-17",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2206.07271",
+      "registeredTitle": "Human heuristics for AI-generated language are flawed ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-18",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2603.18161",
+      "registeredTitle": "[2603.18161] How LLMs Distort Our Written Language",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-19",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2604.22142",
+      "registeredTitle": "[2604.22142] Voice Under Revision: Large Language Models and the Normalization of Personal Narrative",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1017/jdm.2023.37",
+      "registeredTitle": "Human favoritism, not AI aversion: People’s perceptions (and bias) toward generative AI, human experts, and human–GAI collaboration in persuasive content generation ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-21",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2307.03025",
+      "registeredTitle": "[2307.03025] Style Over Substance: Evaluation Biases for Large Language Models",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-22",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/jcr/ucaa038",
+      "registeredTitle": "How Concrete Language Shapes Customer Satisfaction ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-23",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1509/jm.11.0504",
+      "registeredTitle": "When Three Charms but Four Alarms: Identifying the Optimal Number of Claims in Persuasion Settings ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-24",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s1532690xci1401_1",
+      "registeredTitle": "Are Good Texts Always Better? Interactions of Text Coherence, Background Knowledge, and Levels of Understanding in Learning From Text ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-25",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2607.21498",
+      "registeredTitle": "[2607.21498] Artificial Epanorthosis: Why large language models overuse a classical rhetorical figure, and how to mitigate it",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-26",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2604.19768",
+      "registeredTitle": "[2604.19768] Saying More Than They Know: A Framework for Quantifying Epistemic-Rhetorical Miscalibration in Large Language Models",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-27",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2507.21919",
+      "registeredTitle": "[2507.21919] Training language models to be warm and empathetic makes them less reliable and more sycophantic",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-28",
+      "status": "page-reachable",
+      "uri": "https://www.ecfr.gov/current/title-16/part-465",
+      "registeredTitle": "Federal Register :: Request Access",
+      "titleOverlap": 0
+    },
+    {
+      "key": "B-29",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1371/journal.pone.0342852",
+      "registeredTitle": "Man vs. machine: Multi-country experimental evidence on the quality and perceptions of AI-generated research blog content ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "B-30",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2409.11360",
+      "registeredTitle": "[2409.11360] AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/1467-9280.00282",
+      "registeredTitle": "Birds of a Feather Flock Conjointly (?): Rhyme as Reason in Aphorisms ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/s0304-422x(99)00003-0",
+      "registeredTitle": "The Keats heuristic: Rhyme as reason in aphorism interpretation ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.31724/rihjj.51.1.2",
+      "registeredTitle": "Bez alata nema posla. Efekt rime u izrekama ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/cep0000277",
+      "registeredTitle": "Beauty and truth, truth and beauty: Chiastic structure increases the subjective accuracy of statements. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-05",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.cognition.2015.05.026",
+      "registeredTitle": "Rhetorical features facilitate prosodic processing while handicapping ease of semantic comprehension ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1002/acp.1178",
+      "registeredTitle": "Consequences of erudite vernacular utilized irrespective of necessity: problems with using long words needlessly ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-07",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1073/pnas.2302672120",
+      "registeredTitle": "Even lawyers do not like legalese ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-08",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3758/bf03197723",
+      "registeredTitle": "Evaluating information for truthfulness: The effects of logical subordination ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3758/bf03196716",
+      "registeredTitle": "Linguistic focus and good-enough representations: An application of the change-detection paradigm ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-10",
+      "status": "page-title-match",
+      "uri": "https://www.win.tue.nl/~wstomv/quotes/science-of-scientific-writing.html",
+      "registeredTitle": "`The Science of Scientific Writing' by George D. Gopen and Judith A. Swan",
+      "titleOverlap": 0.66667
+    },
+    {
+      "key": "C-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/0304-422x(94)00011-5",
+      "registeredTitle": "Foregrounding, defamiliarization, and affect: Response to literary stories ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-12",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/0163853x.2017.1390352",
+      "registeredTitle": "Understanding and Appreciating Literary Texts Through Rereading ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-13",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/j.1468-2958.2002.tb00813.x",
+      "registeredTitle": "The Persuasive Effects of Metaphor: A Meta-Analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-14",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/10510974.2018.1457553",
+      "registeredTitle": "Meta-Analysis of the Persuasive Effects of Metaphorical vs. Literal Messages ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-15",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1017/langcog.2019.5",
+      "registeredTitle": "Metaphorical framing in political discourse through words vs. concepts: a meta-analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1371/journal.pone.0113536",
+      "registeredTitle": "When Do Natural Language Metaphors Influence Reasoning? A Follow-Up Study to Thibodeau and Boroditsky (2013) ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-17",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1371/journal.pone.0133939",
+      "registeredTitle": "Measuring Effects of Metaphor in a Dynamic Opinion Landscape ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-18",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/0163853x.2015.1026679",
+      "registeredTitle": "Reading an Analogy Can Cause the Illusion of Comprehension ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-19",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0022-0663.92.1.85",
+      "registeredTitle": "Engaging texts: Effects of concreteness on comprehensibility, interest, and recall in four text types. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0022-0663.90.3.414",
+      "registeredTitle": "How seductive details do their damage: A theory of cognitive interest in science learning. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-21",
+      "status": "doi-title-match",
+      "uri": "https://news.wsu.edu/press-release/2020/03/19/seductive-details-inhibit-learning",
+      "registeredTitle": "Keep it Coherent: A Meta-Analysis of the Seductive Details Effect ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-22",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/hcr/hqy005",
+      "registeredTitle": "A Priest, a Rabbi, and a Minister Walk into a Bar: A Meta-Analysis of Humor Effects on Persuasion ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-23",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/00936502211032100",
+      "registeredTitle": "How Satirical News Impacts Affective Responses, Learning, and Persuasion: A Three-Level Random-Effects Meta-Analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-24",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.48550/arXiv.1203.6360",
+      "registeredTitle": "You had me at hello: How phrasing affects memorability",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.2139/ssrn.342340",
+      "registeredTitle": "Visual and Verbal Rhetorical Figures Under Directed Processing Versus Incidental Exposure to Advertising ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-26",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/mac0000011",
+      "registeredTitle": "Reading aloud improves proofreading (but using Sans Forgetica font does not). ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-27",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1075/ssol.1.2.05kot",
+      "registeredTitle": "Textual determinants of a component of literary identification ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-28",
+      "status": "page-reachable",
+      "uri": "https://www.gutenberg.org/ebooks/1564",
+      "registeredTitle": "Boswell's Life of Johnson by James Boswell | Project Gutenberg",
+      "titleOverlap": 0.42857
+    },
+    {
+      "key": "C-29",
+      "status": "page-title-match",
+      "uri": "https://www.gutenberg.org/ebooks/23",
+      "registeredTitle": "Narrative of the Life of Frederick Douglass, an American Slave by Douglass | Project Gutenberg",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-30",
+      "status": "page-title-match",
+      "uri": "https://www.gutenberg.org/ebooks/12439",
+      "registeredTitle": "Notes on Nursing: What It Is, and What It Is Not by Florence Nightingale | Project Gutenberg",
+      "titleOverlap": 1
+    },
+    {
+      "key": "C-31",
+      "status": "page-title-match",
+      "uri": "https://www.gutenberg.org/ebooks/14474",
+      "registeredTitle": "The Chemical History of a Candle by Michael Faraday | Project Gutenberg",
+      "titleOverlap": 0.66667
+    },
+    {
+      "key": "C-32",
+      "status": "page-reachable",
+      "uri": "https://www.gutenberg.org/ebooks/14977",
+      "registeredTitle": "The Red Record by Ida B. Wells-Barnett | Project Gutenberg",
+      "titleOverlap": 0.375
+    },
+    {
+      "key": "C-33",
+      "status": "page-title-match",
+      "uri": "https://www.gutenberg.org/ebooks/7951",
+      "registeredTitle": "Glimpses of Bengal by Rabindranath Tagore | Project Gutenberg",
+      "titleOverlap": 0.66667
+    },
+    {
+      "key": "C-34",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/j.1467-9280.2008.02146.x",
+      "registeredTitle": "Sweet Silent Thought Alliteration and Resonance in Poetry Comprehension",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1371/journal.pone.0281682",
+      "registeredTitle": "Linguistic effects on news headline success: Evidence from thousands of online field experiments (Registered Report) ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41562-023-01538-4",
+      "registeredTitle": "Negativity drives online news consumption ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1126/sciadv.adn2555",
+      "registeredTitle": "Reading dies in complexity: Online news consumers prefer simple writing ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41598-026-77133-0",
+      "registeredTitle": "Numerals in news headlines act as an information-gateway signal, increasing engagement, perceived informativeness, and memory ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-05",
+      "status": "page-reachable",
+      "uri": "https://www.gwern.net/doc/economics/advertising/2017-browne.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "D-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1145/3637528.3671631",
+      "registeredTitle": "False Positives in A/B Tests ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-07",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/qje/qjv023",
+      "registeredTitle": "The Unfavorable Economics of Measuring the Returns to Advertising\n* ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-08",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3982/ECTA12423",
+      "registeredTitle": "Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment Paid Search Effectiveness",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/00913367.2016.1185981",
+      "registeredTitle": "The Effectiveness of Advertising: A Meta-Meta-Analysis of Advertising Inputs and Outcomes ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-10",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1126/sciadv.abc4046",
+      "registeredTitle": "The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/jcr/ucaa038",
+      "registeredTitle": "How Concrete Language Shapes Customer Satisfaction ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-12",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0146167210386238",
+      "registeredTitle": "Truth From Language and Truth From Fit: The Impact of Linguistic Concreteness and Level of Construal on Subjective Truth ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-13",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/jcr/ucad034",
+      "registeredTitle": "Intel Inside: The Linguistic Properties of Effective Slogans ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-14",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1086/673383",
+      "registeredTitle": "The Extended Transportation-Imagery Model: A Meta-Analysis of the Antecedents and Consequences of Consumers' Narrative Transportation ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-15",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1002/jcpy.1258",
+      "registeredTitle": "Persuasion Knowledge in the Marketplace: A Meta‐Analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s11002-023-09701-7",
+      "registeredTitle": "Personalized subject lines in email marketing ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-17",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1609/icwsm.v20i1.42663",
+      "registeredTitle": "How Persuasive Are LLMs in the Wild? Assessing Personalized Ads in Real-World Delivery ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-18",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2503.18238",
+      "registeredTitle": "[2503.18238] Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance",
+      "titleOverlap": 0.88889
+    },
+    {
+      "key": "D-19",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/00222437261510017",
+      "registeredTitle": "EXPRESS: Causal Alignment: Augmenting Language Models with A/B Tests ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/19368623.2024.2368040",
+      "registeredTitle": "Adverse impacts of revealing the presence of “Artificial Intelligence (AI)” technology in product and service descriptions on purchase intentions: the mediating role of emotional trust and the moderating role of perceived risk ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-21",
+      "status": "http-404",
+      "uri": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "D-22",
+      "status": "http-404",
+      "uri": "https://www.ftc.gov/news-events/news/press-releases/2025/04/ftc-approves-final-order-requiring-accessibe-pay-1-million",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "D-23",
+      "status": "http-404",
+      "uri": "https://www.ftc.gov/news-events/news/press-releases/2025/12/ftc-warns-10-companies-about-possible-violations-agencys-new-consumer-review-rule",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "D-24",
+      "status": "http-404",
+      "uri": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "D-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.2105/AJPH.2007.125849",
+      "registeredTitle": "Effects of the National Youth Anti-Drug Media Campaign on Youths ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-26",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1108/intr-09-2019-0373",
+      "registeredTitle": "Seeing is not always believing: an exploratory study of clickbait in WeChat ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-27",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1145/2783258.2788583",
+      "registeredTitle": "Focusing on the Long-term It's Good for Users and Business",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-28",
+      "status": "page-title-match",
+      "uri": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "registeredTitle": "Spam Policies for Google Web Search | Google Search Central &nbsp;|&nbsp; Documentation &nbsp;|&nbsp; Google for Developers",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-29",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/00222429231162367",
+      "registeredTitle": "“Choozing” the Best Spelling: Consumer Response to Unconventionally Spelled Brand Names ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "D-30",
+      "status": "page-reachable",
+      "uri": "https://hginsights.com/blog/trust-more-verify-everything-what-the-2026-b2b-buying-disconnect-report-says-about-where-buying-is-actually-heading/",
+      "registeredTitle": "Trust More, Verify Everything in 2026 B2B Buying",
+      "titleOverlap": 0.42857
+    },
+    {
+      "key": "D-31",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0022242918815880",
+      "registeredTitle": "Does It Pay to Be Real? Understanding Authenticity in TV Advertising ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s15327051hci0302_2",
+      "registeredTitle": "The Minimal Manual ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/0953-5438(93)90001-A",
+      "registeredTitle": "Assessment of the minimalist approach to computer user documentation ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0018720811419154",
+      "registeredTitle": "Procedural Instructions, Principles, and Examples How to Structure Instructions for Procedural Tasks to Enhance Performance, Learning, and Transfer",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s15516709cog0803_3",
+      "registeredTitle": "The Role of a Mental Model in Learning to Operate a Device* ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-05",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s1532690xci0104_1",
+      "registeredTitle": "Understanding Written Instructions: The Role of an Explanatory Schema ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1109/TPC.2004.824286",
+      "registeredTitle": "Some Effects of System Information in Instructions for Use ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-07",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s10648-023-09745-1",
+      "registeredTitle": "A Meta-analysis of the Worked Examples Effect on Mathematics Performance ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-08",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.learninstruc.2025.102142",
+      "registeredTitle": "A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3102/00346543211019105",
+      "registeredTitle": "When Problem Solving Followed by Instruction Works: Evidence for Productive Failure ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-10",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s10648-020-09522-4",
+      "registeredTitle": "Keep it Coherent: A Meta-Analysis of the Seductive Details Effect ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3758/s13423-020-01853-1",
+      "registeredTitle": "Memory and comprehension of narrative versus expository texts: A meta-analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-12",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1109/TPC.2013.2286221",
+      "registeredTitle": "Verification Steps and Personal Stories in an Instruction Manual for Seniors: Effects on Confidence, Motivation, and Usability ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-13",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s11423-020-09748-7",
+      "registeredTitle": "A meta-analysis of signaling principle in multimedia learning environments ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-14",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s10648-018-9456-4",
+      "registeredTitle": "A Meta-analysis of the Segmenting Effect ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-15",
+      "status": "doi-title-match",
+      "uri": "https://eric.ed.gov/?id=ED220476",
+      "registeredTitle": "A Meta-Analysis of Advance Organizer Studies ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/001872089403600309",
+      "registeredTitle": "Effect of Location and Procedural Explicitness on User Processing of and Compliance with Product Warnings ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-17",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1056/NEJMsa1308261",
+      "registeredTitle": "Introduction of Surgical Safety Checklists in Ontario, Canada ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-18",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/001872087501700209",
+      "registeredTitle": "The Comprehensibility of Printed Instructions and the Flowchart Alternative ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-19",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1136/qshc.2009.032565",
+      "registeredTitle": "How \"should\" we write guideline recommendations? Interpretation of deontic terminology in clinical practice guidelines: survey of the health services community ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-20",
+      "status": "doi-title-differs",
+      "uri": "https://www.rfc-editor.org/rfc/rfc8174.txt",
+      "registeredTitle": "RFC 2119 Key Words: Clarifying the Use of Capitalization ",
+      "titleOverlap": 0.5
+    },
+    {
+      "key": "E-21",
+      "status": "page-title-match",
+      "uri": "https://diataxis.fr/start-here/",
+      "registeredTitle": "Start here - Diátaxis in five minutes - Diátaxis",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-22",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1145/3380851.3416759",
+      "registeredTitle": "Optimizing API Documentation Some Guidelines and Effects",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-23",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1145/1166324.1166329",
+      "registeredTitle": "Why don't people read the manual? ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-24",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s10664-023-10397-6",
+      "registeredTitle": "Detecting outdated code element references in software repository documentation ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-25",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2606.01976",
+      "registeredTitle": "[2606.01976] CoBG: Learning from Player Reviews to Design, Critique, and Revise Board Game Rulebooks",
+      "titleOverlap": 1
+    },
+    {
+      "key": "E-26",
+      "status": "http-502",
+      "uri": "https://repository.arizona.edu/handle/10150/642186",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "E-27",
+      "status": "page-reachable",
+      "uri": "https://media.wizards.com/2026/downloads/MagicCompRules%2020260619.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "E-28",
+      "status": "http-403",
+      "uri": "https://github.com/kemiller2002/aevor/tree/b3ec635161150688459012fe4b3fae3eeebf57cc/design/playtest/edition-1/reports",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "E-29",
+      "status": "http-403",
+      "uri": "https://github.com/kemiller2002/aevor/blob/b3ec635161150688459012fe4b3fae3eeebf57cc/design/playtest/edition-1/reports/magic-rulings-test.md",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "F-01",
+      "status": "doi-title-match",
+      "uri": "https://aclanthology.org/P14-1017.pdf",
+      "registeredTitle": "The effect of wording on message propagation: Topic- and author-controlled natural experiments on Twitter ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-02",
+      "status": "doi-title-match",
+      "uri": "https://aclanthology.org/P14-1017.pdf",
+      "registeredTitle": "The effect of wording on message propagation: Topic- and author-controlled natural experiments on Twitter ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-03",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/1602.01013",
+      "registeredTitle": "Exploring Limits to Prediction in Complex Social Systems ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-04",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2611.35492",
+      "registeredTitle": "[2611.35492] AI writing on social media is associated with greater engagement and productivity",
+      "titleOverlap": 0.81818
+    },
+    {
+      "key": "F-05",
+      "status": "page-title-match",
+      "uri": "https://magicpost.in/studies/linkedin-comment-bait",
+      "registeredTitle": "LinkedIn Comment Bait Now Gets Half the Reach (2026 Data)",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-06",
+      "status": "page-title-match",
+      "uri": "https://www.linkedin.com/blog/content-recommendations-avoid",
+      "registeredTitle": "LinkedIn Content Recommendations: What to Avoid",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-07",
+      "status": "page-title-match",
+      "uri": "https://www.linkedin.com/help/linkedin/answer/a528176",
+      "registeredTitle": "Post and share updates | LinkedIn Help",
+      "titleOverlap": 0.83333
+    },
+    {
+      "key": "F-08",
+      "status": "page-title-match",
+      "uri": "https://docs.x.com/fundamentals/counting-characters",
+      "registeredTitle": "Counting Characters - X",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-09",
+      "status": "http-403",
+      "uri": "https://github.com/xai-org/x-algorithm",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "F-10",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2305.16941",
+      "registeredTitle": "Engagement, user satisfaction, and the amplification of divisive content on social media ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/pnasnexus/pgaf327",
+      "registeredTitle": "Estimating the effect size of moral contagion in online networks: A pre-registered replication and meta-analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-12",
+      "status": "doi-title-match",
+      "uri": "https://eprints.bbk.ac.uk/id/eprint/46928/5/46928.pdf",
+      "registeredTitle": "Reconsidering evidence of moral contagion in online social networks ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-13",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/1909.02565",
+      "registeredTitle": "Causal Effects of Brevity on Style and Success in Social Media ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-14",
+      "status": "doi-title-match",
+      "uri": "https://hal.inria.fr/hal-01281190/document",
+      "registeredTitle": "Social Clicks What and Who Gets Read on Twitter?",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-15",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41562-024-02067-4",
+      "registeredTitle": "Sharing without clicking on news in social media ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1073/pnas.1913678117",
+      "registeredTitle": "The effects of communicating uncertainty on public trust in facts and numbers ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-17",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0963662520942122",
+      "registeredTitle": "A review of the effects of uncertainty in public science communication ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-18",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/j.1467-9280.2007.01847.x",
+      "registeredTitle": "Calibration Trumps Confidence as a Basis for Witness Credibility ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-19",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/09636625251372820",
+      "registeredTitle": "Shedding light on public perceptions of scientists who engage in wrongness admission amidst a failed replication ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1017/XPS.2023.4",
+      "registeredTitle": "The Corrections Dilemma: Media Retractions Increase Belief Accuracy But Decrease Trust ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-21",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/pspi0000108",
+      "registeredTitle": "Humblebragging: A distinct—and ineffective—self-presentation strategy. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-22",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0956797615573516",
+      "registeredTitle": "You Call It “Self-Exuberance”; I Call It “Bragging” Miscalibrated Predictions of Emotional Responses to Self-Promotion",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-23",
+      "status": "page-reachable",
+      "uri": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255",
+      "registeredTitle": "Federal Register :: Request Access",
+      "titleOverlap": 0
+    },
+    {
+      "key": "F-24",
+      "status": "page-title-match",
+      "uri": "https://originality.ai/blog/linkedin-ai-study-engagement",
+      "registeredTitle": "LinkedIn AI Content Study: 81% of Long-Form Posts Are Likely AI - “Seems Like AI Slop” Feature Rolling Out – Originality.AI",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/23294906251336710",
+      "registeredTitle": "What Predicts Engagement on LinkedIn? Engagement-Boosting Strategies for Professionals ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "F-26",
+      "status": "page-title-match",
+      "uri": "https://engadget.com/2356544/x-free-users-long-form-articles",
+      "registeredTitle": "X&apos;s Free Users Can Now Post Long-Form Articles",
+      "titleOverlap": 0.88889
+    },
+    {
+      "key": "G-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3102/00346543221094083",
+      "registeredTitle": "Mind the Gap Between Comprehension and Metacomprehension: Meta-Analysis of Metacomprehension Accuracy and Intervention Effectiveness ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.learninstruc.2018.11.003",
+      "registeredTitle": "Lost in narrative? The effect of informative narratives on text comprehension and metacomprehension accuracy ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3758/s13423-020-01853-1",
+      "registeredTitle": "Memory and comprehension of narrative versus expository texts: A meta-analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s10648-020-09522-4",
+      "registeredTitle": "Keep it Coherent: A Meta-Analysis of the Seductive Details Effect ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-05",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/bjep.70022",
+      "registeredTitle": "Mitigating the seductive details effect by topic and irrelevance signals ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41539-024-00234-w",
+      "registeredTitle": "States of epistemic curiosity interfere with memory for incidental scholastic facts ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-07",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3758/s13423-019-01598-6",
+      "registeredTitle": "The role of prior knowledge and curiosity in learning ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-08",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s10648-025-10075-7",
+      "registeredTitle": "The Effect of Prequestions on Learning: A Multilevel Meta-Analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s1532690xci1401_1",
+      "registeredTitle": "Are Good Texts Always Better? Interactions of Text Coherence, Background Knowledge, and Levels of Understanding in Learning From Text ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-10",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/01638530709336895",
+      "registeredTitle": "Reversing the Reverse Cohesion Effect: Good Texts Can Be Better for Strategic, High-Knowledge Readers ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.learninstruc.2025.102142",
+      "registeredTitle": "A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-12",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1145/3613904.3642289",
+      "registeredTitle": "Know Your Audience: The benefits and pitfalls of generating plain language summaries beyond the \"general\" audience ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-13",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41562-025-02227-0",
+      "registeredTitle": "How laypeople evaluate scientific explanations containing jargon ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-14",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0963662516680311",
+      "registeredTitle": "When science becomes too easy: Science popularization inclines laypeople to underrate their dependence on experts ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-15",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41598-024-81575-9",
+      "registeredTitle": "When curiosity gaps backfire: effects of headline concreteness on information selection decisions ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/xap0000028",
+      "registeredTitle": "The effects of subtle misinformation in news headlines. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-17",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1073/pnas.1913678117",
+      "registeredTitle": "The effects of communicating uncertainty on public trust in facts and numbers ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-18",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/xap0000232",
+      "registeredTitle": "Caveats in science-based news stories communicate caution without lowering interest. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-19",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/01973533.2010.526877",
+      "registeredTitle": "Naturalistic Fallacy Errors and Behavioral Science News: The Effects of Editorial Content and Cautions on Readers' Moral Inferences and Perceptions of Contributors ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/j.1467-9280.2009.02284.x",
+      "registeredTitle": "Improving Communication of Uncertainty in the Reports of the Intergovernmental Panel on Climate Change ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-21",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1257/mic.20180217",
+      "registeredTitle": "Is No News (Perceived As) Bad News? An Experimental Investigation of Information Disclosure ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-22",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/xap0000100",
+      "registeredTitle": "How readers understand causal and correlational expressions used in news headlines. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-23",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3758/s13423-012-0367-y",
+      "registeredTitle": "Mind wandering while reading easy and difficult texts ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-24",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s10648-018-9442-x",
+      "registeredTitle": "Null Effects of Perceptual Disfluency on Learning Outcomes in a Text-Based Educational Context: a Meta-analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+      "registeredTitle": "Test-Enhanced Learning Taking Memory Tests Improves Long-Term Retention",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-26",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.edurev.2018.09.003",
+      "registeredTitle": "Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "G-27",
+      "status": "page-title-match",
+      "uri": "https://www.w3.org/TR/WCAG22/",
+      "registeredTitle": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-01",
+      "status": "doi-title-match",
+      "uri": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8958823/pdf/MR000002.pdf",
+      "registeredTitle": "Technical editing of research reports in biomedical journals ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.7326/0003-4819-121-1-199407010-00003",
+      "registeredTitle": "Manuscript Quality before and after Peer Review and Editing at <i>Annals of Internal Medicine</i> ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1001/jama.1994.03520020045012",
+      "registeredTitle": "Effects of Peer Review and Editing on the Readability of Articles Published in Annals of Internal Medicine ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1002/bjs.5994",
+      "registeredTitle": "Readability in the <i>British Journal of Surgery</i> ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-05",
+      "status": "doi-title-match",
+      "uri": "https://bmcmedicine.biomedcentral.com/counter/pdf/10.1186/s12916-016-0631-5",
+      "registeredTitle": "Impact of interventions to improve the quality of peer review of biomedical journals: a systematic review and meta-analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-06",
+      "status": "doi-title-match",
+      "uri": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0014331",
+      "registeredTitle": "A Reliability-Generalization Study of Journal Peer Reviews: A Multilevel Meta-Analysis of Inter-Rater Reliability and Its Determinants ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-07",
+      "status": "doi-title-match",
+      "uri": "https://openlab.citytech.cuny.edu/fywpd/files/2019/01/sommors-revision-strategies.pdf",
+      "registeredTitle": "Revision Strategies of Student Writers and Experienced Adult Writers ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-08",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3102/00346543057004481",
+      "registeredTitle": "Research on Revision in Writing ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/mac0000011",
+      "registeredTitle": "Reading aloud improves proofreading (but using Sans Forgetica font does not). ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-10",
+      "status": "doi-title-match",
+      "uri": "https://journalistsresource.org/?p=43361",
+      "registeredTitle": "Audience Perceptions of Editing Quality Assessing traditional news routines in the digital age",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-11",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2409.14509",
+      "registeredTitle": "Can AI writing be salvaged? Mitigating Idiosyncrasies and Improving Human-AI Alignment in the Writing Process through Edits ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-12",
+      "status": "page-reachable",
+      "uri": "https://arxiv.org/pdf/2603.18161",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "H-13",
+      "status": "page-reachable",
+      "uri": "https://arxiv.org/pdf/2603.18161",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "H-14",
+      "status": "page-reachable",
+      "uri": "https://arxiv.org/pdf/2604.22142",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "H-15",
+      "status": "page-reachable",
+      "uri": "https://arxiv.org/pdf/2509.14543",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "H-16",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2510.13939",
+      "registeredTitle": "Readers Prefer Outputs of AI Trained on Copyrighted Books over Expert Human Writers ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-17",
+      "status": "page-reachable",
+      "uri": "https://dh2017.adho.org/abstracts/341/341.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "H-18",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2409.11360",
+      "registeredTitle": "AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-19",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2309.05196",
+      "registeredTitle": "Does Writing with Language Models Reduce Content Diversity?",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-20",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2303.17651",
+      "registeredTitle": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-21",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2310.01798",
+      "registeredTitle": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-22",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2402.11436",
+      "registeredTitle": "Pride and Prejudice: LLM Amplifies Self-Bias in Self-Refinement",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-23",
+      "status": "doi-title-match",
+      "uri": "https://aclanthology.org/2026.mellm-1.29.pdf",
+      "registeredTitle": "The Broken Telephone Changes Tone: Examining Nuanced Linguistic Cues in LLM Chains-of-Translation ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-24",
+      "status": "doi-title-match",
+      "uri": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0342170",
+      "registeredTitle": "Does ChatGPT enhance equity for global health publications? Copyediting by ChatGPT compared to Grammarly and a human editor ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/10506519261485218",
+      "registeredTitle": "Augmenting Technical Editors: A Quasi-Experimental Study of AI-Assisted Copyediting ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-26",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1038/s41586-021-03380-y",
+      "registeredTitle": "People systematically overlook subtractive changes ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-27",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1002/jocb.1535",
+      "registeredTitle": "The Overlooking of Subtractive Changes: Replication and Extension to Stronger Cues and Social Norms ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-28",
+      "status": "doi-title-match",
+      "uri": "https://www.aclweb.org/anthology/D17-1213.pdf",
+      "registeredTitle": "Identifying Semantic Edit Intentions from Revisions in Wikipedia ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-29",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.chbah.2026.100381",
+      "registeredTitle": "How prompting and editing shape psychological ownership in AI-assisted creative writing ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-30",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2303.03283",
+      "registeredTitle": "The AI Ghostwriter Effect: When Users do not Perceive Ownership of AI-Generated Text but Self-Declare as Authors ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-31",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/pdf/2411.13032",
+      "registeredTitle": "'It was 80% me, 20% AI': Seeking Authenticity in Co-Writing with Large Language Models ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-32",
+      "status": "doi-title-match",
+      "uri": "https://aclanthology.org/2026.bea-1.48.pdf",
+      "registeredTitle": "Effects of Varying LLM Access on Essay Writing Behavior ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-33",
+      "status": "doi-title-match",
+      "uri": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsos.190876",
+      "registeredTitle": "Risk communication in tables versus text: a registered report randomized trial on ‘fact boxes' ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "H-34",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/2332858420901696",
+      "registeredTitle": "Do You Get the Picture? A Meta-Analysis of the Effect of Graphics on Reading Comprehension ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.jss.2011.09.003",
+      "registeredTitle": "The Use of Cognitive Task Analysis to Improve Instructional Descriptions of Procedures ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1097/acm.0000000000000224",
+      "registeredTitle": "The Use of Cognitive Task Analysis to Reveal the Instructional Limitations of Experts in the Teaching of Procedural Skills ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.amjsurg.2011.07.011",
+      "registeredTitle": "Integrated studies on the use of cognitive task analysis to capture surgical expertise for central venous catheter placement and open cricothyrotomy ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/1555343412474821",
+      "registeredTitle": "Cognitive Task Analysis–Based Training A Meta-Analysis of Studies",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-05",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1109/re.2006.17",
+      "registeredTitle": "Effectiveness of Requirements Elicitation Techniques: Empirical Results Derived from a Systematic Review ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/a0020518",
+      "registeredTitle": "The Cognitive Interview: A meta-analytic review and study space analysis of the past 25 years. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-07",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2408.04681",
+      "registeredTitle": "Conversational AI Powered by Large Language Models Amplifies False Memories in Witness Interviews ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-08",
+      "status": "page-reachable",
+      "uri": "https://www.ifo.de/DocDL/cesifo1_wp10666.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "I-09",
+      "status": "page-reachable",
+      "uri": "https://conference.nber.org/conf_papers/f221279.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "I-10",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2610.23149",
+      "registeredTitle": "[2610.23149] Can AI interview? Comparing AI-led to Human-led Chat Interviews",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-11",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2410.01824",
+      "registeredTitle": "[2410.01824] AI Conversational Interviewing: Transforming Surveys with LLMs as Adaptive Interviewers",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-12",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2504.13908",
+      "registeredTitle": "[2504.13908] AI-Assisted Conversational Interviewing: Effects on Data Quality and Respondent Experience",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-13",
+      "status": "page-reachable",
+      "uri": "https://democracyinstitute.osu.edu/sites/default/files/2025-10/General_Specific_Full%20copy.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "I-14",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2608.07488",
+      "registeredTitle": "[2608.07488] Large Language Models Can Explain Experts Better Than Experts Themselves",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-15",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1371/journal.pone.0330217",
+      "registeredTitle": "Frankenstein, thematic analysis and generative artificial intelligence: Quality appraisal methods and considerations for qualitative research ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s15516709cog2605_1",
+      "registeredTitle": "The misunderstood limits of folk science: an illusion of explanatory depth ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-17",
+      "status": "page-reachable",
+      "uri": "https://oralhistory.org/wp-content/uploads/2025/12/2025-OHA-PrinciplesBP_Best-Practices.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "I-18",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1109/21.31053",
+      "registeredTitle": "Critical decision method for eliciting knowledge ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-19",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/h0061470",
+      "registeredTitle": "The critical incident technique. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1145/203356.203365",
+      "registeredTitle": "Apprenticing with the customer ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-21",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/edu0000819",
+      "registeredTitle": "A meta-analysis of writing treatments for students in grades\n                        6–12. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-22",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1073/pnas.2422633122",
+      "registeredTitle": "Generative AI without guardrails can harm learning: Evidence from high school mathematics ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-23",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1126/science.adh2586",
+      "registeredTitle": "Experimental evidence on the productivity effects of generative artificial intelligence ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-24",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2502.02880",
+      "registeredTitle": "[2502.02880] Coach not crutch: Evidence that AI can improve writing skill despite reducing effort",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3791/75967",
+      "registeredTitle": "Generative Artificial Intelligence Feedback and Revision Behavior in Business English Request Emails: A Randomized Study ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-26",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2604.04721",
+      "registeredTitle": "[2604.04721] AI Assistance Reduces Persistence and Hurts Independent Performance",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-27",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2506.08872",
+      "registeredTitle": "[2506.08872] Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-28",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/s2468-1253(25)00133-5",
+      "registeredTitle": "Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "I-29",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.chb.2025.108779",
+      "registeredTitle": "AI makes you smarter but none the wiser: The disconnect between performance and metacognition ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3758/bf03209210",
+      "registeredTitle": "Effects of spacing and embellishment on memory for the main points of a text ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1207/s1532690xci1401_1",
+      "registeredTitle": "Are Good Texts Always Better? Interactions of Text Coherence, Background Knowledge, and Levels of Understanding in Learning From Text ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.learninstruc.2025.102142",
+      "registeredTitle": "A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.4000/discours.8600",
+      "registeredTitle": "Understanding How Headings Influence Text Processing ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-05",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.cogpsych.2010.02.002",
+      "registeredTitle": "Redundancy and reduction: Speakers manage syntactic information density ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-06",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2410.16062",
+      "registeredTitle": "[2410.16062] Surprise! Uniform Information Density Isn&#39;t the Whole Story: Predicting Surprisal Contours in Long-form Discourse",
+      "titleOverlap": 0.92857
+    },
+    {
+      "key": "J-07",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1098/rsos.241776",
+      "registeredTitle": "Generalization bias in large language model summarization of scientific research ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-08",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2606.07951",
+      "registeredTitle": "[2606.07951] From &#39;May&#39; to &#39;Is&#39;: Certainty Distortion in Language Model Rewriting",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1136/bmj.g7015",
+      "registeredTitle": "The association between exaggeration in health related science news and academic press releases: retrospective observational study ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-10",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1186/s12916-019-1324-7",
+      "registeredTitle": "Claims of causality in health news: a randomised trial ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/xap0000232",
+      "registeredTitle": "Caveats in science-based news stories communicate caution without lowering interest. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-12",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1093/pnasnexus/pgaf316",
+      "registeredTitle": "Experimental evidence of the effects of large language models versus web search on depth of learning ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-13",
+      "status": "page-title-match",
+      "uri": "https://www.trychroma.com/research/context-rot",
+      "registeredTitle": "Context Rot: How Increasing Input Tokens Impacts LLM Performance | Chroma",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-14",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2307.03172",
+      "registeredTitle": "[2307.03172] Lost in the Middle: How Language Models Use Long Contexts",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-15",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2608.26175",
+      "registeredTitle": "[2608.26175] Lost in Compression: A Controlled Cross-Lingual Audit of Extractive Prompt Compressors",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-16",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2310.05736",
+      "registeredTitle": "[2310.05736] LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-17",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2512.14982",
+      "registeredTitle": "[2512.14982] Prompt Repetition Improves Non-Reasoning LLMs",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-18",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2412.07923",
+      "registeredTitle": "[2412.07923] Asking Again and Again: Exploring LLM Robustness to Repeated Questions",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-19",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2602.11988",
+      "registeredTitle": "[2602.11988] Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-20",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2601.20404",
+      "registeredTitle": "[2601.20404] On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-21",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2608.20195",
+      "registeredTitle": "[2608.20195] From Agent Behaviour to Agent-Friendly Documentation: An Empirical Study of How Coding Agents Discover, Read, and Write Technical Documentation",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-22",
+      "status": "page-title-match",
+      "uri": "https://ahrefs.com/blog/llmstxt-study/",
+      "registeredTitle": "We Analyzed 137K Sites: 97% of llms.txt Files Never Get Read",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-23",
+      "status": "page-reachable",
+      "uri": "https://www.gitbook.com/research/docs-defect-experiment",
+      "registeredTitle": "What documentation defects cost AI coding agents | GitBook Research",
+      "titleOverlap": 0
+    },
+    {
+      "key": "J-24",
+      "status": "page-title-match",
+      "uri": "https://arxiv.org/abs/2610.10170",
+      "registeredTitle": "[2610.10170] Does Document Structure Help Dense Retrieval? A Placebo-Controlled Ablation of Four Mechanisms Across Two Corpora",
+      "titleOverlap": 1
+    },
+    {
+      "key": "J-25",
+      "status": "http-403",
+      "uri": "https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-knowledge-representation/strategy/executive-report.md",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "J-26",
+      "status": "http-403",
+      "uri": "https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/research/2026-compiler-integration/experiments/compiler-results.md",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "J-27",
+      "status": "http-403",
+      "uri": "https://github.com/kemiller2002/echelon-knowledge-store/blob/8305b8b6f50539f413284f3e97c0298a5b1fcf2a/src/Echelon.KnowledgeStore.Core/Context.fs",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-01",
+      "status": "http-403",
+      "uri": "https://www.bls.gov/ooh/media-and-communication/technical-writers.htm",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-02",
+      "status": "http-403",
+      "uri": "https://www.bls.gov/ooh/media-and-communication/editors.htm",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-03",
+      "status": "http-403",
+      "uri": "https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-04",
+      "status": "page-reachable",
+      "uri": "https://cdn.openai.com/pdf/openai-upwork-full-report.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-05",
+      "status": "doi-title-match",
+      "uri": "https://ora.ox.ac.uk/objects/uuid:af491969-bee7-4b09-a696-2b500b6b21d8/files/r8g84mp21z",
+      "registeredTitle": "Winners and losers of generative AI: Early Evidence of Shifts in Freelancer Demand ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-06",
+      "status": "page-reachable",
+      "uri": "https://gothamghostwriters.com/wp-content/uploads/2025/11/AI-Writer-Survey.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-07",
+      "status": "page-title-match",
+      "uri": "https://bernoff.com/blog/how-ghostwriters-use-ai-and-why-theyre-less-threatened-by-it",
+      "registeredTitle": "How ghostwriters use AI - and why they&#039;re less threatened by it - Josh Bernoff",
+      "titleOverlap": 0.875
+    },
+    {
+      "key": "L-08",
+      "status": "page-title-match",
+      "uri": "https://www.publishersweekly.com/pw/by-topic/industrynews/publisher-news/article/96570-ghostwriter-survey-finds-manuscripts-fetch-high-fees.html",
+      "registeredTitle": "Ghostwriter Survey Finds Manuscripts Fetch High Fees",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-09",
+      "status": "page-reachable",
+      "uri": "https://www.the-efa.org/wp-content/uploads/2026/03/2026-Rate-Chart.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-10",
+      "status": "page-reachable",
+      "uri": "https://www.gsaadvantage.gov/ref_text/47QRAA18D00GN/0YHBOC.3U7OJ0_47QRAA18D00GN_47QRAA18D00GN07282023.PDF",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-11",
+      "status": "page-title-match",
+      "uri": "https://www.grammarly.com/plans",
+      "registeredTitle": "Grammarly Prices and Plans | Grammarly",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-12",
+      "status": "page-title-match",
+      "uri": "https://www.jasper.ai/pricing",
+      "registeredTitle": "Plans &amp; Pricing | Jasper",
+      "titleOverlap": 0.66667
+    },
+    {
+      "key": "L-13",
+      "status": "page-title-match",
+      "uri": "https://www.gitbook.com/pricing",
+      "registeredTitle": "GitBook pricing &amp; plans | GitBook",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-14",
+      "status": "page-title-match",
+      "uri": "https://www.mintlify.com/pricing",
+      "registeredTitle": "Pricing - Mintlify",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-15",
+      "status": "page-title-match",
+      "uri": "https://readme.com/pricing",
+      "registeredTitle": "Pricing · ReadMe",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-16",
+      "status": "page-title-match",
+      "uri": "https://markup.ai/pricing/",
+      "registeredTitle": "Markup AI Pricing &amp; Plans | Markup AI",
+      "titleOverlap": 0.75
+    },
+    {
+      "key": "L-17",
+      "status": "page-title-match",
+      "uri": "https://vale.sh/",
+      "registeredTitle": "Vale: Your style, our editor",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-18",
+      "status": "page-title-match",
+      "uri": "https://accessible.org/pricing/",
+      "registeredTitle": "Accessibility Services Pricing Page | Accessible.org",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-19",
+      "status": "page-title-match",
+      "uri": "https://www.emphasis.co.uk/faqs/our-pricing/",
+      "registeredTitle": "Our pricing | Emphasis",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-20",
+      "status": "page-reachable",
+      "uri": "https://www.govinfo.gov/content/pkg/FR-2026-04-20/html/2026-07663.htm",
+      "registeredTitle": "Federal Register, Volume 91 Issue 75 (Monday, April 20, 2026)",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-21",
+      "status": "page-reachable",
+      "uri": "https://www.publicservice.govt.nz/assets/DirectoryFile/Repealing-the-Plain-Language-Act-2022.pdf",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-22",
+      "status": "page-title-match",
+      "uri": "https://ny1.com/nyc/all-boroughs/ap-top-news/2025/10/07/deloitte-to-partially-refund-australian-government-for-report-with-apparent-ai-generated-errors",
+      "registeredTitle": "Deloitte to partially refund Australian government for report with apparent AI-generated errors",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-23",
+      "status": "page-title-match",
+      "uri": "https://www.damiencharlotin.com/hallucinations/",
+      "registeredTitle": "AI Hallucination Cases Database – Damien Charlotin",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-24",
+      "status": "page-title-match",
+      "uri": "https://pelaikan.com/",
+      "registeredTitle": "Pelaikan — Citation Verification for Legal Professionals",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-25",
+      "status": "page-title-match",
+      "uri": "https://www.gitbook.com/blog/documentation-quality-research-2026",
+      "registeredTitle": "By the numbers: Where documentation quality breaks down in 2026 | GitBook Blog",
+      "titleOverlap": 0.75
+    },
+    {
+      "key": "L-26",
+      "status": "page-reachable",
+      "uri": "https://www.mintlify.com/state-of-knowledge/2026.md",
+      "registeredTitle": "",
+      "titleOverlap": 0
+    },
+    {
+      "key": "L-27",
+      "status": "page-title-match",
+      "uri": "https://www.betterup.com/workslop",
+      "registeredTitle": "Workslop: The Hidden Cost of AI-Generated Busywork | BetterUp Labs",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-28",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2510.04374",
+      "registeredTitle": "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks",
+      "titleOverlap": 1
+    },
+    {
+      "key": "L-29",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2510.13939",
+      "registeredTitle": "Readers Prefer Outputs of AI Trained on Copyrighted Books over Expert Human Writers",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-01",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/1050651908320361",
+      "registeredTitle": "A Critique of Hall's Contexting Model A Meta-Analysis of Literature on Intercultural Business and Technical Communication",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-02",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.32996/ijllt.2025.8.5.11",
+      "registeredTitle": "Re‑examining Contrastive Rhetoric: A Quantitative Study of Arab ESL Graduate Students' Persuasive Discourse ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-03",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.2307/3588239",
+      "registeredTitle": "Cultural Representations of Rhetorical Conventions: The Effects on Reading Recall ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-04",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0022-3514.85.2.363",
+      "registeredTitle": "Conversing across cultures: East-West communication styles in work and nonwork contexts. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-05",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.18823/asiatefl.2025.22.2.4.253",
+      "registeredTitle": "What Form of Modified Input Better Facilitates L2 Reading Comprehension? A Systematic Review and Network Meta-analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-06",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0267658310382068",
+      "registeredTitle": "Adding more fuel to the fire: An eye-tracking study of idiom processing by native and non-native speakers ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-07",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1136/bmjqs-2024-018384",
+      "registeredTitle": "Evaluation of the accuracy and safety of machine translation of patient-specific discharge instructions: a comparative analysis ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-08",
+      "status": "doi-title-match",
+      "uri": "https://arxiv.org/abs/2409.11360",
+      "registeredTitle": "AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-09",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0021-9010.89.1.104",
+      "registeredTitle": "Removing the Shadow of Suspicion: The Effects of Apology Versus Denial for Repairing Competence- Versus Integrity-Based Trust Violations. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-10",
+      "status": "doi-title-match",
+      "uri": "https://pure-oai.bham.ac.uk/ws/files/42912376/FUOLI_ET_AL_denial_outperforms_apology_MANUSCRIPT.pdf",
+      "registeredTitle": "Denial outperforms apology in repairing organizational trust despite strong evidence of guilt ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-11",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1016/j.jbusres.2024.114620",
+      "registeredTitle": "Corporate apologies are effective because reform signals are weighted more heavily than culpability signals ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-12",
+      "status": "doi-title-match",
+      "uri": "https://aeaweb.org/conference/2019/preliminary/paper/Y3sir4iQ",
+      "registeredTitle": "Toward An Understanding of the Economics of Apologies: Evidence from a Large-Scale Natural Field Experiment ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-13",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/1062726X.2016.1166367",
+      "registeredTitle": "Effects of attributed responsibility and response strategies on organizational reputation: A meta-analysis of situational crisis communication theory research ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-14",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1023/a:1023431823661",
+      "registeredTitle": "Stealing thunder as a courtroom tactic revisited: Processes and boundaries. ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-15",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/15534510.2024.2447273",
+      "registeredTitle": "Disclosure and identification information increase the benefits of stealing thunder ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-16",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1098/rsos.230604",
+      "registeredTitle": "The effects of communicating uncertainty around statistics, on public trust ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-17",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/105065199901300101",
+      "registeredTitle": "Factors in Reader Responses to Negative Letters Experimental Evidence for Changing What We Teach",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-18",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/0022-3514.89.6.925",
+      "registeredTitle": "Egocentrism over e-mail: Can we communicate as well as we think? ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-19",
+      "status": "doi-title-match",
+      "uri": "https://research.google.com/pubs/archive/43265.pdf",
+      "registeredTitle": "Improving SSL Warnings Comprehension and Adherence",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-20",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1145/3017680.3017768",
+      "registeredTitle": "Do Enhanced Compiler Error Messages Help Students? Results Inconclusive.",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-21",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1080/1461670X.2017.1324316",
+      "registeredTitle": "Getting Youngsters Hooked on News The effects of narrative news on information processing and appreciation in different age groups",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-22",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.3102/00346543211060871",
+      "registeredTitle": "Listening Ears or Reading Eyes: A Meta-Analysis of Reading and Listening Comprehension Comparisons ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-23",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/1940161208330904",
+      "registeredTitle": "The Irony of Satire Political Ideology and the Motivation to See What You Want to See in The Colbert Report",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-24",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.9768/0020.01-2.007",
+      "registeredTitle": "The Effectiveness of Humor in Advertising: A Cross-cultural Study in Germany and Russia ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-25",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1007/s11881-026-00389-8",
+      "registeredTitle": "Does font improve reading in dyslexic children?: meta-analysis of dyslexia-friendly fonts and dyslexic children’s reading performance ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-26",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/jar.70195",
+      "registeredTitle": "Easy Read Health Information for People With Intellectual Disabilities: A Systematic Review of the Evidence ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-27",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/13623613221130845",
+      "registeredTitle": "Preferences for identity-first versus person-first language in a US sample of autism stakeholders ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-28",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/13623613221117914",
+      "registeredTitle": "‘Autistic person’ or ‘person with autism’? Person-first language preference in Dutch adults with autism and parents ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-29",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1177/0093650219854600",
+      "registeredTitle": "A Meta-Analytic Examination of the Continued Influence of Misinformation in the Face of Correction: How Powerful Is It, Why Does It Happen, and How to Stop It? ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-30",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1037/h0101809",
+      "registeredTitle": "Reminders and repetition of misinformation: Helping or hindering its retraction? ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-31",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1175/wcas-d-17-0032.1",
+      "registeredTitle": "Designing Effective Tsunami Messages: Examining the Role of Short Messages and Fear in Warning Response ",
+      "titleOverlap": 1
+    },
+    {
+      "key": "M-32",
+      "status": "page-title-match",
+      "uri": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion",
+      "registeredTitle": "Understanding Success Criterion 3.3.3: Error Suggestion | WAI | W3C",
+      "titleOverlap": 0.71429
+    },
+    {
+      "key": "M-33",
+      "status": "page-reachable",
+      "uri": "https://sre.google/workbook/incident-response/",
+      "registeredTitle": "Google SRE - Root Cause Analysis for Probing Incident",
+      "titleOverlap": 0.16667
+    },
+    {
+      "key": "M-34",
+      "status": "doi-title-match",
+      "uri": "https://doi.org/10.1111/jasp.12460",
+      "registeredTitle": "Sorry seems to be the hardest word: Cultural differences in apologizing effectively ",
+      "titleOverlap": 1
+    }
+  ]
+}

@@ -68,6 +68,41 @@
     "title": "Procedural communication requires a purpose-bound outcome vector"
   },
   {
+    "author_agent": "anthropic/claude-code",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "HY-COMM-2026-0700",
+    "path": "research/hypotheses/HY-COMM-2026-0700--research-guidance-beats-ordinary.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:52.559Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "writing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [],
+    "title": "Short research-derived writing instructions beat an ordinary request"
+  },
+  {
     "author_agent": "codex",
     "confidence": "medium",
     "contradicting_evidence": [],
@@ -89,6 +124,115 @@
       "EV-COMM-2026-2676"
     ],
     "title": "Literary technique transfer requires an explicit inference contract"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "HY-COMM-2026-6B87",
+    "path": "research/hypotheses/HY-COMM-2026-6B87--idea-beats-style.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:52.881Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [],
+    "research_area": "writing-engineering",
+    "status": "rejected",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [],
+    "title": "A better point improves an article more than a better style"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "HY-COMM-2026-71BF",
+    "path": "research/hypotheses/HY-COMM-2026-71BF--ledger-rule-preserves-conditions.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:53.202Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "writing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [],
+    "title": "A drop-the-finding-first rule keeps limiting conditions attached under compression"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "confidence": "low",
+    "contradicting_evidence": [],
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "HY-COMM-2026-8175",
+    "path": "research/hypotheses/HY-COMM-2026-8175--polish-flattens-voice.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:53.581Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_theories": [
+      "TH-COMM-2026-0001"
+    ],
+    "research_area": "writing-engineering",
+    "status": "proposed",
+    "superseded_by": [],
+    "supersedes": [],
+    "supporting_evidence": [],
+    "title": "Unguarded AI polishing makes authors less distinguishable"
   },
   {
     "author_agent": "codex",

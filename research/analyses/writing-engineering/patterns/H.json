@@ -1,0 +1,217 @@
+[
+  {
+    "key": "H-P1",
+    "name": "Protected-fact ledger before a line edit",
+    "purpose": "Stop a style edit from quietly changing what the text claims.",
+    "problem": "Numbers, exclusions and admissions of ignorance look like clutter to a line editor, human or model.",
+    "audience": "Anyone editing factual prose they did not write",
+    "genres": [
+      "report",
+      "case study",
+      "customer notice",
+      "research summary"
+    ],
+    "mechanism": "Listing what may not change turns an impression ('this reads better') into a check that can fail.",
+    "structure": "Before editing, list the numbers, named scope, conditions, negations, hedges and untested items. Edit. Then find each one in the new version or write down why it left.",
+    "example": "Ledger: two trials, same model, 10 against 5 and 6.5, readers not tested, second-model replication confounded, skip when complete. An edit that returns 'reader comprehension remains an area for further study' fails on item five, because not tested has become under way.",
+    "counterexample": "'I read both versions and the meaning seems the same.'",
+    "failure_conditions": "Too heavy for a two-line message. A ledger also misses changes of emphasis and implication, which need a second reader.",
+    "evidence": [
+      "H-12",
+      "H-23",
+      "H-02"
+    ],
+    "contradictory_evidence": [
+      "H-05"
+    ],
+    "contradictory_note": "H-05 found that a checklist did not improve final manuscripts in two trials. This pattern is a comparison against a source rather than a list of virtues, but nobody has tested whether that difference matters.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "injected claim changes caught",
+      "false alarms per page",
+      "minutes per page"
+    ],
+    "dependencies": [
+      "an unedited original"
+    ],
+    "validation": "Inject eight known claim changes into each of ten passages. Kill the pattern if editors using the ledger catch no more than editors reading side by side in the same time."
+  },
+  {
+    "key": "H-P2",
+    "name": "Marks before rewrite",
+    "purpose": "Get a model's help without handing it the sentences.",
+    "problem": "A request to improve a draft returns a replacement whose changes are hard to see and larger than asked.",
+    "audience": "A writer with a draft of their own",
+    "genres": [
+      "essay",
+      "article",
+      "letter",
+      "report"
+    ],
+    "mechanism": "The model points and the author writes, so the new words stay the author's.",
+    "structure": "Ask for at most ten marks. Each quotes the words, names the problem and says what a reader would misunderstand. No replacement text. The author accepts, rejects or answers each one.",
+    "example": "'Mark 4: \"the approach was validated\". Validated for whom? The draft reports a test on one model and no readers.'",
+    "counterexample": "'Improve this and keep my voice.'",
+    "failure_conditions": "Fails for a writer who cannot repair a marked sentence without help, and for low-stakes text where nobody cares whose sentence it is.",
+    "evidence": [
+      "H-11",
+      "H-19",
+      "H-24",
+      "H-29",
+      "H-32"
+    ],
+    "contradictory_evidence": [
+      "H-11"
+    ],
+    "contradictory_note": "H-11 also shows that model rewrites beat unedited model text, so for model drafts a direct rewrite can be the better bargain.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "share of final sentences written by the author",
+      "author's voice rating",
+      "errors remaining"
+    ],
+    "dependencies": [
+      "a complete draft"
+    ],
+    "validation": "Randomize 40 writers to marks only or rewrite, on their own drafts. Kill it if blind readers prefer the rewrites and authors report no difference in voice."
+  },
+  {
+    "key": "H-P3",
+    "name": "The cut that must be justified, and the keep that must be justified",
+    "purpose": "Balance the habit of adding against the habit of flattening.",
+    "problem": "Revisers overlook removal, and once told to cut they cut the odd sentence first.",
+    "audience": "An editor at the structural pass",
+    "genres": [
+      "essay",
+      "article",
+      "guide"
+    ],
+    "mechanism": "An explicit cue brings removal into view. A required reason protects a sentence whose only offense is being unusual.",
+    "structure": "State that cutting is allowed. For each paragraph, name the work it does for the reader. If none, cut. If the reason for cutting is only that it is unlike its neighbors, keep it and get a second reader.",
+    "example": "Cut: a closing paragraph that repeats the opening. Keep: 'The checklist was perfect and nobody could find it,' which is odd in a methods report and carries the finding.",
+    "counterexample": "'Tighten everything by 20 percent.'",
+    "failure_conditions": "Early drafts that are thin need development, not cutting. Contractual or safety text may need its repetition.",
+    "evidence": [
+      "H-26",
+      "H-27",
+      "H-28",
+      "H-06"
+    ],
+    "contradictory_evidence": [
+      "H-28"
+    ],
+    "contradictory_note": "In Wikipedia data, simplification edits went with declining quality overall and helped only as articles matured.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "reader recall of the main point",
+      "sentences restored on second reading"
+    ],
+    "dependencies": [
+      "a finished structure"
+    ],
+    "validation": "Compare reader comprehension and the author's preference for cut and uncut versions. Kill it if a third reader restores as many cuts as chance would predict."
+  },
+  {
+    "key": "H-P4",
+    "name": "Two-round stop",
+    "purpose": "End revision before it consumes what was good.",
+    "problem": "There is always one more possible change, and the tool that made the last one will approve the next.",
+    "audience": "Editor or agent running repeated edits",
+    "genres": [
+      "any prose edited in rounds"
+    ],
+    "mechanism": "Outside evidence ends the loop, not the editor's satisfaction.",
+    "structure": "Name the defect each round is meant to fix. Allow two rounds for one named defect. Start a third only if a source, a reader or the author supplies new information. Keep every version and compare the last with the first, not with the one before.",
+    "example": "Round 1 moved the decision to the top. Round 2 fixed two unclear references. Round 3 changed 'we do not know' to 'it remains unclear' and had no defect to its name, so version 2 shipped.",
+    "counterexample": "'Keep refining until the score is above nine.'",
+    "failure_conditions": "The number two is a convention. New facts reopen the text however many rounds it has had.",
+    "evidence": [
+      "H-20",
+      "H-22",
+      "H-21",
+      "H-03"
+    ],
+    "contradictory_evidence": [
+      "H-20"
+    ],
+    "contradictory_note": "H-20 reports continuing though shrinking gains through three or four rounds on constrained tasks.",
+    "maturity": "house-preference",
+    "outcome_measures": [
+      "defects fixed per round",
+      "claims changed per round",
+      "blind preference by version"
+    ],
+    "dependencies": [
+      "version history",
+      "defect list"
+    ],
+    "validation": "Have blind readers compare rounds one to five of 20 texts. Kill the cap if preference and factual fidelity both keep rising after round two."
+  },
+  {
+    "key": "H-P5",
+    "name": "No-publish note",
+    "purpose": "Make declining a visible decision with a reason.",
+    "problem": "Finished research invites an article whether or not anyone needs it.",
+    "audience": "Editorial owner of a research program",
+    "genres": [
+      "article",
+      "social post",
+      "white paper"
+    ],
+    "mechanism": "Writing down who would act differently exposes a piece with no reader. The condition for reopening keeps the work usable.",
+    "structure": "The finding; who would act differently; what they would do; what is missing; the decision; what would reopen it.",
+    "example": "'Finding: a preflight question set scored 10 of 10 in two same-model trials. Reader: teams that brief writers. Missing: any test on readers or a second model. Decision: do not announce as a result; describe the method in the repository. Reopen if the second-model replication succeeds.'",
+    "counterexample": "'Let us get a post out of this while it is fresh.'",
+    "failure_conditions": "Wrong for records people are owed, such as corrections, safety notices and negative results. Silence there misleads.",
+    "evidence": [],
+    "contradictory_evidence": [],
+    "contradictory_note": "No study found tests commissioning rubrics. The pattern rests on judgment.",
+    "maturity": "house-preference",
+    "outcome_measures": [
+      "share of candidates declined with a reason",
+      "declined items reopened",
+      "pieces with a named reader action"
+    ],
+    "dependencies": [
+      "a claim ledger"
+    ],
+    "validation": "Over twelve months, compare outcomes of commissioned pieces with an independent editor's blind ranking of declined ones. Kill it if the rubric does no better than that ranking."
+  },
+  {
+    "key": "H-P6",
+    "name": "Voice sample as evidence, with an exit",
+    "purpose": "Build a profile that can be wrong and can be withdrawn.",
+    "problem": "A profile made from whatever text is at hand mixes the author with the genre and outlives the author's permission.",
+    "audience": "An author, or a team writing under an author's name",
+    "genres": [
+      "byline article",
+      "speech",
+      "letter"
+    ],
+    "mechanism": "Several genres separate the person from the form. A counterexample shows which features are free to vary. Expiry forces consent to be renewed.",
+    "structure": "Permission and scope; three or more pieces in at least two genres; five observed features, each with a quoted instance and an exception; what the author says is wrong; expiry date; deletion steps.",
+    "example": "'Feature: no contractions. Instances: seven repository documents. Exception: none in the sample, all of it institutional. Status: genre effect until shown otherwise.'",
+    "counterexample": "'Tone: warm, witty, authentic.'",
+    "failure_conditions": "Fails when only one genre exists, when the author wants to sound different from before, or when the sample was itself model-edited.",
+    "evidence": [
+      "H-15",
+      "H-17",
+      "H-30",
+      "H-14"
+    ],
+    "contradictory_evidence": [
+      "H-16"
+    ],
+    "contradictory_note": "H-16 shows that training on complete works can imitate style convincingly. A small descriptive profile gives up that power on purpose.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "blind attribution by people who know the author",
+      "author approval",
+      "features the author rejects"
+    ],
+    "dependencies": [
+      "written consent"
+    ],
+    "validation": "Ask five people who know the author to pick the author's text from three edited versions. Kill the profile if it does no better than the instruction 'change as little as possible'."
+  }
+]

@@ -9,17 +9,17 @@
       "CommunicationPreflight.Tests/1.0.0": {
         "dependencies": {
           "CommunicationPreflight": "1.0.0",
-          "FSharp.Core": "10.0.112"
+          "FSharp.Core": "10.1.405"
         },
         "runtime": {
           "CommunicationPreflight.Tests.dll": {}
         }
       },
-      "FSharp.Core/10.0.112": {
+      "FSharp.Core/10.1.405": {
         "runtime": {
           "lib/netstandard2.1/FSharp.Core.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.1.1226.42308"
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.104.526.57119"
           }
         },
         "resources": {
@@ -66,7 +66,7 @@
       },
       "CommunicationPreflight/1.0.0": {
         "dependencies": {
-          "FSharp.Core": "10.0.112"
+          "FSharp.Core": "10.1.405"
         },
         "runtime": {
           "CommunicationPreflight.dll": {
@@ -83,12 +83,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "FSharp.Core/10.0.112": {
+    "FSharp.Core/10.1.405": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-iL8KaoIEMZxgWpGcbdPoB76CzAUrEd3BxG5fMt+2Nmo05Lib/xuFF/sCWGs8dY7AMEsGrx/sW270RZQjPthEdw==",
-      "path": "fsharp.core/10.0.112",
-      "hashPath": "fsharp.core.10.0.112.nupkg.sha512"
+      "sha512": "sha512-uHt1YdyTdtPKtcD/OWkaxqRsG4RMOfWWxiCQjJ/VkkkJXHns5T5S/N7vBbz7F9Bsvv54ZJEVPaMLToIAomaocg==",
+      "path": "fsharp.core/10.1.405",
+      "hashPath": "fsharp.core.10.1.405.nupkg.sha512"
     },
     "CommunicationPreflight/1.0.0": {
       "type": "project",

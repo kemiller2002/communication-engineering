@@ -1,0 +1,174 @@
+[
+ {
+  "label": "WE-040",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-09",
+   "A-21",
+   "A-22",
+   "A-24"
+  ],
+  "finding": "Rated novelty is a poor proxy for a sound idea, so the handbook tests support before it scores anything else.",
+  "gap": "The criteria have not been applied by independent raters, and no penalty for contrarianism has been tested.",
+  "next": "Blind rating of 20 theses by two people using the criteria."
+ },
+ {
+  "label": "WE-161",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-20",
+   "A-24"
+  ],
+  "finding": "Four kinds of originality are separated by what would have to be shown to claim each one.",
+  "gap": "The taxonomy is defined with one example each; whether two readers classify the same piece alike is unknown.",
+  "next": "Classify 20 published passages twice and report agreement."
+ },
+ {
+  "label": "WE-162",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-01",
+   "A-02",
+   "A-03",
+   "A-05",
+   "A-06",
+   "A-11",
+   "A-12",
+   "A-26",
+   "A-P1",
+   "A-P5"
+  ],
+  "finding": "Creativity training has a bias-adjusted effect near 0.3 SD, and evidence that any one discovery method improves a finished text is thin.",
+  "gap": "Causal explanation and reflection were not searched as separate methods. The exercises have not been run by anyone else.",
+  "next": "Run the outline, discovery-draft and comparison steps on one source set."
+ },
+ {
+  "label": "WE-163",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-P6"
+  ],
+  "finding": "An example ledger separates first-person observation, third-party record, inference, speculation and hypothetical.",
+  "gap": "One worked example; no schema, tooling or second user.",
+  "next": "Use the ledger on the next three published pieces and record what it caught."
+ },
+ {
+  "label": "WE-164",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-29",
+   "A-P1",
+   "A-P2"
+  ],
+  "finding": "Three thesis candidates were derived from this repository's experiments, and checking the answer key and prior work ruled out one and narrowed another.",
+  "gap": "All candidates come from one small body of results; none has been read by its intended audience.",
+  "next": "Repeat with a second set of findings and an outside reviewer."
+ },
+ {
+  "label": "WE-165",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-05",
+   "A-15",
+   "A-17",
+   "A-18",
+   "A-25"
+  ],
+  "finding": "Two source contradictions, on analogy distance and on outlining against freewriting, are converted into questions with evidence that would settle them.",
+  "gap": "Neither question has been tested.",
+  "next": "Run the drafting-order question first; it needs only writers and raters."
+ },
+ {
+  "label": "WE-166",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-05",
+   "A-06",
+   "A-P4"
+  ],
+  "finding": "A usable analogy states the shared mechanism, the disanalogy, the transfer limit and a prediction that can fail.",
+  "gap": "One mapping, not reviewed by anyone expert in the second field.",
+  "next": "Have a software tester criticize the mapping."
+ },
+ {
+  "label": "WE-167",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-08",
+   "A-09",
+   "A-10",
+   "A-13",
+   "A-14",
+   "A-P2",
+   "A-P3"
+  ],
+  "finding": "A specific instruction to consider the opposite beat a request to be fair, and role-played dissent was weaker than real dissent.",
+  "gap": "The comparison of insight with posturing is one worked example. The devil's-advocacy meta-analysis was not read.",
+  "next": "Obtain Schwenk 1990 and test reversal on real drafts."
+ },
+ {
+  "label": "WE-168",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-04",
+   "A-09",
+   "A-22",
+   "A-25"
+  ],
+  "finding": "The rubric gates on support and prior search, scores four qualities and records surprise without scoring it.",
+  "gap": "The acceptance text asks for independently rated examples. The author of the rubric produced the only ratings.",
+  "next": "Two independent raters score ten theses, one of them false but surprising."
+ },
+ {
+  "label": "WE-169",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-15",
+   "A-16",
+   "A-17",
+   "A-18",
+   "A-19"
+  ],
+  "finding": "Outlining helps short, settled tasks; freewriting has weak support for finding material; the studies conflict and rarely rate the idea itself.",
+  "gap": "No comparison was run here. Thesis-first, inquiry-first and research-first orders have no direct evidence in this set.",
+  "next": "Randomized comparison of outline-first and discovery-draft-first with thesis and prose rated separately."
+ },
+ {
+  "label": "WE-170",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-04",
+   "A-23",
+   "A-25",
+   "A-27",
+   "A-28",
+   "A-P6"
+  ],
+  "finding": "The procedure generates candidates separately, tests them cheaply, records rejections and can end in no draft.",
+  "gap": "One run by its own author. The stop is shown for a rejected title, not for a whole real assignment.",
+  "next": "Run it on ten real requests and count the stops."
+ },
+ {
+  "label": "WE-253",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+   "A-22",
+   "A-P6"
+  ],
+  "finding": "A four-question review decides whether a draft contributes something, and may recommend stopping.",
+  "gap": "No reviewer has used it, and there is one counterexample instead of a guide set.",
+  "next": "Pilot on five existing drafts beside an ordinary edit."
+ }
+]

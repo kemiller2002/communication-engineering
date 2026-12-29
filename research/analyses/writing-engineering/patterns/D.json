@@ -1,0 +1,205 @@
+[
+  {
+    "key": "D-P1",
+    "name": "Claim ladder",
+    "purpose": "Let a skeptical reader check a product claim without asking for a call",
+    "problem": "Pages state benefits with no path from the benefit to a reason to believe it",
+    "audience": "Technical evaluators and the executives who rely on them",
+    "genres": [
+      "landing page",
+      "developer page",
+      "proposal"
+    ],
+    "mechanism": "A claim tied to a mechanism, an inspectable proof and a stated limit gives the reader a way to refuse it, which makes acceptance informed",
+    "structure": "Claim, mechanism, proof the reader can open, limit that would change the decision",
+    "example": "Praxis fails validation when a record is malformed, duplicated or points at something missing. It checks structured front matter, identifiers and references. The rules are in the public README. It cannot tell you whether a finding is true.",
+    "counterexample": "Praxis delivers trusted, evidence-driven engineering excellence.",
+    "failure_conditions": "Fails when the proof is private, when the limit is trivial, or when the offer is wrong for the reader",
+    "evidence": [
+      "D-21",
+      "D-22",
+      "D-12"
+    ],
+    "contradictory_evidence": [
+      "D-31"
+    ],
+    "contradictory_note": "Overly honest messages hurt sales for some consumer brands.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "Correct restatement of what the product does and does not do",
+      "Rate of qualified replies"
+    ],
+    "dependencies": [
+      "A pinned source for every rung"
+    ],
+    "validation": "Show matched pages with and without the ladder to at least 60 engineering leaders; kill it if comprehension of limits does not improve or if willingness to evaluate falls materially."
+  },
+  {
+    "key": "D-P2",
+    "name": "Published null",
+    "purpose": "Earn credibility by reporting a test your own product failed",
+    "problem": "Vendors publish only wins, so readers discount all of them",
+    "audience": "Engineers and researchers evaluating methods",
+    "genres": [
+      "newsletter",
+      "launch post",
+      "developer page"
+    ],
+    "mechanism": "A costly admission is hard to fake and lets readers infer how other claims were tested",
+    "structure": "What we hoped, how we tested it, what happened, what we changed, what remains unknown",
+    "example": "We asked whether our diagnostic framework helps an AI model diagnose faults. On 24 held-out synthetic cases it made no measurable difference.",
+    "counterexample": "Our framework was rigorously tested across 1,080 runs. (True, and it hides the result.)",
+    "failure_conditions": "Fails when the null undermines the only reason to buy, or when used as a pose with a trivial flaw",
+    "evidence": [
+      "D-15"
+    ],
+    "contradictory_evidence": [
+      "D-31"
+    ],
+    "contradictory_note": "Overly honest messages can hurt sales.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "Rated credibility of the firm's other claims",
+      "Qualified inquiries over 90 days"
+    ],
+    "dependencies": [
+      "A real test with a frozen plan"
+    ],
+    "validation": "Randomize readers to a wins-only or a wins-plus-null evidence page and measure belief in a third, unrelated claim."
+  },
+  {
+    "key": "D-P3",
+    "name": "Headline contract",
+    "purpose": "Make the headline predict the page",
+    "problem": "Headlines tuned for clicks promise what the page cannot keep",
+    "audience": "Any reader arriving from a link",
+    "genres": [
+      "headline",
+      "email subject",
+      "ad"
+    ],
+    "mechanism": "Prior satisfaction with what lay behind a click affects later willingness to click",
+    "structure": "Write the page, state its one finding, test whether a cold reader of the headline can predict it",
+    "example": "Our diagnostic framework did not improve AI diagnosis",
+    "counterexample": "The surprising truth about AI diagnosis",
+    "failure_conditions": "Fails where the finding is weak; an honest headline then exposes a page not worth publishing",
+    "evidence": [
+      "D-27",
+      "D-26",
+      "D-03"
+    ],
+    "contradictory_evidence": [
+      "D-02"
+    ],
+    "contradictory_note": "Negative and withheld-information devices win single click tests.",
+    "maturity": "human-observational",
+    "outcome_measures": [
+      "Prediction accuracy of page content from headline",
+      "Return visits"
+    ],
+    "dependencies": [
+      "A page with one finding"
+    ],
+    "validation": "Five to ten cold readers predict the content; revise if fewer than most are right. Kill it if prediction accuracy has no relation to reading depth or return over a quarter."
+  },
+  {
+    "key": "D-P4",
+    "name": "Priced next step",
+    "purpose": "Tell the reader what a click commits them to",
+    "problem": "Buttons name an abstraction and hide time, cost and what follows",
+    "audience": "Buyers with limited time",
+    "genres": [
+      "call to action",
+      "service page",
+      "outreach"
+    ],
+    "mechanism": "Uncertainty about commitment is a real cost that information removes; phrasing alone does not",
+    "structure": "Action, duration or scope, what the reader brings, what they get, how to decline",
+    "example": "Book a short call. You describe the system and what is at stake; you leave with next actions within 48 hours.",
+    "counterexample": "Unlock your engineering potential",
+    "failure_conditions": "Fails when the terms are vague because the offer is undecided",
+    "evidence": [
+      "D-15"
+    ],
+    "contradictory_evidence": [
+      "D-05"
+    ],
+    "contradictory_note": "Suggestive call-to-action wording averaged a slightly negative revenue effect; no direct evidence supports the informative version.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "Share of callers who can state what will happen",
+      "Share of calls that fit"
+    ],
+    "dependencies": [
+      "A defined offer"
+    ],
+    "validation": "Compare no-shows and poor-fit calls before and after for 40 calls; kill it if neither changes."
+  },
+  {
+    "key": "D-P5",
+    "name": "Sourced case study",
+    "purpose": "Report a client engagement a reader can weigh",
+    "problem": "Case studies are selected wins with causal language",
+    "audience": "Buyers comparing vendors",
+    "genres": [
+      "case study",
+      "sales document"
+    ],
+    "mechanism": "Stating baseline, alternative causes and record lets the reader separate evidence from selection",
+    "structure": "Source record, situation, what was done, what changed and by whose measure, other explanations, what did not work",
+    "example": "[Hypothetical] Release lead time fell from 9 days to 5 in the quarter after the change. A hiring freeze ended in the same quarter, so we cannot say how much was ours.",
+    "counterexample": "Echelon slashed release time by 44%.",
+    "failure_conditions": "Fails without client permission or a contemporaneous record",
+    "evidence": [
+      "D-22",
+      "D-06",
+      "D-08"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "No study located comparing sourced and unsourced B2B case studies.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "Reader's estimate of the vendor's contribution against the record"
+    ],
+    "dependencies": [
+      "Client permission",
+      "Source record"
+    ],
+    "validation": "Give readers both versions of one hypothetical case and compare their causal estimates with the stated facts."
+  },
+  {
+    "key": "D-P6",
+    "name": "Reader-supplied specifics",
+    "purpose": "Answer the person, not the segment",
+    "problem": "Personalization tokens fake attention",
+    "audience": "A named correspondent",
+    "genres": [
+      "outreach",
+      "reply",
+      "proposal"
+    ],
+    "mechanism": "Concrete reference to the person's own problem signals listening",
+    "structure": "Their words, the specific consequence, one relevant fact, one question",
+    "example": "You wrote that reconciliations are patched by hand at night. Who can see which totals were changed, and when?",
+    "counterexample": "Hi {FirstName}, I love what you are building.",
+    "failure_conditions": "Fails when the detail is scraped, trivial or intrusive",
+    "evidence": [
+      "D-11",
+      "D-16"
+    ],
+    "contradictory_evidence": [
+      "D-17"
+    ],
+    "contradictory_note": "Demographic personalization by LLM did not improve engagement.",
+    "maturity": "human-observational",
+    "outcome_measures": [
+      "Reply rate",
+      "Share of replies that discuss the problem"
+    ],
+    "dependencies": [
+      "A real statement from the person",
+      "Permission to contact"
+    ],
+    "validation": "Randomize matched outreach; use replies about the stated problem as the primary outcome. Prior PME evidence of null tone effects on reply rate sets the null."
+  }
+]

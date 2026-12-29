@@ -1,0 +1,264 @@
+[
+ {
+  "label": "WE-171",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-06",
+   "G-07",
+   "G-08",
+   "G-15",
+   "G-P1",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Curiosity gives a small and selective learning benefit, and vaguer headlines do not reliably win clicks.",
+  "gap": "No earned-curiosity test was run; surprise and closure in prose were not covered.",
+  "next": "Run the three-opening test in G-P1."
+ },
+ {
+  "label": "WE-172",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-04",
+   "G-12",
+   "G-23",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Hard prose loses attention more than easy prose in the laboratory, and off-point asides cost learning.",
+  "gap": "No comparison of long-form treatments with drop-off and comprehension measured separately; manuals and social threads not covered.",
+  "next": "Add a completion measure to the G-P4 replication."
+ },
+ {
+  "label": "WE-173",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-08",
+   "G-16",
+   "G-P1",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "A skewed headline changes memory and inference even with an accurate body.",
+  "gap": "No source or test here measured trust after an accurate versus inaccurate opening; transitions not covered.",
+  "next": "Add a fairness and trust rating to the G-P1 test."
+ },
+ {
+  "label": "WE-174",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-09",
+   "G-10",
+   "G-11",
+   "G-23",
+   "G-P2"
+  ],
+  "finding": "The right amount of support depends on reader knowledge, and explicit relations help skilled experts too.",
+  "gap": "No experiment separating density, structural clarity and content complexity; chunking not researched.",
+  "next": "Use the two by two design in G-P2 as the first of three manipulations."
+ },
+ {
+  "label": "WE-175",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-01",
+   "G-02",
+   "G-13",
+   "G-14",
+   "G-24",
+   "G-P5",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Felt and tested understanding correlate at about .18 to .24 within readers.",
+  "gap": "The comprehension and confidence tasks were not run.",
+  "next": "Run the G-P5 validation study."
+ },
+ {
+  "label": "WE-176",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-02",
+   "G-03"
+  ],
+  "finding": "Narrative content is easier to remember, but a narrative wrapper around exposition did not aid understanding.",
+  "gap": "Mental imagery, concrete examples and emotional vividness versus transfer were not compared.",
+  "next": "Test a causal example against a vivid story on a transfer question."
+ },
+ {
+  "label": "WE-177",
+  "status": "experiment-designed",
+  "artifacts": [
+   "G-25",
+   "G-P5",
+   "G-P3"
+  ],
+  "finding": "Immediate and delayed measures can rank treatments in opposite order.",
+  "gap": "A sketch exists but no protocol for source fidelity scoring or reader burden, and nothing was run.",
+  "next": "Write the full protocol with a scoring key and a 48-hour follow-up."
+ },
+ {
+  "label": "WE-178",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-02",
+   "G-04",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Absorption and interest can rise while comprehension is flat or lower.",
+  "gap": "No consent or measurement safeguards were specified; empathy, identification and frustration not researched.",
+  "next": "Define separate outcome scales with consent text."
+ },
+ {
+  "label": "WE-179",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-24",
+   "G-26",
+   "G-27",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Reading conditions have small average effects and large individual ones, which favors reader control.",
+  "gap": "No contextual architecture tests or accessibility review; search, read-aloud, mobile and pressure barely covered.",
+  "next": "Review the handbook page itself against the cited WCAG criteria."
+ },
+ {
+  "label": "WE-180",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-07",
+   "G-09",
+   "G-11",
+   "G-12",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Prior knowledge is the best supported moderator of how much support to give.",
+  "gap": "Language proficiency, time pressure and prior belief were not researched; no segmentation instrument.",
+  "next": "Draft a three-question knowledge screen for draft tests."
+ },
+ {
+  "label": "WE-181",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-20",
+   "G-21",
+   "G-22",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Readers merge association with possible causation and do not infer much from silence.",
+  "gap": "Only a few examples are annotated; presupposition is not covered.",
+  "next": "Build an annotated set of twenty literally true but misleading sentences and test readings."
+ },
+ {
+  "label": "WE-182",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-05",
+   "G-09",
+   "G-10",
+   "G-21",
+   "G-P2",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Omit what readers can supply, never the relation between claims or the unfavorable fact.",
+  "gap": "Reader inference was not compared with intended meaning.",
+  "next": "Ask test readers to state what each omission implies."
+ },
+ {
+  "label": "WE-183",
+  "status": "deferred",
+  "artifacts": [],
+  "finding": "Not investigated by this workstream beyond the rule that decision-changing gaps must be stated.",
+  "gap": "Genre boundary conditions and adversarial ambiguity cases are all outstanding.",
+  "next": "Assign with the genre workstream; build adversarial cases for a contract clause, a warning and a poem."
+ },
+ {
+  "label": "WE-184",
+  "status": "specified",
+  "artifacts": [
+   "G-09",
+   "G-10",
+   "G-11",
+   "G-12",
+   "G-P2",
+   "G-P6",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "A labeled optional prerequisite plus a complete main line is the specified design for mixed readers.",
+  "gap": "The layered design has not been tested with either group.",
+  "next": "Run the G-P6 validation."
+ },
+ {
+  "label": "WE-185",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-10",
+   "G-11",
+   "G-12",
+   "G-P2",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Extra support costs experts some learning, but no direct test of felt condescension was found.",
+  "gap": "No deletion or reordering exercise was run and perceived respect has not been measured.",
+  "next": "Run the handbook experiment on respect and comprehension."
+ },
+ {
+  "label": "WE-186",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-06",
+   "G-08",
+   "G-P1"
+  ],
+  "finding": "Questions help when readers try to answer them and when they target the point to be kept.",
+  "gap": "Socratic exposition, leading questions and participatory discovery were not researched.",
+  "next": "Contrast answered, rhetorical and absent questions in one article."
+ },
+ {
+  "label": "WE-187",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-22",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "The same polite wording can be read as advice, permission or an order, so the act should be named.",
+  "gap": "No function inventory or reader interpretations; the handbook gives one example and no study of it.",
+  "next": "Collect readings of ten ambiguous workplace sentences."
+ },
+ {
+  "label": "WE-188",
+  "status": "partially-investigated",
+  "artifacts": [
+   "G-14",
+   "G-17",
+   "G-18",
+   "G-22",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "A numeric range costs little trust, while an unquantified caution costs more.",
+  "gap": "Calibrated trust and correct interpretation were not evaluated; sources measured trust, not whether it was warranted.",
+  "next": "Test case judgments under range, verbal and no uncertainty."
+ },
+ {
+  "label": "WE-189",
+  "status": "experiment-designed",
+  "artifacts": [
+   "G-12",
+   "G-18",
+   "G-19",
+   "G-P3",
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md"
+  ],
+  "finding": "Limitations sections are skipped most, yet no source shows that moving a caveat improves retention.",
+  "gap": "The three-position comparison is designed, not run.",
+  "next": "Run the G-P3 validation; this is the priority experiment."
+ },
+ {
+  "label": "WE-190",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/READER-PSYCHOLOGY-HANDBOOK.md",
+   "G-P5",
+   "G-P6"
+  ],
+  "finding": "The handbook gives a revision check with a case for a professional, a novice, a customer and a reader who disagrees.",
+  "gap": "The check has not been used by editors or judged by readers of those kinds.",
+  "next": "Have two editors apply it to the same five drafts and compare results."
+ }
+]

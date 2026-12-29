@@ -10,7 +10,7 @@ open System.Reflection
 [<assembly: System.Reflection.AssemblyCompanyAttribute("CommunicationPreflight.Tests")>]
 [<assembly: System.Reflection.AssemblyConfigurationAttribute("Release")>]
 [<assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")>]
-[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9a7a81b3c44a07477e6484cf4a556346f82715e")>]
+[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5acd59f83711a6281583ffd0da425ebcca38e586")>]
 [<assembly: System.Reflection.AssemblyProductAttribute("CommunicationPreflight.Tests")>]
 [<assembly: System.Reflection.AssemblyTitleAttribute("CommunicationPreflight.Tests")>]
 [<assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")>]

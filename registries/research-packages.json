@@ -228,5 +228,72 @@
     "title": "Plural literary traditions, situated authority, and reading paths",
     "updated": "2026-08-02",
     "version": "1.0.0"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "completion": "partial",
+    "confidence": "medium",
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "discipline": [
+      "rhetoric",
+      "psychology",
+      "technical-communication",
+      "marketing",
+      "human-computer-interaction"
+    ],
+    "id": "RP-COMM-2026-F841",
+    "keywords": [
+      "original thought",
+      "eloquence",
+      "editing",
+      "voice",
+      "limits",
+      "model judges"
+    ],
+    "path": "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md",
+    "priority": "high",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T07:09:01.624Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_documents": [
+      "MS-COMM-2026-6108",
+      "JR-COMM-2026-1E85",
+      "DF-COMM-2026-22D0",
+      "RQ-COMM-2026-BE6D",
+      "RQ-COMM-2026-2ABD",
+      "RQ-COMM-2026-E26A"
+    ],
+    "related_projects": [
+      "PROJECT-CHARTER-communication-engineering"
+    ],
+    "research_area": "writing-engineering",
+    "status": "review",
+    "superseded_by": [],
+    "supersedes": [],
+    "tags": [
+      "writing-engineering",
+      "evaluation",
+      "handbooks"
+    ],
+    "title": "Does Communication Engineering make writing better? First writing engineering campaign",
+    "updated": "2026-12-29",
+    "version": "1.0.0"
   }
 ]

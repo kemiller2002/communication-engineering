@@ -1,0 +1,239 @@
+[
+  {
+    "key": "B-P1",
+    "name": "Fact sheet before draft",
+    "purpose": "Put the particulars in the writer's hands before any prose exists.",
+    "problem": "A drafter without particulars fills the space with generalities or invents them.",
+    "audience": "Anyone drafting for a named author or organization",
+    "genres": [
+      "any factual genre"
+    ],
+    "mechanism": "A drafter can only select from what it holds. Collected facts make selection possible and make invention visible.",
+    "structure": "List observations, numbers with sources, one thing that went wrong, one opinion the author would defend, and what nobody knows. Mark each gap as ask, state as hypothetical, omit, or author to confirm.",
+    "example": "Hypothetical: \"Calls fell from 610 to 240. 62 callers over 65 could not find the text option. Nobody measured overdue returns. AUTHOR TO CONFIRM: why September?\"",
+    "counterexample": "\"Draft a post about our successful new renewal service and add a customer quote.\"",
+    "failure_conditions": "Routine messages whose facts are already fixed gain nothing from the step.",
+    "evidence": [
+      "B-10",
+      "B-22",
+      "B-28"
+    ],
+    "contradictory_evidence": [
+      "B-21"
+    ],
+    "contradictory_note": "Raters may not reward correct particulars, so preference is the wrong check.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "share of claims traceable to the sheet",
+      "invented particulars per draft"
+    ],
+    "dependencies": [
+      "an author or source who can answer"
+    ],
+    "validation": "Compare drafts with and without the sheet for untraceable claims and for reader accuracy on one decision question."
+  },
+  {
+    "key": "B-P2",
+    "name": "Claim, particular, consequence",
+    "purpose": "Give a reader something to check and something to do in each main paragraph.",
+    "problem": "Paragraphs assert importance and stop.",
+    "audience": "Readers deciding or evaluating",
+    "genres": [
+      "report",
+      "proposal",
+      "web copy",
+      "service reply"
+    ],
+    "mechanism": "A particular lets the reader test the claim, and a consequence says why it was worth testing.",
+    "structure": "State the claim, give the one particular that best supports or limits it, then what follows for the reader.",
+    "example": "Hypothetical: \"Text renewal took most of the load off the phones: calls fell from 610 to 240 in a month. Do not close the line yet, because 62 of the people still calling could not find the text option.\"",
+    "counterexample": "\"Text renewal has transformed how patrons engage with the library.\"",
+    "failure_conditions": "Fails where particulars are confidential, unverified or beside the point, and in ritual or lyrical writing.",
+    "evidence": [
+      "B-10",
+      "B-22",
+      "B-09"
+    ],
+    "contradictory_evidence": [
+      "B-21",
+      "B-10"
+    ],
+    "contradictory_note": "Density raised persuasion even as accuracy fell.",
+    "maturity": "human-observational",
+    "outcome_measures": [
+      "decision accuracy",
+      "recall of the particular",
+      "satisfaction"
+    ],
+    "dependencies": [
+      "B-P1"
+    ],
+    "validation": "Randomize presence of the particular with length held constant."
+  },
+  {
+    "key": "B-P3",
+    "name": "Position line carried through revision",
+    "purpose": "Stop a draft from drifting to neutrality.",
+    "problem": "Assisted revision softens the stance and the author does not notice.",
+    "audience": "Authors using assisted editing",
+    "genres": [
+      "opinion",
+      "recommendation",
+      "memo"
+    ],
+    "mechanism": "A written position gives each version something to be compared against.",
+    "structure": "Before drafting, write one sentence a reasonable person could reject. After each revision, have someone write the position from the new text alone, then compare.",
+    "example": "Hypothetical position: \"Keep the phone line until September even though it costs money.\"",
+    "counterexample": "\"There are benefits and drawbacks to retaining the phone line.\"",
+    "failure_conditions": "Wrong where the honest finding is that evidence does not decide; then the uncertainty is the position.",
+    "evidence": [
+      "B-18"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "Reader effects of neutral drift were not measured in the source.",
+    "maturity": "human-observational",
+    "outcome_measures": [
+      "agreement between intended and recovered position"
+    ],
+    "dependencies": [],
+    "validation": "Blind readers recover the position from versions one and three; compare rates."
+  },
+  {
+    "key": "B-P4",
+    "name": "Bounded edit with restore",
+    "purpose": "Improve a passage without erasing its author.",
+    "problem": "Asking a model to polish changes meaning and voice even when told to preserve them.",
+    "audience": "Editors of personal or signed writing",
+    "genres": [
+      "essay",
+      "narrative",
+      "letter",
+      "founder writing"
+    ],
+    "mechanism": "Small named changes can be judged one at a time; whole rewrites cannot.",
+    "structure": "Name the fault, mark the span, change only that, show old and new together, state any proposition added or lost, and restore on the author's word.",
+    "example": "Fault: reader cannot tell who decided. Change: \"It was decided to wait\" to \"Rosa decided to wait.\" Nothing else moves.",
+    "counterexample": "\"Polish this and keep my voice.\"",
+    "failure_conditions": "Fails when the structure itself is wrong, because span edits preserve a bad plan.",
+    "evidence": [
+      "B-18",
+      "B-19",
+      "B-30"
+    ],
+    "contradictory_evidence": [
+      "B-08"
+    ],
+    "contradictory_note": "Expert editors who changed a great deal produced versions other writers preferred.",
+    "maturity": "human-observational",
+    "outcome_measures": [
+      "propositions changed",
+      "author restores per edit"
+    ],
+    "dependencies": [
+      "author available"
+    ],
+    "validation": "Authors blind-rate bounded and full rewrites for \"I would sign this\"; readers rate both."
+  },
+  {
+    "key": "B-P5",
+    "name": "Function test for a form",
+    "purpose": "Decide whether a triad, contrast, transition or summary stays.",
+    "problem": "Banning forms removes useful ones, and leaving them unexamined lets templates accumulate.",
+    "audience": "Editors",
+    "genres": [
+      "all prose"
+    ],
+    "mechanism": "A form earns its place when removing it loses a relation the reader needs.",
+    "structure": "Delete the form. If a reader loses a fact, a relation or a wanted emphasis, restore it. If nothing is lost, leave it out.",
+    "example": "Hypothetical: in \"fast, simple and reliable,\" delete each term. If only speed was measured, one word survives.",
+    "counterexample": "A search that replaces every \"however\".",
+    "failure_conditions": "Too slow for short routine text, and a knowledgeable editor will delete links that a novice needed.",
+    "evidence": [
+      "B-23",
+      "B-24"
+    ],
+    "contradictory_evidence": [
+      "B-08"
+    ],
+    "contradictory_note": "Professional writers do improve text through broad sentence repair, so form is more than function.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "reader accuracy with and without the form",
+      "reading time"
+    ],
+    "dependencies": [
+      "knowledge of the reader"
+    ],
+    "validation": "Novice and expert readers answer the same question with and without the form."
+  },
+  {
+    "key": "B-P6",
+    "name": "Care shown as action",
+    "purpose": "Express concern in a way the reader can verify.",
+    "problem": "Declared feeling reads as hollow when the reader doubts anyone felt it.",
+    "audience": "A person who has been let down or is distressed",
+    "genres": [
+      "service recovery",
+      "apology",
+      "bad news"
+    ],
+    "mechanism": "Naming what happened and what was done shows attention, which a phrase about caring only asserts.",
+    "structure": "Name the specific problem, own the part that is yours, say what has been done, give a person and a time.",
+    "example": "Hypothetical: \"You called twice on Tuesday and nobody rang back. That was our mistake. Your books are renewed to May 9. I am Rosa, and I am at the desk until 5.\"",
+    "counterexample": "\"We truly understand how frustrating this must be and deeply value you.\"",
+    "failure_conditions": "Fails if the action has not happened or the named person did not agree to it. In grief, a plain word of sorrow from a real person is right.",
+    "evidence": [
+      "B-22",
+      "B-03"
+    ],
+    "contradictory_evidence": [
+      "B-27"
+    ],
+    "contradictory_note": "Warmth can raise trust in chat settings, so plain warmth is not itself a fault.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "perceived listening",
+      "repeat contact"
+    ],
+    "dependencies": [
+      "authority to act"
+    ],
+    "validation": "Randomize action wording against feeling wording with identical remedy."
+  },
+  {
+    "key": "B-P7",
+    "name": "Common-word pass",
+    "purpose": "Make informational prose easier to understand.",
+    "problem": "Noun-heavy, long-word prose lowers understanding and invites suspicion.",
+    "audience": "Readers outside the field",
+    "genres": [
+      "science summary",
+      "policy",
+      "notice",
+      "help text"
+    ],
+    "mechanism": "Common words and named actors reduce decoding effort.",
+    "structure": "Turn nouns back into verbs, name the actor, swap each rare word for a common one unless the rare word is the exact term, then check that no proposition changed.",
+    "example": "Hypothetical: \"implementation of SMS-based renewal functionality\" to \"patrons can now renew by text\".",
+    "counterexample": "Replacing \"statute\" with \"rule\" in a legal notice.",
+    "failure_conditions": "Specialists may want the technical version, and voice-led writing may need the odd word.",
+    "evidence": [
+      "B-11",
+      "B-01",
+      "B-13"
+    ],
+    "contradictory_evidence": [
+      "B-24",
+      "B-29"
+    ],
+    "contradictory_note": "High-knowledge readers can prefer or learn more from denser text.",
+    "maturity": "human-causal",
+    "outcome_measures": [
+      "comprehension by free recall and questions"
+    ],
+    "dependencies": [
+      "terminology list"
+    ],
+    "validation": "Repeat with human-scored answers and intended readers, simplified by a person and by a model."
+  }
+]

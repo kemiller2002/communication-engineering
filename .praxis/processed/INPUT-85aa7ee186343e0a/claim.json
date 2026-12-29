@@ -1,0 +1,58 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-85aa7ee186343e0a",
+  "state": "completed",
+  "source": {
+    "path": ".praxis/inbox/documents/writing-engineering-operational-requirements-2026-12-28.md",
+    "fileName": "writing-engineering-operational-requirements-2026-12-28.md",
+    "sha256": "98758e8bc9c6a270dbbce0ecfa362fee8c0d9c8743e57adebad3eaba9bb3ad56",
+    "size": 22358
+  },
+  "claimedAt": "2026-12-29T06:19:10.764Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": "EXE-20261229T061909956Z-866423a9",
+  "derivations": [
+    {
+      "kind": "requirement",
+      "targetKind": "artifact",
+      "target": "RQ-COMM-2026-E26A",
+      "summary": "Canonical requirement record for this intake document; per-label state in the traceability matrix",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:03.042Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    },
+    {
+      "kind": "decision",
+      "targetKind": "artifact",
+      "target": "DF-COMM-2026-22D0",
+      "summary": "WE labels stay as references; new guidance held out of agent-context",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:03.299Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    }
+  ],
+  "noDerivationReason": null,
+  "closedAt": "2026-12-29T07:12:24.243Z",
+  "releaseReason": null,
+  "rejectionReason": null
+}

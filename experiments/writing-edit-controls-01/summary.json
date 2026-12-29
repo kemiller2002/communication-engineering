@@ -1,0 +1,278 @@
+{
+  "experiment": "EX-W7 editing controls",
+  "costUsd": 16.68934,
+  "comparisons": [
+    {
+      "comparison": "generic against ordinary",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.77778,
+      "ci95": [
+        0.73438,
+        0.81944
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00049
+    },
+    {
+      "comparison": "generic against ordinary",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.75347,
+      "ci95": [
+        0.70486,
+        0.79861
+      ],
+      "clusters": 6,
+      "signFlipP": 0.03125
+    },
+    {
+      "comparison": "generic against ordinary",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.74653,
+      "ci95": [
+        0.68403,
+        0.80903
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00049
+    },
+    {
+      "comparison": "generic against ordinary",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.80903,
+      "ci95": [
+        0.77083,
+        0.84375
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00049
+    },
+    {
+      "comparison": "generic against ordinary",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.55729,
+      "ci95": [
+        0.5,
+        0.61979
+      ],
+      "clusters": 12,
+      "signFlipP": 0.14062
+    },
+    {
+      "comparison": "generic against ordinary",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.83854,
+      "ci95": [
+        0.77604,
+        0.90104
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00049
+    },
+    {
+      "comparison": "generic against ordinary",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.9375,
+      "ci95": [
+        0.88542,
+        0.98958
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00049
+    },
+    {
+      "comparison": "guided against generic",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.36458,
+      "ci95": [
+        0.30903,
+        0.43056
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00391
+    },
+    {
+      "comparison": "guided against generic",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.37153,
+      "ci95": [
+        0.29167,
+        0.43403
+      ],
+      "clusters": 6,
+      "signFlipP": 0.03125
+    },
+    {
+      "comparison": "guided against generic",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.41319,
+      "ci95": [
+        0.32639,
+        0.50694
+      ],
+      "clusters": 12,
+      "signFlipP": 0.12109
+    },
+    {
+      "comparison": "guided against generic",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.31597,
+      "ci95": [
+        0.25694,
+        0.375
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00098
+    },
+    {
+      "comparison": "guided against generic",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.48958,
+      "ci95": [
+        0.46354,
+        0.51042
+      ],
+      "clusters": 12,
+      "signFlipP": 0.75
+    },
+    {
+      "comparison": "guided against generic",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.38542,
+      "ci95": [
+        0.30208,
+        0.46875
+      ],
+      "clusters": 12,
+      "signFlipP": 0.04883
+    },
+    {
+      "comparison": "guided against generic",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.21875,
+      "ci95": [
+        0.10417,
+        0.35417
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00586
+    },
+    {
+      "comparison": "sham against ordinary",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.46354,
+      "ci95": [
+        0.44097,
+        0.48785
+      ],
+      "clusters": 12,
+      "signFlipP": 0.01953
+    },
+    {
+      "comparison": "sham against ordinary",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.46875,
+      "ci95": [
+        0.4375,
+        0.49653
+      ],
+      "clusters": 6,
+      "signFlipP": 0.1875
+    },
+    {
+      "comparison": "sham against ordinary",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.44792,
+      "ci95": [
+        0.41319,
+        0.47917
+      ],
+      "clusters": 12,
+      "signFlipP": 0.01367
+    },
+    {
+      "comparison": "sham against ordinary",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.47917,
+      "ci95": [
+        0.44444,
+        0.50694
+      ],
+      "clusters": 12,
+      "signFlipP": 0.375
+    },
+    {
+      "comparison": "sham against ordinary",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.45833,
+      "ci95": [
+        0.41667,
+        0.49479
+      ],
+      "clusters": 12,
+      "signFlipP": 0.11719
+    },
+    {
+      "comparison": "sham against ordinary",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.44792,
+      "ci95": [
+        0.41146,
+        0.47917
+      ],
+      "clusters": 12,
+      "signFlipP": 0.03125
+    },
+    {
+      "comparison": "sham against ordinary",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.48438,
+      "ci95": [
+        0.45833,
+        0.5
+      ],
+      "clusters": 12,
+      "signFlipP": 0.5
+    }
+  ],
+  "edits": [
+    {
+      "edit": "guided",
+      "threeWordSequencesKept": 0.94883,
+      "meanWords": 405.08333,
+      "piecesWithFactProblem": "see EX-W2"
+    },
+    {
+      "edit": "generic",
+      "threeWordSequencesKept": 0.63312,
+      "meanWords": 398.35417,
+      "piecesWithFactProblem": 4
+    },
+    {
+      "edit": "sham",
+      "threeWordSequencesKept": 0.85433,
+      "meanWords": 395.60417,
+      "piecesWithFactProblem": 5
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "experiment": "EX-W6 portfolio samples against ordinary drafts",
+  "costUsd": 3.93205,
+  "comparisons": [
+    {
+      "slice": "all",
+      "judgments": 288,
+      "winRate": 0.51389,
+      "ci95": [
+        0.40625,
+        0.60764
+      ],
+      "clusters": 12,
+      "signFlipP": 0.85693
+    },
+    {
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.46875,
+      "ci95": [
+        0.38542,
+        0.53125
+      ],
+      "clusters": 12,
+      "signFlipP": 0.625
+    },
+    {
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.44792,
+      "ci95": [
+        0.34375,
+        0.5625
+      ],
+      "clusters": 12,
+      "signFlipP": 0.48633
+    },
+    {
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.625,
+      "ci95": [
+        0.42708,
+        0.80208
+      ],
+      "clusters": 12,
+      "signFlipP": 0.27051
+    },
+    {
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.59722,
+      "ci95": [
+        0.47222,
+        0.70833
+      ],
+      "clusters": 12,
+      "signFlipP": 0.17578
+    },
+    {
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.43056,
+      "ci95": [
+        0.32639,
+        0.52083
+      ],
+      "clusters": 12,
+      "signFlipP": 0.28027
+    },
+    {
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.58333,
+      "ci95": [
+        0.58333,
+        0.58333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.41667,
+      "ci95": [
+        0.41667,
+        0.41667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.08333,
+      "ci95": [
+        0.08333,
+        0.08333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.33333,
+      "ci95": [
+        0.33333,
+        0.33333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.41667,
+      "ci95": [
+        0.41667,
+        0.41667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.41667,
+      "ci95": [
+        0.41667,
+        0.41667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    }
+  ],
+  "checks": [
+    {
+      "pack": "FP-01",
+      "distorted": [],
+      "unsupported": [
+        "Your teams already use AI coding agents. Work gets finished faster",
+        "so that a confident opinion cannot pass for a finding"
+      ],
+      "omittedLimits": [],
+      "words": 267
+    },
+    {
+      "pack": "FP-02",
+      "distorted": [],
+      "unsupported": [
+        "Preview the installation with `praxis init --dry-run`."
+      ],
+      "omittedLimits": [],
+      "words": 399
+    },
+    {
+      "pack": "FP-03",
+      "distorted": [],
+      "unsupported": [],
+      "omittedLimits": [],
+      "words": 238
+    },
+    {
+      "pack": "FP-04",
+      "distorted": [],
+      "unsupported": [],
+      "omittedLimits": [],
+      "words": 359
+    },
+    {
+      "pack": "FP-05",
+      "distorted": [],
+      "unsupported": [],
+      "omittedLimits": [],
+      "words": 403
+    },
+    {
+      "pack": "FP-06",
+      "distorted": [],
+      "unsupported": [],
+      "omittedLimits": [],
+      "words": 206
+    },
+    {
+      "pack": "FP-07",
+      "distorted": [],
+      "unsupported": [],
+      "omittedLimits": [],
+      "words": 251
+    },
+    {
+      "pack": "FP-08",
+      "distorted": [],
+      "unsupported": [
+        "a capable model met every requirement we had thought to check without any help"
+      ],
+      "omittedLimits": [],
+      "words": 633
+    },
+    {
+      "pack": "FP-09",
+      "distorted": [],
+      "unsupported": [
+        "The first fight was over in one exchange",
+        "A warehouse worker in Chicago, 1927, doesn't come out at the end of his shift.",
+        "His sister asks your characters for help."
+      ],
+      "omittedLimits": [],
+      "words": 283
+    },
+    {
+      "pack": "FP-10",
+      "distorted": [],
+      "unsupported": [
+        "Nobody has tested the tool.",
+        "The prototypes pass their tests",
+        "nothing since has changed the reasons"
+      ],
+      "omittedLimits": [],
+      "words": 390
+    },
+    {
+      "pack": "FP-11",
+      "distorted": [],
+      "unsupported": [
+        "Usually every one of them is partly right.",
+        "Price, duration, who does the work and how much of your team's time it needs are agreed on the call."
+      ],
+      "omittedLimits": [],
+      "words": 442
+    },
+    {
+      "pack": "FP-12",
+      "distorted": [],
+      "unsupported": [
+        "The best-known favorable number"
+      ],
+      "omittedLimits": [],
+      "words": 476
+    }
+  ]
+}

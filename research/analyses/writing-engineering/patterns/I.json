@@ -1,0 +1,157 @@
+[
+  {
+    "key": "I-P1",
+    "name": "One incident before any opinion",
+    "purpose": "Get material only this expert could supply.",
+    "problem": "Asked for advice, an expert gives the same advice everyone gives.",
+    "audience": "Practitioners being interviewed for an article, talk or manual",
+    "genres": [
+      "article",
+      "case study",
+      "manual"
+    ],
+    "mechanism": "A dated event carries cues, wrong turns and consequences that a general principle has already discarded.",
+    "structure": "Name the kind of event; ask for one specific case; take the timeline; return for decisions; return again for cues.",
+    "example": "\"Tell me about the last time a release went wrong on your watch. Start with the first thing you noticed.\"",
+    "counterexample": "\"What are your top tips for safe releases?\"",
+    "failure_conditions": "Fails for smooth routine work that never produces an incident, where a demonstration is better, and for old events with no records.",
+    "evidence": [
+      "I-18",
+      "I-19",
+      "I-08",
+      "I-06"
+    ],
+    "contradictory_evidence": [
+      "I-04"
+    ],
+    "contradictory_note": "The incident-based method had the smaller training effect of the two named in the meta-analysis.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "verified novel items per interview hour",
+      "unsupported claims per 100 notes"
+    ],
+    "dependencies": [],
+    "validation": "The three-arm comparison in the protocol; drop the pattern if it yields no more verified novel items than a fixed open list."
+  },
+  {
+    "key": "I-P2",
+    "name": "Presupposition strip",
+    "purpose": "Keep the interviewer's guesses out of the expert's memory.",
+    "problem": "A fluent interviewer builds a plausible detail into the question and gets it back as fact.",
+    "audience": "AI agents and human interviewers",
+    "genres": [
+      "interview"
+    ],
+    "mechanism": "A question that asserts nothing gives the respondent nothing false to agree with.",
+    "structure": "Write the question; list what it assumes; delete each assumption the expert has not stated; ask what is left.",
+    "example": "\"What happened to the queue, if anything?\"",
+    "counterexample": "\"How badly had the queue backed up by the time you noticed?\"",
+    "failure_conditions": "Can make questions vague. Once the expert has stated a fact, building on it is fine.",
+    "evidence": [
+      "I-07",
+      "I-12"
+    ],
+    "contradictory_evidence": [
+      "I-11"
+    ],
+    "contradictory_note": "In the small randomized comparison human interviewers did more of the suggesting than the AI.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "share of planted false premises the expert corrects",
+      "invented details in notes"
+    ],
+    "dependencies": [],
+    "validation": "Plant one harmless false premise per interview, disclosed at debrief, under neutral and assuming wording."
+  },
+  {
+    "key": "I-P3",
+    "name": "Status tag on every note",
+    "purpose": "Stop a guess from hardening into a published fact.",
+    "problem": "Confidence rises each time a note is rewritten.",
+    "audience": "Writers and agents drafting from interview notes",
+    "genres": [
+      "article",
+      "manual",
+      "marketing copy"
+    ],
+    "mechanism": "The tag travels with the claim and determines where the claim may be used.",
+    "structure": "Claim; status; source line; what would confirm it; permitted use.",
+    "example": "\"Restart cleared the backlog. Recalled. Transcript line 41. Confirm: incident ticket. Article only until confirmed.\"",
+    "counterexample": "\"Restarting fixed it.\"",
+    "failure_conditions": "Becomes clerical work on short pieces; use it for claims that will be published, not for every remark.",
+    "evidence": [
+      "I-06",
+      "I-15"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "No study here tests tagging itself.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "unsupported claims reaching the published draft",
+      "minutes of tagging per draft"
+    ],
+    "dependencies": [
+      "I-P1"
+    ],
+    "validation": "Same transcripts drafted with and without tags; blind check of each published claim against the transcript."
+  },
+  {
+    "key": "I-P4",
+    "name": "Ask what is wrong, not whether it is right",
+    "purpose": "Get a real check from a busy expert.",
+    "problem": "A polite yes is taken for verification.",
+    "audience": "Experts reviewing summaries and quotes",
+    "genres": [
+      "review",
+      "quote approval"
+    ],
+    "mechanism": "A request for faults makes disagreement the cooperative answer.",
+    "structure": "Show the claim with its source line; ask which part is wrong or too strong; ask who would object; record changes.",
+    "example": "\"Which of these five sentences would a colleague who was there dispute?\"",
+    "counterexample": "\"Does this look good to you?\"",
+    "failure_conditions": "Invites endless polishing; limit the request to facts and permission.",
+    "evidence": [
+      "I-12"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "Acquiescence was shown for survey labels; the better wording has not been tested here.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "planted errors caught per review"
+    ],
+    "dependencies": [
+      "I-P3"
+    ],
+    "validation": "Plant three errors in a summary; compare catches under the two wordings."
+  },
+  {
+    "key": "I-P5",
+    "name": "Example, then rebuild",
+    "purpose": "Give help that leaves the writer able to do it alone.",
+    "problem": "Accepting a finished rewrite improves the draft and may teach nothing.",
+    "audience": "Professionals who want to write better, not only faster",
+    "genres": [
+      "coaching"
+    ],
+    "mechanism": "The writer sees the principle applied to their own draft, then reproduces it without the example in view.",
+    "structure": "Writer drafts; coach names one weakness; coach shows one repaired passage with the reason; hide it; writer repairs a different passage; compare.",
+    "example": "The coach repairs paragraph two by moving the decision first, then asks the writer to repair paragraph four alone.",
+    "counterexample": "The coach returns the whole memo rewritten.",
+    "failure_conditions": "Skip it when the writer only needs the document finished.",
+    "evidence": [
+      "I-24",
+      "I-21",
+      "I-22"
+    ],
+    "contradictory_evidence": [
+      "I-25"
+    ],
+    "contradictory_note": "Seven days after AI feedback, no clear transfer was found.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "blind rating of an unaided new piece at 7 and 30 days"
+    ],
+    "dependencies": [],
+    "validation": "Randomize professionals to example then rebuild, full rewrite, or no help; test unaided at 30 days."
+  }
+]

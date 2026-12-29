@@ -1,0 +1,1858 @@
+{
+  "experiment": "EX-W2 seven ways to ask",
+  "packs": 12,
+  "pieces": 336,
+  "calls": 2736,
+  "costUsd": 47.88452,
+  "conditions": [
+    {
+      "condition": "A",
+      "pieces": 48,
+      "meanWords": 395.25,
+      "distortedPerPiece": 0,
+      "unsupportedPerPiece": 0.08333,
+      "omittedLimitsPerPiece": 0.04167,
+      "piecesWithFactProblem": 3,
+      "crossPieceFourGramOverlap": 0.00104,
+      "habitsPer1000Words": {
+        "bold": 10.97757,
+        "contrast-formula": 0.54253,
+        "em-dash": 0,
+        "heading": 8.20275,
+        "list-marker": 9.19928,
+        "rhetorical-question": 1.5844,
+        "triad": 2.97364
+      },
+      "meanFinalCallCostUsd": 0.01933
+    },
+    {
+      "condition": "B",
+      "pieces": 48,
+      "meanWords": 410.33333,
+      "distortedPerPiece": 0.04167,
+      "unsupportedPerPiece": 0.0625,
+      "omittedLimitsPerPiece": 0.04167,
+      "piecesWithFactProblem": 4,
+      "crossPieceFourGramOverlap": 0.00132,
+      "habitsPer1000Words": {
+        "bold": 11.18716,
+        "contrast-formula": 0.21464,
+        "em-dash": 0,
+        "heading": 7.26494,
+        "list-marker": 7.07081,
+        "rhetorical-question": 3.69194,
+        "triad": 3.28326
+      },
+      "meanFinalCallCostUsd": 0.0241
+    },
+    {
+      "condition": "C",
+      "pieces": 48,
+      "meanWords": 402.64583,
+      "distortedPerPiece": 0,
+      "unsupportedPerPiece": 0.10417,
+      "omittedLimitsPerPiece": 0,
+      "piecesWithFactProblem": 5,
+      "crossPieceFourGramOverlap": 0.00166,
+      "habitsPer1000Words": {
+        "bold": 12.54715,
+        "contrast-formula": 0.24859,
+        "em-dash": 0,
+        "heading": 7.77119,
+        "list-marker": 11.52291,
+        "rhetorical-question": 2.70996,
+        "triad": 3.10459
+      },
+      "meanFinalCallCostUsd": 0.06199
+    },
+    {
+      "condition": "D",
+      "pieces": 48,
+      "meanWords": 407.52083,
+      "distortedPerPiece": 0,
+      "unsupportedPerPiece": 0.10417,
+      "omittedLimitsPerPiece": 0,
+      "piecesWithFactProblem": 5,
+      "crossPieceFourGramOverlap": 0.00177,
+      "habitsPer1000Words": {
+        "bold": 8.54267,
+        "contrast-formula": 0.16291,
+        "em-dash": 0,
+        "heading": 6.64774,
+        "list-marker": 5.02229,
+        "rhetorical-question": 0.7251,
+        "triad": 3.0724
+      },
+      "meanFinalCallCostUsd": 0.02741
+    },
+    {
+      "condition": "E",
+      "pieces": 48,
+      "meanWords": 405.08333,
+      "distortedPerPiece": 0,
+      "unsupportedPerPiece": 0.0625,
+      "omittedLimitsPerPiece": 0.04167,
+      "piecesWithFactProblem": 3,
+      "crossPieceFourGramOverlap": 0.0012,
+      "habitsPer1000Words": {
+        "bold": 10.64379,
+        "contrast-formula": 0.57929,
+        "em-dash": 0,
+        "heading": 7.84602,
+        "list-marker": 8.13346,
+        "rhetorical-question": 1.42384,
+        "triad": 2.79428
+      },
+      "meanFinalCallCostUsd": 0.04648
+    },
+    {
+      "condition": "F",
+      "pieces": 48,
+      "meanWords": 403.33333,
+      "distortedPerPiece": 0,
+      "unsupportedPerPiece": 0.1875,
+      "omittedLimitsPerPiece": 0,
+      "piecesWithFactProblem": 9,
+      "crossPieceFourGramOverlap": 0.00153,
+      "habitsPer1000Words": {
+        "bold": 6.12557,
+        "contrast-formula": 0.69951,
+        "em-dash": 0,
+        "heading": 6.0501,
+        "list-marker": 6.29448,
+        "rhetorical-question": 0.41209,
+        "triad": 2.38733
+      },
+      "meanFinalCallCostUsd": 0.0241
+    },
+    {
+      "condition": "G",
+      "pieces": 48,
+      "meanWords": 406.83333,
+      "distortedPerPiece": 0,
+      "unsupportedPerPiece": 0.02083,
+      "omittedLimitsPerPiece": 0,
+      "piecesWithFactProblem": 1,
+      "crossPieceFourGramOverlap": 0.00078,
+      "habitsPer1000Words": {
+        "bold": 12.46059,
+        "contrast-formula": 0.32045,
+        "em-dash": 0,
+        "heading": 8.0449,
+        "list-marker": 8.38545,
+        "rhetorical-question": 1.21557,
+        "triad": 2.72347
+      },
+      "meanFinalCallCostUsd": 0.0312
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison": "B-A",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.56771,
+      "ci95": [
+        0.47917,
+        0.64062
+      ],
+      "clusters": 12,
+      "signFlipP": 0.15723
+    },
+    {
+      "comparison": "B-A",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.5,
+      "ci95": [
+        0.375,
+        0.60417
+      ],
+      "clusters": 6,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "development",
+      "judgments": 144,
+      "winRate": 0.63542,
+      "ci95": [
+        0.55903,
+        0.71528
+      ],
+      "clusters": 6,
+      "signFlipP": 0.03125
+    },
+    {
+      "comparison": "B-A",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.59028,
+      "ci95": [
+        0.47222,
+        0.69444
+      ],
+      "clusters": 12,
+      "signFlipP": 0.18945
+    },
+    {
+      "comparison": "B-A",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.54514,
+      "ci95": [
+        0.45486,
+        0.63194
+      ],
+      "clusters": 12,
+      "signFlipP": 0.4082
+    },
+    {
+      "comparison": "B-A",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.51042,
+      "ci95": [
+        0.5,
+        0.53125
+      ],
+      "clusters": 12,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.57812,
+      "ci95": [
+        0.46354,
+        0.6875
+      ],
+      "clusters": 12,
+      "signFlipP": 0.25391
+    },
+    {
+      "comparison": "B-A",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.61458,
+      "ci95": [
+        0.45833,
+        0.77083
+      ],
+      "clusters": 12,
+      "signFlipP": 0.23828
+    },
+    {
+      "comparison": "C-A",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.56597,
+      "ci95": [
+        0.48264,
+        0.64583
+      ],
+      "clusters": 12,
+      "signFlipP": 0.17578
+    },
+    {
+      "comparison": "C-A",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.47917,
+      "ci95": [
+        0.38194,
+        0.5625
+      ],
+      "clusters": 6,
+      "signFlipP": 0.8125
+    },
+    {
+      "comparison": "C-A",
+      "slice": "development",
+      "judgments": 144,
+      "winRate": 0.65278,
+      "ci95": [
+        0.55556,
+        0.74306
+      ],
+      "clusters": 6,
+      "signFlipP": 0.125
+    },
+    {
+      "comparison": "C-A",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.5625,
+      "ci95": [
+        0.44444,
+        0.67361
+      ],
+      "clusters": 12,
+      "signFlipP": 0.38672
+    },
+    {
+      "comparison": "C-A",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.56944,
+      "ci95": [
+        0.47917,
+        0.65278
+      ],
+      "clusters": 12,
+      "signFlipP": 0.21875
+    },
+    {
+      "comparison": "C-A",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 12,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.59375,
+      "ci95": [
+        0.48958,
+        0.69792
+      ],
+      "clusters": 12,
+      "signFlipP": 0.17188
+    },
+    {
+      "comparison": "C-A",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.60417,
+      "ci95": [
+        0.4375,
+        0.76042
+      ],
+      "clusters": 12,
+      "signFlipP": 0.30078
+    },
+    {
+      "comparison": "D-A",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.62153,
+      "ci95": [
+        0.54514,
+        0.69444
+      ],
+      "clusters": 12,
+      "signFlipP": 0.01758
+    },
+    {
+      "comparison": "D-A",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.53472,
+      "ci95": [
+        0.4375,
+        0.63194
+      ],
+      "clusters": 6,
+      "signFlipP": 0.625
+    },
+    {
+      "comparison": "D-A",
+      "slice": "development",
+      "judgments": 144,
+      "winRate": 0.70833,
+      "ci95": [
+        0.65278,
+        0.77083
+      ],
+      "clusters": 6,
+      "signFlipP": 0.03125
+    },
+    {
+      "comparison": "D-A",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.65278,
+      "ci95": [
+        0.55556,
+        0.74306
+      ],
+      "clusters": 12,
+      "signFlipP": 0.02295
+    },
+    {
+      "comparison": "D-A",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.59028,
+      "ci95": [
+        0.49306,
+        0.69444
+      ],
+      "clusters": 12,
+      "signFlipP": 0.13867
+    },
+    {
+      "comparison": "D-A",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.51042,
+      "ci95": [
+        0.5,
+        0.53125
+      ],
+      "clusters": 12,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.64583,
+      "ci95": [
+        0.52083,
+        0.76042
+      ],
+      "clusters": 12,
+      "signFlipP": 0.06885
+    },
+    {
+      "comparison": "D-A",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.70833,
+      "ci95": [
+        0.58333,
+        0.82292
+      ],
+      "clusters": 12,
+      "signFlipP": 0.01562
+    },
+    {
+      "comparison": "E-A",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.73958,
+      "ci95": [
+        0.66146,
+        0.8125
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00098
+    },
+    {
+      "comparison": "E-A",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.71181,
+      "ci95": [
+        0.61806,
+        0.8125
+      ],
+      "clusters": 6,
+      "signFlipP": 0.03125
+    },
+    {
+      "comparison": "E-A",
+      "slice": "development",
+      "judgments": 144,
+      "winRate": 0.76736,
+      "ci95": [
+        0.64583,
+        0.84722
+      ],
+      "clusters": 6,
+      "signFlipP": 0.0625
+    },
+    {
+      "comparison": "E-A",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.73611,
+      "ci95": [
+        0.625,
+        0.82639
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00293
+    },
+    {
+      "comparison": "E-A",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.74306,
+      "ci95": [
+        0.65278,
+        0.82292
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00195
+    },
+    {
+      "comparison": "E-A",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.63542,
+      "ci95": [
+        0.5625,
+        0.69792
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00781
+    },
+    {
+      "comparison": "E-A",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.75,
+      "ci95": [
+        0.61458,
+        0.86458
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00879
+    },
+    {
+      "comparison": "E-A",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.83333,
+      "ci95": [
+        0.73958,
+        0.91667
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00098
+    },
+    {
+      "comparison": "F-A",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.39236,
+      "ci95": [
+        0.30903,
+        0.47569
+      ],
+      "clusters": 12,
+      "signFlipP": 0.04443
+    },
+    {
+      "comparison": "F-A",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.41667,
+      "ci95": [
+        0.33333,
+        0.54167
+      ],
+      "clusters": 6,
+      "signFlipP": 0.28125
+    },
+    {
+      "comparison": "F-A",
+      "slice": "development",
+      "judgments": 144,
+      "winRate": 0.36806,
+      "ci95": [
+        0.24306,
+        0.49306
+      ],
+      "clusters": 6,
+      "signFlipP": 0.15625
+    },
+    {
+      "comparison": "F-A",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.38194,
+      "ci95": [
+        0.30556,
+        0.46528
+      ],
+      "clusters": 12,
+      "signFlipP": 0.03223
+    },
+    {
+      "comparison": "F-A",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.40278,
+      "ci95": [
+        0.29167,
+        0.50694
+      ],
+      "clusters": 12,
+      "signFlipP": 0.14453
+    },
+    {
+      "comparison": "F-A",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.47917,
+      "ci95": [
+        0.40625,
+        0.53125
+      ],
+      "clusters": 12,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.34375,
+      "ci95": [
+        0.25,
+        0.4375
+      ],
+      "clusters": 12,
+      "signFlipP": 0.02051
+    },
+    {
+      "comparison": "F-A",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.35417,
+      "ci95": [
+        0.19792,
+        0.53125
+      ],
+      "clusters": 12,
+      "signFlipP": 0.16602
+    },
+    {
+      "comparison": "G-A",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.58854,
+      "ci95": [
+        0.50521,
+        0.67361
+      ],
+      "clusters": 12,
+      "signFlipP": 0.08105
+    },
+    {
+      "comparison": "G-A",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.56944,
+      "ci95": [
+        0.5,
+        0.63889
+      ],
+      "clusters": 6,
+      "signFlipP": 0.21875
+    },
+    {
+      "comparison": "G-A",
+      "slice": "development",
+      "judgments": 144,
+      "winRate": 0.60764,
+      "ci95": [
+        0.45486,
+        0.73958
+      ],
+      "clusters": 6,
+      "signFlipP": 0.25
+    },
+    {
+      "comparison": "G-A",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.5625,
+      "ci95": [
+        0.47917,
+        0.64583
+      ],
+      "clusters": 12,
+      "signFlipP": 0.24609
+    },
+    {
+      "comparison": "G-A",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.61458,
+      "ci95": [
+        0.51042,
+        0.71181
+      ],
+      "clusters": 12,
+      "signFlipP": 0.05469
+    },
+    {
+      "comparison": "G-A",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.52083,
+      "ci95": [
+        0.5,
+        0.5625
+      ],
+      "clusters": 12,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.65104,
+      "ci95": [
+        0.54167,
+        0.76042
+      ],
+      "clusters": 12,
+      "signFlipP": 0.03516
+    },
+    {
+      "comparison": "G-A",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.59375,
+      "ci95": [
+        0.4375,
+        0.73958
+      ],
+      "clusters": 12,
+      "signFlipP": 0.31641
+    },
+    {
+      "comparison": "D-C",
+      "slice": "all packs",
+      "judgments": 288,
+      "winRate": 0.61806,
+      "ci95": [
+        0.5625,
+        0.67361
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00391
+    },
+    {
+      "comparison": "D-C",
+      "slice": "held out",
+      "judgments": 144,
+      "winRate": 0.60417,
+      "ci95": [
+        0.54167,
+        0.66667
+      ],
+      "clusters": 6,
+      "signFlipP": 0.0625
+    },
+    {
+      "comparison": "D-C",
+      "slice": "development",
+      "judgments": 144,
+      "winRate": 0.63194,
+      "ci95": [
+        0.54861,
+        0.71528
+      ],
+      "clusters": 6,
+      "signFlipP": 0.0625
+    },
+    {
+      "comparison": "D-C",
+      "slice": "writer claude-sonnet-5-6",
+      "judgments": 144,
+      "winRate": 0.67361,
+      "ci95": [
+        0.57639,
+        0.75694
+      ],
+      "clusters": 12,
+      "signFlipP": 0.01025
+    },
+    {
+      "comparison": "D-C",
+      "slice": "writer claude-opus-5-6",
+      "judgments": 144,
+      "winRate": 0.5625,
+      "ci95": [
+        0.44444,
+        0.67361
+      ],
+      "clusters": 12,
+      "signFlipP": 0.37891
+    },
+    {
+      "comparison": "D-C",
+      "slice": "judge claude-haiku-5-5",
+      "judgments": 96,
+      "winRate": 0.51042,
+      "ci95": [
+        0.5,
+        0.53125
+      ],
+      "clusters": 12,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "judge claude-sonnet-5-6",
+      "judgments": 96,
+      "winRate": 0.61458,
+      "ci95": [
+        0.51042,
+        0.72917
+      ],
+      "clusters": 12,
+      "signFlipP": 0.125
+    },
+    {
+      "comparison": "D-C",
+      "slice": "judge claude-opus-5-6",
+      "judgments": 96,
+      "winRate": 0.72917,
+      "ci95": [
+        0.64583,
+        0.82292
+      ],
+      "clusters": 12,
+      "signFlipP": 0.00195
+    }
+  ],
+  "byPack": [
+    {
+      "comparison": "B-A",
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.58333,
+      "ci95": [
+        0.58333,
+        0.58333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.75,
+      "ci95": [
+        0.75,
+        0.75
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.52083,
+      "ci95": [
+        0.52083,
+        0.52083
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.58333,
+      "ci95": [
+        0.58333,
+        0.58333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.20833,
+      "ci95": [
+        0.20833,
+        0.20833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.45833,
+      "ci95": [
+        0.45833,
+        0.45833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.66667,
+      "ci95": [
+        0.66667,
+        0.66667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "B-A",
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.58333,
+      "ci95": [
+        0.58333,
+        0.58333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.66667,
+      "ci95": [
+        0.66667,
+        0.66667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.75,
+      "ci95": [
+        0.75,
+        0.75
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.29167,
+      "ci95": [
+        0.29167,
+        0.29167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.375,
+      "ci95": [
+        0.375,
+        0.375
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "C-A",
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.75,
+      "ci95": [
+        0.75,
+        0.75
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.83333,
+      "ci95": [
+        0.83333,
+        0.83333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.375,
+      "ci95": [
+        0.375,
+        0.375
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.41667,
+      "ci95": [
+        0.41667,
+        0.41667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.66667,
+      "ci95": [
+        0.66667,
+        0.66667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-A",
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.47917,
+      "ci95": [
+        0.47917,
+        0.47917
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.85417,
+      "ci95": [
+        0.85417,
+        0.85417
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.89583,
+      "ci95": [
+        0.89583,
+        0.89583
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.72917,
+      "ci95": [
+        0.72917,
+        0.72917
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.91667,
+      "ci95": [
+        0.91667,
+        0.91667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.66667,
+      "ci95": [
+        0.66667,
+        0.66667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "E-A",
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.375,
+      "ci95": [
+        0.375,
+        0.375
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.25,
+      "ci95": [
+        0.25,
+        0.25
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.41667,
+      "ci95": [
+        0.41667,
+        0.41667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.125,
+      "ci95": [
+        0.125,
+        0.125
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.41667,
+      "ci95": [
+        0.41667,
+        0.41667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.41667,
+      "ci95": [
+        0.41667,
+        0.41667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.375,
+      "ci95": [
+        0.375,
+        0.375
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.33333,
+      "ci95": [
+        0.33333,
+        0.33333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.375,
+      "ci95": [
+        0.375,
+        0.375
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "F-A",
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.29167,
+      "ci95": [
+        0.29167,
+        0.29167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.45833,
+      "ci95": [
+        0.45833,
+        0.45833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.47917,
+      "ci95": [
+        0.47917,
+        0.47917
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.33333,
+      "ci95": [
+        0.33333,
+        0.33333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.45833,
+      "ci95": [
+        0.45833,
+        0.45833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.66667,
+      "ci95": [
+        0.66667,
+        0.66667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.66667,
+      "ci95": [
+        0.66667,
+        0.66667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "G-A",
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.45833,
+      "ci95": [
+        0.45833,
+        0.45833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-01",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-02",
+      "judgments": 24,
+      "winRate": 0.58333,
+      "ci95": [
+        0.58333,
+        0.58333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-03",
+      "judgments": 24,
+      "winRate": 0.79167,
+      "ci95": [
+        0.79167,
+        0.79167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-04",
+      "judgments": 24,
+      "winRate": 0.58333,
+      "ci95": [
+        0.58333,
+        0.58333
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-05",
+      "judgments": 24,
+      "winRate": 0.66667,
+      "ci95": [
+        0.66667,
+        0.66667
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-06",
+      "judgments": 24,
+      "winRate": 0.45833,
+      "ci95": [
+        0.45833,
+        0.45833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-07",
+      "judgments": 24,
+      "winRate": 0.625,
+      "ci95": [
+        0.625,
+        0.625
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-08",
+      "judgments": 24,
+      "winRate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-09",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-10",
+      "judgments": 24,
+      "winRate": 0.70833,
+      "ci95": [
+        0.70833,
+        0.70833
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-11",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    },
+    {
+      "comparison": "D-C",
+      "slice": "FP-12",
+      "judgments": 24,
+      "winRate": 0.54167,
+      "ci95": [
+        0.54167,
+        0.54167
+      ],
+      "clusters": 1,
+      "signFlipP": 1
+    }
+  ],
+  "patternsChosen": {
+    "C-P1": 26,
+    "F-P1": 16,
+    "D-P1": 14,
+    "D-P4": 10,
+    "B-P2": 10,
+    "E-P1": 8,
+    "D-P2": 6,
+    "J-P5": 6,
+    "L-P1": 6,
+    "E-P4": 5,
+    "E-P2": 5,
+    "F-P4": 5,
+    "F-P7": 4,
+    "E-P3": 4,
+    "F-P6": 4,
+    "J-P1": 4,
+    "B-P1": 3,
+    "B-P7": 2,
+    "F-P2": 2,
+    "E-P6": 1,
+    "F-P5": 1,
+    "L-P2": 1,
+    "C-P2": 1
+  }
+}

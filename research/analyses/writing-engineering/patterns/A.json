@@ -1,0 +1,203 @@
+[
+  {
+    "key": "A-P1",
+    "name": "Two results that do not fit",
+    "purpose": "Find a thesis in material you already hold.",
+    "problem": "Summaries report each result in turn and never say why they differ.",
+    "audience": "Readers who must act on mixed results",
+    "genres": [
+      "research summary",
+      "technical article",
+      "decision memo"
+    ],
+    "mechanism": "Explaining why two results differ forces a condition or a cause into the open.",
+    "structure": "Result one; result two; the difference between their conditions; the claim that difference supports; what would show it wrong.",
+    "example": "'Guidance changed nothing in three tasks and a great deal in two. The two were the ones where the request had left decisions out.'",
+    "counterexample": "'Results were mixed, with some experiments showing gains and others showing none.'",
+    "failure_conditions": "Fails when the results differ by chance or by measurement. Rule those out first.",
+    "evidence": [
+      "A-06",
+      "A-12"
+    ],
+    "contradictory_evidence": [
+      "A-25"
+    ],
+    "contradictory_note": "A-25 found that plain prompting matched more elaborate ways of generating questions, so the comparison step may add little for a strong model.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "blind rating of thesis support and specificity",
+      "reader can state the condition"
+    ],
+    "dependencies": [
+      "at least two comparable results"
+    ],
+    "validation": "Same source set, thesis written with and without the comparison step, blind raters choose; drop the pattern if the preference is near even."
+  },
+  {
+    "key": "A-P2",
+    "name": "Reverse the result",
+    "purpose": "Expose a conclusion that would have been drawn whatever happened.",
+    "problem": "Writers read each finding as support for what they already meant to say.",
+    "audience": "Writers and reviewers of evidence-based claims",
+    "genres": [
+      "analysis",
+      "recommendation",
+      "research note"
+    ],
+    "mechanism": "Imagining the opposite result shows whether the evidence was ever able to change the conclusion.",
+    "structure": "State the result; state its opposite; write what you would have concluded; keep only the claim that changes.",
+    "example": "'Had guidance lost in Experiments 01 to 03, we would have called it harmful. It tied at full marks, so all we can say is that we saw no harm.'",
+    "counterexample": "'To be fair, others may see it differently.'",
+    "failure_conditions": "Fails as a ritual paragraph written after the thesis is fixed.",
+    "evidence": [
+      "A-13"
+    ],
+    "contradictory_evidence": [
+      "A-14"
+    ],
+    "contradictory_note": "Assigned opposition was weaker than real dissent.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "share of overclaims removed",
+      "thesis changed or dropped"
+    ],
+    "dependencies": [
+      "a stated result"
+    ],
+    "validation": "Randomize drafts to reversal or a be-balanced instruction and count unsupported claims blind."
+  },
+  {
+    "key": "A-P3",
+    "name": "Name the assumption, then price it",
+    "purpose": "Make a claim matter to a particular reader without posturing.",
+    "problem": "Contrarian openings attack a belief nobody holds, or one the writer cannot refute.",
+    "audience": "A named audience with a belief that guides a decision",
+    "genres": [
+      "opinion essay",
+      "strategy memo",
+      "article"
+    ],
+    "mechanism": "A claim gets attention when it denies an assumption; it earns the attention only if the assumption is held and the evidence reaches it.",
+    "structure": "Who holds the assumption and where it shows; the best reason for it; the evidence against it; the decision that changes.",
+    "example": "'Teams that tune a style prompt assume the request behind it is sound. In our two incomplete requests, it was not.'",
+    "counterexample": "'Everything you know about AI writing is wrong.'",
+    "failure_conditions": "Fails when the assumption is imputed. If you cannot point to someone acting on it, drop the frame.",
+    "evidence": [
+      "A-10"
+    ],
+    "contradictory_evidence": [
+      "A-08",
+      "A-09"
+    ],
+    "contradictory_note": "Interest does not imply truth, and expert judges may mark down highly novel claims.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "readers who recognize the assumption as theirs",
+      "trust rating",
+      "decision changed"
+    ],
+    "dependencies": [
+      "evidence that the assumption is held"
+    ],
+    "validation": "Ask ten readers from the audience to state their view first; retire the frame when most do not hold the assumption."
+  },
+  {
+    "key": "A-P4",
+    "name": "Analogy with a breaking point",
+    "purpose": "Borrow a mechanism from another field without borrowing its authority.",
+    "problem": "Cross-domain comparisons stop at resemblance.",
+    "audience": "Readers who know one of the two fields",
+    "genres": [
+      "explainer",
+      "essay",
+      "design proposal"
+    ],
+    "mechanism": "A comparison that maps relations and states where they stop can be checked.",
+    "structure": "Shared mechanism; what maps to what; where it breaks; a prediction in the new field that could fail.",
+    "example": "'An answer key drawn from the checklist it grades is like an acceptance test written by the programmer: both share the author's blind spots. The likeness ends at correction, since a programmer sees production fail and we had no readers.'",
+    "counterexample": "'Writing is like architecture: you need a strong foundation.'",
+    "failure_conditions": "Fails when readers know neither field, or when the plain statement is already clear.",
+    "evidence": [
+      "A-05",
+      "A-06"
+    ],
+    "contradictory_evidence": [
+      "A-25"
+    ],
+    "contradictory_note": "Distance is disputed: near sources did better in A-05, while distant transfer matched plain prompting in A-25.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "readers can restate the mechanism",
+      "readers can name the limit"
+    ],
+    "dependencies": [
+      "knowledge of both domains"
+    ],
+    "validation": "Compare comprehension and overextension errors for the analogy with and without its breaking point."
+  },
+  {
+    "key": "A-P5",
+    "name": "Discovery draft, then discard",
+    "purpose": "Use drafting to find the point without publishing the search.",
+    "problem": "The published piece follows the order in which the writer worked things out.",
+    "audience": "Writers who have material but no thesis",
+    "genres": [
+      "essay",
+      "analysis",
+      "long memo"
+    ],
+    "mechanism": "Fast sentences bring out connections; stating the center afterward turns them into a claim to test.",
+    "structure": "Write without stopping; state the center in one sentence; test it against the ledger; outline from that sentence; start a new draft.",
+    "example": "'Center: the request, not the prompt, decided whether guidance helped.' The new draft opens there.",
+    "counterexample": "A post whose fifth paragraph says 'which brings me to my real point.'",
+    "failure_conditions": "Fails when the task is short and the content settled; outline instead.",
+    "evidence": [
+      "A-16",
+      "A-17"
+    ],
+    "contradictory_evidence": [
+      "A-15",
+      "A-18"
+    ],
+    "contradictory_note": "Outlining beat rough drafting or freewriting in two studies, which measured text more than discovery.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "blind thesis rating before and after",
+      "minutes to final draft",
+      "source fidelity"
+    ],
+    "dependencies": [
+      "source material gathered"
+    ],
+    "validation": "Randomize outline-first and discovery-draft-first on one source set and rate the thesis separately from the prose."
+  },
+  {
+    "key": "A-P6",
+    "name": "The honest stop",
+    "purpose": "End a piece before drafting when there is nothing in it for the reader.",
+    "problem": "A deadline or content calendar produces fluent text with no idea in it.",
+    "audience": "Editors, agents and content owners",
+    "genres": [
+      "any commissioned piece"
+    ],
+    "mechanism": "Naming what is missing turns a refusal into a request someone can answer.",
+    "structure": "No draft; what was examined; which test failed; what material would change the answer; the smallest useful alternative.",
+    "example": "'I would not write this. The five runs do not show whether readers did better, and the title promises that they did. A test with real readers would tell us. Meanwhile, here is a 60-word note on what we saw.'",
+    "counterexample": "A 900-word article on 'why communication matters.'",
+    "failure_conditions": "Fails when the reader needs a routine notice, which owes accuracy and not originality.",
+    "evidence": [
+      "A-23"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "No study found measures the effect of abstaining. The case for it is inferred from how far ideas fell once tried.",
+    "maturity": "house-preference",
+    "outcome_measures": [
+      "share of stops later judged right",
+      "share of generic drafts published"
+    ],
+    "dependencies": [
+      "an owner who will accept no draft"
+    ],
+    "validation": "Blind editors review stopped topics with a forced draft; relax the rule if they would have published more than a third."
+  }
+]

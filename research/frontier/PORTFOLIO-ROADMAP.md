@@ -369,6 +369,12 @@ are invalid, or boundary conditions narrow materially.
 
 ## Current portfolio decision
 
+**Added 2026-12-29.** MS-COMM-2026-6108 (writing engineering) finished its first
+cycle and is at Synthesis, not Engineering Ready: no human outcome has been
+measured and no principle was promoted. Its next step is the reader study in the
+writing evaluation framework, which needs the owner's approval. The decision
+below is unchanged.
+
 Continue MS-COMM-2026-0002 at Deep Investigation. Its desk-research phase
 selected an outcome vector, but task-specific validity remains blocked on
 RQ-COMM-001 candidate tasks. The highest-value next input is evidence from a

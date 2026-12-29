@@ -1,0 +1,216 @@
+[
+  {
+    "key": "G-P1",
+    "name": "Question that names its own answer",
+    "purpose": "Start curiosity on the idea the reader is meant to keep.",
+    "problem": "A hook raises a question the article does not chiefly answer, so interest attaches to the wrong thing.",
+    "audience": "Readers deciding whether to continue",
+    "genres": [
+      "article",
+      "essay",
+      "explainer"
+    ],
+    "mechanism": "A question asked first steers learning to its own answer. An unresolved, unrelated question can compete with what follows.",
+    "structure": "Name the subject. Ask the question the piece exists to answer. Give a first answer within the opening. Use the body to earn, limit or complicate it.",
+    "example": "Hypothetical clinic memo: \"Why did missed appointments fall in March when we changed nothing about reminders? Mostly because we stopped booking six weeks out. The rest of this memo shows how much of the fall that explains.\"",
+    "counterexample": "\"One small change transformed our clinic. You will not guess which.\"",
+    "failure_conditions": "Readers who only need the instruction; safety messages; a finding whose cause is not known, where the question implies an answer you lack.",
+    "evidence": [
+      "G-08",
+      "G-15",
+      "G-16"
+    ],
+    "contradictory_evidence": [
+      "G-06",
+      "G-07"
+    ],
+    "contradictory_note": "Curiosity gives a small learning gain at best and can hurt memory for neighboring unrelated material.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "correct answer to the opening question after 48 hours",
+      "recall of other main points",
+      "share who finish",
+      "rating that the opening was fair"
+    ],
+    "dependencies": [
+      "The writer can state the answer in one sentence"
+    ],
+    "validation": "Randomize three openings on one article: answer only, question plus early answer, question with answer withheld to the end. Kill the pattern if the second does not beat the first on delayed recall or completion."
+  },
+  {
+    "key": "G-P2",
+    "name": "Trimmed knowledge, kept logic",
+    "purpose": "Shorten a text for knowledgeable readers without breaking its reasoning.",
+    "problem": "Cutting for experts removes the connectives and warrants along with the definitions.",
+    "audience": "Mixed or expert professional readers",
+    "genres": [
+      "technical report",
+      "decision memo",
+      "analysis"
+    ],
+    "mechanism": "Experts can supply facts from memory but benefit, if they read strategically, from explicit relations among claims.",
+    "structure": "Mark each sentence as background or relation. Move background to a definition, link or appendix. Leave because, unless, despite and which means in place.",
+    "example": "Hypothetical: \"Write latency doubled after the index change because every insert now updates two trees. The read gain is worth it only if reads outnumber writes.\" No definition of an index appears; both relations do.",
+    "counterexample": "\"Index change: write latency doubled. Reads faster. Recommend review.\"",
+    "failure_conditions": "Readers who are new to the domain and have no route to the background; regulated text where definitions are operative.",
+    "evidence": [
+      "G-10",
+      "G-11"
+    ],
+    "contradictory_evidence": [
+      "G-09"
+    ],
+    "contradictory_note": "Some high-knowledge readers learned more at a deeper level when links were missing.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "bridging-inference score",
+      "time to decision",
+      "perceived respect, reported separately"
+    ],
+    "dependencies": [
+      "Reader knowledge measured, not assumed"
+    ],
+    "validation": "Two by two test with working professionals: background kept or cut, relations kept or cut. Kill if relations make no difference to inference scores. Randomized evidence exists for students; use with professionals is an extension, hence the grade."
+  },
+  {
+    "key": "G-P3",
+    "name": "Qualification inside the claim",
+    "purpose": "Keep a decision-changing limit from being skipped.",
+    "problem": "The claim travels and its limitation stays behind in a section nobody opens.",
+    "audience": "Readers who will act on or repeat a claim",
+    "genres": [
+      "report",
+      "news",
+      "product documentation",
+      "health information"
+    ],
+    "mechanism": "The reader cannot take the claim without the condition, and quoting it carries the condition too.",
+    "structure": "Write the claim with its population, size or condition as part of the same sentence. Put a range on the number. Leave methodological limits that change nothing for the reader in the note.",
+    "example": "Hypothetical: \"In the two warehouses we tested, the new layout cut picking time by 8 to 14 percent; we have not tried it on night shifts.\"",
+    "counterexample": "\"The new layout cuts picking time by 14 percent.\" Then, in section 9: \"Results may not generalize.\"",
+    "failure_conditions": "Several limits stacked in one sentence; a caveat that applies to the whole document, which belongs once near the top.",
+    "evidence": [
+      "G-12",
+      "G-17",
+      "G-18"
+    ],
+    "contradictory_evidence": [
+      "G-19"
+    ],
+    "contradictory_note": "Placement at beginning or end made no difference in one study and warnings faded within two weeks. No source here tested the in-sentence position.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "correct application to an included and an excluded case",
+      "caveat present in a reader's retelling after one week",
+      "trust in the author"
+    ],
+    "dependencies": [
+      "The writer knows which limits change action"
+    ],
+    "validation": "Randomize the same limit to in-sentence, next-paragraph and limitations-section positions. Promote only if delayed retelling and case judgment improve."
+  },
+  {
+    "key": "G-P4",
+    "name": "Fenced digression",
+    "purpose": "Keep a good story that does not carry the argument.",
+    "problem": "An appealing aside is absorbed as if it were a premise.",
+    "audience": "General readers of long explanation",
+    "genres": [
+      "feature",
+      "textbook",
+      "long-form essay"
+    ],
+    "mechanism": "A visible boundary tells the reader that the line of reasoning has paused.",
+    "structure": "Finish the reasoning step. Set the aside in a box or a titled short section named for its own topic. Restart the argument by repeating its last claim.",
+    "example": "In a hypothetical piece on why bridges need expansion joints, the story of a painter employed on one bridge for thirty years sits in a box titled \"The painter,\" after the paragraph on thermal movement is complete.",
+    "counterexample": "The painter opens the section on thermal movement and the physics arrives in paragraph five.",
+    "failure_conditions": "Procedures, warnings and screens read by voice where a box has no audible boundary; an aside that is longer than the section it interrupts.",
+    "evidence": [
+      "G-04",
+      "G-05"
+    ],
+    "contradictory_evidence": [
+      "G-03"
+    ],
+    "contradictory_note": "Narrative is remembered well, so a story that carries the causal point should be in the main text.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "transfer question on the main mechanism",
+      "recall of the aside",
+      "interest rating"
+    ],
+    "dependencies": [
+      "Accessible markup for the boundary"
+    ],
+    "validation": "Replicate G-05 with voluntary adult readers and a completion measure. Kill if transfer matches the unfenced version."
+  },
+  {
+    "key": "G-P5",
+    "name": "Retell before you trust the rating",
+    "purpose": "Find out whether a draft was understood.",
+    "problem": "Test readers say it was clear and the writer stops there.",
+    "audience": "Writers and editors testing a draft",
+    "genres": [
+      "any explanatory text"
+    ],
+    "mechanism": "Producing an explanation exposes gaps that a rating hides, especially after a delay.",
+    "structure": "Collect the rating. Take the text away. Later, ask for the main claim and its reason in the reader's own words, then pose one new case. Record the three scores in separate columns.",
+    "example": "Hypothetical test of a leave policy: rating question, then the next day, \"Sam started in April and wants two weeks in June. What can Sam take, and why?\"",
+    "counterexample": "\"On a scale of 1 to 5, how clear was this policy?\"",
+    "failure_conditions": "Texts used as reference, where finding the rule matters more than recalling it; literary work whose aim is not a retellable claim.",
+    "evidence": [
+      "G-01",
+      "G-13",
+      "G-25"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "Metacomprehension accuracy is within readers across texts; averaged ratings may still rank drafts usefully.",
+    "maturity": "human-observational",
+    "outcome_measures": [
+      "case accuracy",
+      "accuracy of retelling against a fixed key",
+      "confidence minus accuracy"
+    ],
+    "dependencies": [
+      "A scoring key written before testing"
+    ],
+    "validation": "Compare whether ratings or retellings from eight readers better predict case accuracy in a fresh sample of 60. Kill if ratings predict as well."
+  },
+  {
+    "key": "G-P6",
+    "name": "Door for newcomers",
+    "purpose": "Serve novices without making experts read a primer.",
+    "problem": "One level of explanation either strands or slows part of the audience.",
+    "audience": "Mixed expertise, unknown share",
+    "genres": [
+      "documentation",
+      "technical article",
+      "policy memo"
+    ],
+    "mechanism": "A short prerequisite with a clear label lets each reader choose support; the default leans to support because its absence costs novices more.",
+    "structure": "State the prerequisite as a task or fact, not as a kind of person. Link or fold the explanation at first use. Keep the main line complete without it.",
+    "example": "\"This page uses database transactions. If you have not used a rollback before, the four-paragraph note at the end covers what you need.\"",
+    "counterexample": "\"As every competent engineer knows, a transaction is simply a unit of work.\"",
+    "failure_conditions": "Print without room for the note; critical steps, which must never sit behind a fold; readers who overrate their own knowledge.",
+    "evidence": [
+      "G-09",
+      "G-11",
+      "G-12"
+    ],
+    "contradictory_evidence": [
+      "G-01"
+    ],
+    "contradictory_note": "Readers judge their own understanding poorly, so self-selection may send the wrong people past the door.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "novice case accuracy",
+      "expert time to answer",
+      "whether those who needed the note opened it",
+      "perceived respect"
+    ],
+    "dependencies": [
+      "A usable link or fold with keyboard and screen-reader support"
+    ],
+    "validation": "Measure knowledge first, then randomize inline explanation, optional note, or none. Kill if most low-knowledge readers skip the note and fail the case."
+  }
+]
