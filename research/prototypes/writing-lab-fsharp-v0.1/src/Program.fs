@@ -63,4 +63,7 @@ let private headlineCalibration (csv: string) (outDir: string) =
 let main argv =
     match List.ofArray argv with
     | [ "headlines"; csv; outDir ] -> headlineCalibration csv outDir; 0
+    | [ "calibrate"; packs; outDir ] -> Runs.calibration packs outDir; 0
+    | [ "voice"; books; outDir ] -> Runs.voice books outDir; 0
+    | [ "qualifiers"; fixture; outDir ] -> Runs.qualifiers fixture outDir; 0
     | _ -> eprintfn "usage: headlines CSV OUTDIR"; 2

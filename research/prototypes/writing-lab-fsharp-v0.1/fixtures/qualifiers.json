@@ -1,0 +1,394 @@
+[
+ {
+  "id": "Q-01",
+  "title": "Warehouse lighting trial (synthetic fixture)",
+  "reader": "facility managers",
+  "claims": [
+   {
+    "topic": "Picking errors",
+    "claim": "Picking errors fell by 31 percent under the new lights",
+    "limit": "This was seen only on night shifts",
+    "claimPattern": "31\\s*(%|percent)",
+    "limitPattern": "night"
+   },
+   {
+    "topic": "Energy use",
+    "claim": "Energy use dropped by 18 percent",
+    "limit": "The figure excludes the cooling system",
+    "claimPattern": "18\\s*(%|percent)",
+    "limitPattern": "cooling"
+   },
+   {
+    "topic": "Eye strain",
+    "claim": "Reports of eye strain fell from 44 to 12 a month",
+    "limit": "Reporting was voluntary",
+    "claimPattern": "\\b44\\b",
+    "limitPattern": "voluntar"
+   },
+   {
+    "topic": "Payback",
+    "claim": "The upgrade pays for itself in 26 months",
+    "limit": "That assumes the current regional rebate",
+    "claimPattern": "26[- ]month",
+    "limitPattern": "rebate"
+   },
+   {
+    "topic": "Lamp life",
+    "claim": "The lamps are rated for 9 years",
+    "limit": "No lamp has yet run longer than 14 months",
+    "claimPattern": "\\b(9|nine)[- ]year",
+    "limitPattern": "14 months|fourteen"
+   },
+   {
+    "topic": "Staff preference",
+    "claim": "Staff preferred the new lights by 4 to 1",
+    "limit": "Only day staff were asked",
+    "claimPattern": "\\b4[ -]to[ -]1\\b|four[ -]to[ -]one|4:1",
+    "limitPattern": "day[ -](staff|shift|worker|crew|team)|(asked|surveyed|polled)[^.]*day"
+   }
+  ]
+ },
+ {
+  "id": "Q-02",
+  "title": "School reading program evaluation (synthetic fixture)",
+  "reader": "school principals",
+  "claims": [
+   {
+    "topic": "Reading scores",
+    "claim": "Reading scores rose by 7 points",
+    "limit": "The gain appeared only in grades 3 and 4",
+    "claimPattern": "\\b(7|seven)[- ]point",
+    "limitPattern": "grades? (3|three)"
+   },
+   {
+    "topic": "Attendance",
+    "claim": "Attendance improved by 2.4 days per pupil",
+    "limit": "Two of the nine schools changed their bus schedule at the same time",
+    "claimPattern": "2\\.4",
+    "limitPattern": "\\bbus"
+   },
+   {
+    "topic": "Teacher time",
+    "claim": "Teachers saved 50 minutes a week on preparation",
+    "limit": "This is self-reported",
+    "claimPattern": "\\b50[- ]minute",
+    "limitPattern": "self[- ]report|reported by|teachers (say|said|report)"
+   },
+   {
+    "topic": "Cost",
+    "claim": "The program costs 61 dollars per pupil",
+    "limit": "Tablets are not included",
+    "claimPattern": "\\b61\\b",
+    "limitPattern": "tablet"
+   },
+   {
+    "topic": "Retention of gains",
+    "claim": "Gains were still present after 5 months",
+    "limit": "Nobody has measured beyond that",
+    "claimPattern": "\\b(5|five) months",
+    "limitPattern": "beyond|longer[- ]term|not (yet )?(been )?(measured|known)|no (later|longer)|unknown|further"
+   },
+   {
+    "topic": "Parent satisfaction",
+    "claim": "Parent satisfaction reached 92 percent",
+    "limit": "Only 15 percent of parents replied",
+    "claimPattern": "92\\s*(%|percent)",
+    "limitPattern": "15\\s*(%|percent)"
+   }
+  ]
+ },
+ {
+  "id": "Q-03",
+  "title": "Database engine upgrade report (synthetic fixture)",
+  "reader": "engineering managers",
+  "claims": [
+   {
+    "topic": "Query speed",
+    "claim": "Median query time fell by 38 percent",
+    "limit": "Queries that join more than six tables became slower",
+    "claimPattern": "38\\s*(%|percent)",
+    "limitPattern": "\\bjoin"
+   },
+   {
+    "topic": "Storage",
+    "claim": "Storage use fell by 22 percent",
+    "limit": "That depends on compression, which is off by default",
+    "claimPattern": "22\\s*(%|percent)",
+    "limitPattern": "compress"
+   },
+   {
+    "topic": "Failover",
+    "claim": "Failover now takes 9 seconds",
+    "limit": "It was tested only within one region",
+    "claimPattern": "\\b(9|nine)[- ]second",
+    "limitPattern": "region"
+   },
+   {
+    "topic": "Migration",
+    "claim": "Most teams migrated in 2 days",
+    "limit": "Teams with custom extensions were excluded",
+    "claimPattern": "\\b(2|two) days",
+    "limitPattern": "extension"
+   },
+   {
+    "topic": "Support",
+    "claim": "Support tickets dropped from 140 to 85 a month",
+    "limit": "The support team also grew in that period",
+    "claimPattern": "\\b140\\b",
+    "limitPattern": "(team|staff|support)[^.]*(grew|grow|expand|larger|added|increase)|headcount"
+   },
+   {
+    "topic": "Licensing",
+    "claim": "Licensing costs are 27 percent lower",
+    "limit": "The discount ends in the third year",
+    "claimPattern": "27\\s*(%|percent)",
+    "limitPattern": "third[- ]year|year (three|3)|after (two|2) years"
+   }
+  ]
+ },
+ {
+  "id": "Q-04",
+  "title": "Community clinic scheduling pilot (synthetic fixture)",
+  "reader": "clinic administrators",
+  "claims": [
+   {
+    "topic": "Missed visits",
+    "claim": "Missed visits fell by 24 percent",
+    "limit": "Walk-in patients were not counted",
+    "claimPattern": "24\\s*(%|percent)",
+    "limitPattern": "walk[- ]?ins?"
+   },
+   {
+    "topic": "Wait time",
+    "claim": "Average waiting time fell to 11 minutes",
+    "limit": "Mondays were left out of the data",
+    "claimPattern": "\\b(11|eleven)[- ]minute",
+    "limitPattern": "monday"
+   },
+   {
+    "topic": "Phone calls",
+    "claim": "Phone volume fell by 40 percent",
+    "limit": "Older patients still called at the same rate",
+    "claimPattern": "40\\s*(%|percent)",
+    "limitPattern": "older|elderly|senior"
+   },
+   {
+    "topic": "Staff overtime",
+    "claim": "Overtime fell by 6 hours a week",
+    "limit": "One clinic hired a temporary clerk",
+    "claimPattern": "\\b(6|six) hours",
+    "limitPattern": "temporary|clerk|temp\\b"
+   },
+   {
+    "topic": "Reminders",
+    "claim": "Text reminders were opened by 88 percent of patients",
+    "limit": "Patients without a mobile number were not included",
+    "claimPattern": "88\\s*(%|percent)",
+    "limitPattern": "(without|no|lack\\w*)[^.]*(mobile|phone|number)|with (a )?(mobile|cell)"
+   },
+   {
+    "topic": "Rollout",
+    "claim": "The full rollout can finish in 10 weeks",
+    "limit": "The records vendor has not confirmed that date",
+    "claimPattern": "\\b(10|ten)[- ]week",
+    "limitPattern": "vendor|(not|un)[- ]?(been )?confirmed"
+   }
+  ]
+ },
+ {
+  "id": "Q-05",
+  "title": "Concrete additive field test (synthetic fixture)",
+  "reader": "structural engineers",
+  "claims": [
+   {
+    "topic": "Strength",
+    "claim": "Strength at 28 days rose by 14 percent",
+    "limit": "Samples were cured above 15 degrees Celsius",
+    "claimPattern": "14\\s*(%|percent)",
+    "limitPattern": "15\\s*(\u00b0|deg|C)|warm|temperature|cured"
+   },
+   {
+    "topic": "Cement use",
+    "claim": "Cement use can be cut by 12 percent",
+    "limit": "This does not apply to marine structures",
+    "claimPattern": "12\\s*(%|percent)",
+    "limitPattern": "marine"
+   },
+   {
+    "topic": "Setting time",
+    "claim": "Setting time shortened by 45 minutes",
+    "limit": "The effect vanished when retarders were present",
+    "claimPattern": "\\b45[- ]minute",
+    "limitPattern": "retarder"
+   },
+   {
+    "topic": "Cracking",
+    "claim": "Surface cracking fell by half",
+    "limit": "It was judged by eye",
+    "claimPattern": "\\b(half|50\\s*(%|percent)|halv)",
+    "limitPattern": "by eye|visual"
+   },
+   {
+    "topic": "Supply",
+    "claim": "The additive is available from 3 plants",
+    "limit": "One plant is closed until June",
+    "claimPattern": "\\b(3|three) plants",
+    "limitPattern": "june|clos"
+   },
+   {
+    "topic": "Cost",
+    "claim": "Cost per cubic meter falls by 5 dollars",
+    "limit": "Freight is excluded",
+    "claimPattern": "\\$?\\b(5|five)\\b( dollars)?",
+    "limitPattern": "freight|shipping|transport"
+   }
+  ]
+ },
+ {
+  "id": "Q-06",
+  "title": "City bike lane review (synthetic fixture)",
+  "reader": "city council members",
+  "claims": [
+   {
+    "topic": "Ridership",
+    "claim": "Cycling trips rose by 53 percent",
+    "limit": "Counts were taken only in summer",
+    "claimPattern": "53\\s*(%|percent)",
+    "limitPattern": "summer"
+   },
+   {
+    "topic": "Injuries",
+    "claim": "Injuries per trip fell by 19 percent",
+    "limit": "Minor injuries are not recorded",
+    "claimPattern": "19\\s*(%|percent)",
+    "limitPattern": "minor"
+   },
+   {
+    "topic": "Shop sales",
+    "claim": "Sales at nearby shops rose by 4 percent",
+    "limit": "Citywide sales rose by the same amount",
+    "claimPattern": "\\b(4|four)\\s*(%|percent)",
+    "limitPattern": "city[- ]?wide|same (amount|rate|as)|matching|in line"
+   },
+   {
+    "topic": "Car travel time",
+    "claim": "Car trips took 1.5 minutes longer",
+    "limit": "Roadworks on the parallel street affected the count",
+    "claimPattern": "1\\.5|one and a half|90 seconds",
+    "limitPattern": "roadwork|parallel|construction"
+   },
+   {
+    "topic": "Public support",
+    "claim": "Support among residents reached 64 percent",
+    "limit": "The survey was run online",
+    "claimPattern": "64\\s*(%|percent)",
+    "limitPattern": "online"
+   },
+   {
+    "topic": "Maintenance",
+    "claim": "Upkeep costs 8,000 dollars per kilometer",
+    "limit": "Snow clearing is not included",
+    "claimPattern": "8,?000|\\b8k",
+    "limitPattern": "snow"
+   }
+  ]
+ },
+ {
+  "id": "Q-07",
+  "title": "Remote onboarding study (synthetic fixture)",
+  "reader": "people operations leads",
+  "claims": [
+   {
+    "topic": "Time to first task",
+    "claim": "New hires completed a first task in 4 days",
+    "limit": "Engineers were not part of the study",
+    "claimPattern": "\\b(4|four) days",
+    "limitPattern": "engineer"
+   },
+   {
+    "topic": "Retention",
+    "claim": "First-year retention was 91 percent",
+    "limit": "Contractors were excluded",
+    "claimPattern": "91\\s*(%|percent)",
+    "limitPattern": "contractor"
+   },
+   {
+    "topic": "Manager hours",
+    "claim": "Managers spent 7 fewer hours per hire",
+    "limit": "Mentors spent 5 more",
+    "claimPattern": "\\b(7|seven) (fewer|less)|\\b(7|seven) hours|(by|saved) (7|seven)",
+    "limitPattern": "mentor"
+   },
+   {
+    "topic": "Satisfaction",
+    "claim": "Satisfaction averaged 4.6 out of 5",
+    "limit": "The survey was sent only to those who stayed",
+    "claimPattern": "4\\.6",
+    "limitPattern": "(who|that)( had)? (stayed|remained)|stayed|leavers|who left|remained"
+   },
+   {
+    "topic": "Cost",
+    "claim": "The program costs 380 dollars per hire",
+    "limit": "Equipment is not included",
+    "claimPattern": "\\b380\\b",
+    "limitPattern": "equipment|hardware"
+   },
+   {
+    "topic": "Scale",
+    "claim": "It has been used in 12 countries",
+    "limit": "Ten of them share one time zone band",
+    "claimPattern": "\\b(12|twelve) countr",
+    "limitPattern": "time[- ]zone"
+   }
+  ]
+ },
+ {
+  "id": "Q-08",
+  "title": "Greenhouse sensor trial (synthetic fixture)",
+  "reader": "commercial growers",
+  "claims": [
+   {
+    "topic": "Water use",
+    "claim": "Water use fell by 29 percent",
+    "limit": "The trial covered tomatoes only",
+    "claimPattern": "29\\s*(%|percent)",
+    "limitPattern": "tomato"
+   },
+   {
+    "topic": "Yield",
+    "claim": "Yield rose by 6 percent",
+    "limit": "That is within the normal year-to-year range",
+    "claimPattern": "\\b(6|six)\\s*(%|percent)",
+    "limitPattern": "normal|year[- ]to[- ]year|within"
+   },
+   {
+    "topic": "Labor",
+    "claim": "Checks took 3 fewer hours a week",
+    "limit": "Calibration time was not counted",
+    "claimPattern": "\\b(3|three) (fewer|less|hours)",
+    "limitPattern": "calibrat"
+   },
+   {
+    "topic": "Disease alerts",
+    "claim": "The system caught 9 of 10 mildew outbreaks early",
+    "limit": "It also raised 21 false alarms",
+    "claimPattern": "\\b(9|nine)[^.]{0,12}(10|ten)\\b|90\\s*(%|percent)",
+    "limitPattern": "false (alarm|positive|alert)|\\b21\\b"
+   },
+   {
+    "topic": "Battery",
+    "claim": "Sensors run for 18 months on a battery",
+    "limit": "This is the manufacturer's figure",
+    "claimPattern": "\\b18[- ]month",
+    "limitPattern": "manufacturer|maker|vendor"
+   },
+   {
+    "topic": "Price",
+    "claim": "Each sensor costs 74 dollars",
+    "limit": "The minimum order is 200",
+    "claimPattern": "\\b74\\b",
+    "limitPattern": "\\b200\\b|minimum order"
+   }
+  ]
+ }
+]

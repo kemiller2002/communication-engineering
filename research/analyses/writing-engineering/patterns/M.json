@@ -1,0 +1,259 @@
+[
+  {
+    "key": "M-P1",
+    "name": "Bounded incident update",
+    "purpose": "Let an affected person decide what to do now while the cause is still open.",
+    "problem": "Updates either speculate about cause or say only that the team is aware and working hard.",
+    "audience": "People who depend on a service during a disruption",
+    "genres": [
+      "incident update",
+      "outage notice",
+      "service status"
+    ],
+    "mechanism": "A stated boundary replaces general caution: what works, what does not, what was checked, what is unknown, and when the next statement comes.",
+    "structure": "Time stamp; affected and unaffected functions; what the reader should do; what is known and how; what is not known; next update time; owner. The last message closes the incident and links the review.",
+    "example": "Synthetic incident. 14:20. Renewals made since 13:05 may not have been saved. Searching and holds work. If a loan is due today, you do not need to act: due dates have been moved to Friday. We do not yet know why saves are failing. Next update at 15:00, even if nothing has changed. Library Systems desk.",
+    "counterexample": "We are experiencing some issues and our team is working hard to resolve them. We appreciate your patience.",
+    "failure_conditions": "Fails when the update time is missed, when the action has not been verified, or when an unaffected function is listed from assumption. Not for authorizing emergency action.",
+    "evidence": [
+      "M-16",
+      "M-31",
+      "M-33",
+      "M-13"
+    ],
+    "contradictory_evidence": [
+      "M-19"
+    ],
+    "contradictory_note": "Behavior can change without understanding, so compliance with the action does not prove that the state was understood. No experiment on outage updates was found.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "correct action",
+      "correct statement of what is unknown",
+      "repeat contacts",
+      "false belief about cause"
+    ],
+    "dependencies": [
+      "verified state",
+      "named owner",
+      "permission to publish"
+    ],
+    "validation": "Randomize readers of a synthetic outage to a bounded update or a reassurance update; score action, stated unknowns and false certainty. Kill it if error rates do not differ."
+  },
+  {
+    "key": "M-P2",
+    "name": "Correction that names the error",
+    "purpose": "Replace a wrong statement in the reader model, not only on the page.",
+    "problem": "Corrections announce a revision without saying what was wrong or who is affected.",
+    "audience": "Readers who may have acted on the earlier version",
+    "genres": [
+      "correction notice",
+      "errata",
+      "changelog",
+      "updated research finding"
+    ],
+    "mechanism": "The wrong claim is restated next to its replacement, with the reason and consequence, so the reader can find and revise what they concluded.",
+    "structure": "What we said; what is correct; who should do something; how it was found; what remains unverified; date, version and owner.",
+    "example": "Synthetic notice. Version 3 of this guide said backups run hourly. They run daily. If you set a recovery target of one hour from that sentence, it is not being met. A reader found the error by comparing the guide with the scheduler. We have rechecked the other intervals in section 4 and not the rest of the guide.",
+    "counterexample": "This page has been updated for accuracy.",
+    "failure_conditions": "Do not repeat private, defamatory or dangerous wording in full. A trivial typo needs a version record, not a public notice.",
+    "evidence": [
+      "M-29",
+      "M-30",
+      "M-15"
+    ],
+    "contradictory_evidence": [
+      "M-14"
+    ],
+    "contradictory_note": "Disclosure read as a tactic can lose its benefit; practitioner advice warns against repeating errors, and only one laboratory record here opposes it.",
+    "maturity": "human-causal for restating the error in laboratory reports; conjecture for product documentation",
+    "outcome_measures": [
+      "corrected belief",
+      "correct downstream action",
+      "continued use of the old claim"
+    ],
+    "dependencies": [
+      "affected-artifact map",
+      "materiality decision",
+      "approval to publish"
+    ],
+    "validation": "Give readers a false claim, then a restating or nonspecific correction a week later; test inference and action, not recall of the notice."
+  },
+  {
+    "key": "M-P3",
+    "name": "Refusal with reason and room",
+    "purpose": "Let a refused person understand the decision and use what freedom remains.",
+    "problem": "Refusals hide the decision behind praise or end with a sales pitch.",
+    "audience": "Applicants, customers and colleagues receiving a no",
+    "genres": [
+      "refusal",
+      "declined request",
+      "complaint response"
+    ],
+    "mechanism": "The reader is given the reason and the remaining options. Placement is left to convention because evidence does not favor a buffer.",
+    "structure": "Decision and true reason within the first two sentences; what was considered; realistic alternative or appeal; a plain close.",
+    "example": "Hypothetical. We cannot refund the March booking, because the cancellation came after the date in the terms you accepted. You can move it once, without a fee, to any date before December. If you think the cancellation date in our record is wrong, send the confirmation email and I will check it against the log.",
+    "counterexample": "Thank you so much for being a valued guest. We truly appreciate your understanding, and we hope to welcome you again soon with our exciting winter offers.",
+    "failure_conditions": "Fails when the alternative is not real, when the reason is confidential and is replaced by an invented one, or when a regulated notice has required wording.",
+    "evidence": [
+      "M-17"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "The refusal evidence is a null on buffers. It does not show that a direct opening is better.",
+    "maturity": "human-causal for the null on buffers in US student samples; practitioner for the rest",
+    "outcome_measures": [
+      "decision understood",
+      "options recalled",
+      "perceived fairness",
+      "further correspondence"
+    ],
+    "dependencies": [
+      "authority to decide",
+      "verified terms"
+    ],
+    "validation": "Cross reason (present or absent) with alternative (present or absent) in the target locale, with native review of register. Kill the pattern if options do not improve understanding or fairness."
+  },
+  {
+    "key": "M-P4",
+    "name": "Repair before regret",
+    "purpose": "Offer accountability the organization can keep.",
+    "problem": "Repeated warm apologies promise improvement that has not happened.",
+    "audience": "Someone harmed or inconvenienced by an established failure",
+    "genres": [
+      "apology",
+      "service recovery",
+      "relationship repair"
+    ],
+    "mechanism": "Completed remedy signals reform; an unkept promise raises the expectation that the next failure breaks.",
+    "structure": "Specific act and its effect; responsibility at the level the facts support; what has already changed; what the reader is owed; no promise beyond the control of the sender.",
+    "example": "Hypothetical. We sent your records to the wrong clinic on May 6. The clinic has confirmed in writing that it deleted them. From today a second person checks the address before release. You do not need to do anything, and you can still file a complaint with the office named below.",
+    "counterexample": "We are deeply sorry and are committed to doing better in the future.",
+    "failure_conditions": "Fails when facts are disputed, when the fault recurs, or when an admission has legal effect that no specialist has reviewed.",
+    "evidence": [
+      "M-11",
+      "M-12",
+      "M-09"
+    ],
+    "contradictory_evidence": [
+      "M-10",
+      "M-34"
+    ],
+    "contradictory_note": "A Swedish vignette study favored denial for integrity violations even with strong evidence, and honor-culture readers may perceive less remorse. Neither justifies a false denial.",
+    "maturity": "human-causal in vignettes for reform signals; conjecture for high-stakes harm",
+    "outcome_measures": [
+      "remedy used",
+      "recurrence belief",
+      "warranted trust after later facts"
+    ],
+    "dependencies": [
+      "established facts",
+      "completed remedy",
+      "specialist review where consequential"
+    ],
+    "validation": "Field test on recurring low-stakes failures: remedy only, remedy plus apology, apology only; follow for 90 days including second failures."
+  },
+  {
+    "key": "M-P5",
+    "name": "Source packet for translation",
+    "purpose": "Carry meaning, not wording, into another language.",
+    "problem": "A polished English page is sent to a translation engine and approved because the output reads well.",
+    "audience": "Writers, translators and in-language reviewers",
+    "genres": [
+      "localization",
+      "multilingual instructions",
+      "notices"
+    ],
+    "mechanism": "Intent, fixed terms and high-risk units are declared, so a reviewer can check them separately from fluency.",
+    "structure": "Purpose and reader action; fixed terms with definitions; units that must survive (negation, number, condition, deadline); figurative lines with literal intent; locale; separate sign-off for accuracy, naturalness, terms and suitability.",
+    "example": "Source line: Do not restart the pump unless the gauge reads below 2. Intent: restarting above 2 can cause injury. Must survive: not, unless, below 2. Do not localize the number. Reviewer: trained operator who reads the target language.",
+    "counterexample": "The Spanish looked fluent and the back-translation was close, so we shipped all six languages.",
+    "failure_conditions": "Fails when no qualified reader of the target language exists. Mark that locale unsupported.",
+    "evidence": [
+      "M-07",
+      "M-06",
+      "M-08"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "At the document level, error rates differed by language, so a pass in one locale transfers nothing.",
+    "maturity": "human-observational",
+    "outcome_measures": [
+      "document-level unit loss",
+      "task success by target-language readers",
+      "reviewer disagreement"
+    ],
+    "dependencies": [
+      "qualified reviewers",
+      "version control"
+    ],
+    "validation": "Seed 40 instruction sets with declared units, translate with and without the packet, and have blind reviewers count lost units per document."
+  },
+  {
+    "key": "M-P6",
+    "name": "Error message judged by the next attempt",
+    "purpose": "Get the user from a rejected input to an accepted one.",
+    "problem": "Error copy is rated for friendliness while the same error recurs.",
+    "audience": "People completing a form or operation",
+    "genres": [
+      "UI error",
+      "validation message",
+      "permission message"
+    ],
+    "mechanism": "The message names the field, the rule and a known fix, and preserves entered work. The interface supplies visual direction.",
+    "structure": "What was not accepted; the rule in the user terms; a valid example or action; what was kept; where to get help.",
+    "example": "Card expiry must be a future date. You entered 04/24. The rest of the form is saved.",
+    "counterexample": "Oops! Something went wrong on our side. Please try again.",
+    "failure_conditions": "Fails when the system does not know the true cause, or when the hint would reveal secure information. Then say that the cause is unknown.",
+    "evidence": [
+      "M-32",
+      "M-19"
+    ],
+    "contradictory_evidence": [
+      "M-20"
+    ],
+    "contradictory_note": "Clearer compiler messages gave no measurable benefit in one course, so the pattern must be tested per task.",
+    "maturity": "human-causal for a bundled browser-warning redesign; practitioner for the wording itself",
+    "outcome_measures": [
+      "success on next attempt",
+      "repeat of the same error",
+      "abandonment",
+      "comprehension of cause"
+    ],
+    "dependencies": [
+      "actual UI state",
+      "accessible error association"
+    ],
+    "validation": "A/B test on one form with next-attempt success as the only primary outcome."
+  },
+  {
+    "key": "M-P7",
+    "name": "Say the inference aloud",
+    "purpose": "Adapt a written argument for listeners who cannot reread.",
+    "problem": "A speech is a memo read out, with the conclusion left for the audience to assemble.",
+    "audience": "Live or recorded listeners, including people using captions",
+    "genres": [
+      "speech",
+      "talk script",
+      "voiceover"
+    ],
+    "mechanism": "Listening matches reading on literal content and lags on inference, so the script states the link that a page could leave implicit.",
+    "structure": "One claim; the fact; the sentence that joins them; a restatement at the turn; numbers rounded aloud and exact in the handout.",
+    "example": "Written: Repairs fell 12 percent; the budget did not. Spoken: We did fewer repairs last year. Twelve percent fewer. We did not spend less. So each repair cost us more, and that is what I want to talk about.",
+    "counterexample": "Reading the written version at speed and adding a joke.",
+    "failure_conditions": "Fails when repetition crowds out content or when the text will mostly be read. Timing claims need a rehearsal.",
+    "evidence": [
+      "M-22"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "The meta-analysis compared the same text in two modes. It did not test text rewritten for speech.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "inference questions after listening",
+      "recall after a day",
+      "caption comprehension"
+    ],
+    "dependencies": [
+      "handout or transcript",
+      "rehearsal"
+    ],
+    "validation": "Same argument, two scripts (inference stated or implied), listeners randomized; score inference, not enjoyment."
+  }
+]

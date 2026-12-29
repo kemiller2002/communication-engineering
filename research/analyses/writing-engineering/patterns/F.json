@@ -1,0 +1,285 @@
+[
+  {
+    "key": "F-P1",
+    "name": "Bound claim",
+    "purpose": "Let a finding travel without losing the limit that makes it true.",
+    "problem": "Posts are excerpted, screenshotted and reshared unread, so a qualification placed later or behind a link disappears.",
+    "audience": "Professionals who will see one sentence of the work",
+    "genres": [
+      "LinkedIn post",
+      "X post",
+      "X thread",
+      "newsletter item"
+    ],
+    "mechanism": "The claim and the limit share a sentence or adjacent sentences, so any realistic excerpt carries both. A number states the limit where one exists.",
+    "structure": "Scope, then result, then the boundary most likely to be crossed, then the source.",
+    "example": "We ran three preregistered benchmarks of our own diagnostic framework, EDF. It did not improve the diagnoses language models made. Whether it helps people is still untested.",
+    "counterexample": "We benchmarked our diagnostic framework. It doesn't work. (Shorter, and false: the tests did not cover people.)",
+    "failure_conditions": "Fails when a finding has several limits of equal weight. That finding needs an article, not a post. Fails when the limit is written as a vague 'may' in place of a scope or number.",
+    "evidence": [
+      "F-13",
+      "F-14",
+      "F-15",
+      "F-16",
+      "F-17"
+    ],
+    "contradictory_evidence": [
+      "F-18"
+    ],
+    "contradictory_note": "Confident sources are more credible until an error is found, so a bound claim may look weaker in the short term.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "Percent of readers who, after one reading, state both the result and its limit correctly",
+      "Percent who wrongly extend the result"
+    ],
+    "dependencies": [
+      "A frozen evidence ledger"
+    ],
+    "validation": "Randomize readers to bound and unbound versions of the same finding, then ask what was found and for whom. Kill it if overextension does not fall, or if recall of the main result falls by more than 10 points."
+  },
+  {
+    "key": "F-P2",
+    "name": "Changed-mind trace",
+    "purpose": "Show expertise through a judgment that evidence altered.",
+    "problem": "Lessons-learned posts state the conclusion and hide the reasoning, so an expert's post reads like anyone's.",
+    "audience": "Technical peers and prospective clients judging how the author thinks",
+    "genres": [
+      "LinkedIn post",
+      "article",
+      "newsletter item"
+    ],
+    "mechanism": "A reader can assess a decision only when the prior belief, the observation and the revision are visible.",
+    "structure": "What we expected, in one sentence. What we saw, with its source. What changed, and what did not.",
+    "example": "Hypothetical, usable only if the author confirms the belief: 'I expected EDF to improve the diagnoses language models made. In three preregistered benchmarks it did not. I no longer say that it does, and I still do not know whether it helps people.'",
+    "counterexample": "I used to think frameworks mattered. Then I learned that people matter more.",
+    "failure_conditions": "Fails when the change of mind is invented for the narrative, or when the earlier belief is a straw man nobody held. Needs the author's confirmation that they held the belief.",
+    "evidence": [
+      "F-19",
+      "F-02"
+    ],
+    "contradictory_evidence": [
+      "F-20"
+    ],
+    "contradictory_note": "A correction of a published error costs a little trust compared with no error coming to light.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "Blind peer rating of the author's judgment",
+      "Replies that engage with the reasoning"
+    ],
+    "dependencies": [
+      "Author confirmation",
+      "Bound claim"
+    ],
+    "validation": "Peers rate matched posts, trace against conclusion only, on 'I could tell how this person decides'. Kill it if ratings do not differ, or if perceived competence drops."
+  },
+  {
+    "key": "F-P3",
+    "name": "Question that costs something",
+    "purpose": "Invite replies the author can use.",
+    "problem": "Closing questions are often decoration ('What do you think?'), and platforms and readers treat requests for engagement with suspicion.",
+    "audience": "People who have direct experience the author lacks",
+    "genres": [
+      "LinkedIn post",
+      "X post",
+      "community post"
+    ],
+    "mechanism": "A specific gap tells the right reader that their knowledge is needed and tells everyone else they need not perform.",
+    "structure": "State what is known, name the one thing that is not, say who would know and what an answer would change.",
+    "example": "If your agents share a repository, where has 'saved' turned out to mean only 'saved on this machine'? A real case would tell us which checkpoint rule to test first.",
+    "counterexample": "Agree? Comment CHECKPOINT and I'll send you the guide.",
+    "failure_conditions": "Fails when the author does not intend to read and answer replies. On LinkedIn a closing question went with slightly less engagement, so use it for the answers and not for reach.",
+    "evidence": [
+      "F-04",
+      "F-05",
+      "F-06"
+    ],
+    "contradictory_evidence": [
+      "F-04"
+    ],
+    "contradictory_note": "Closing questions had a coefficient of -0.06 on log engagement within authors.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "Replies containing a first-hand case, counted by two coders",
+      "Number of replies that change a record or a plan"
+    ],
+    "dependencies": [
+      "Someone assigned to answer"
+    ],
+    "validation": "Alternate specific and generic questions across 20 comparable posts and count replies with first-hand cases. Kill it if the specific form does not yield more."
+  },
+  {
+    "key": "F-P4",
+    "name": "Publishable null",
+    "purpose": "Report work that did not succeed, at normal length and without theater.",
+    "problem": "Failed results go unpublished or are dressed up as inspiring stories, so the reader's picture of what works is too rosy.",
+    "audience": "Practitioners deciding whether to try the same thing",
+    "genres": [
+      "LinkedIn post",
+      "X thread",
+      "research update",
+      "article"
+    ],
+    "mechanism": "An unfavorable result about the author's own product is information a reader cannot easily get elsewhere, and it lets them check whether the author reports against interest.",
+    "structure": "What was tried, on what, compared with what. The result. What the result does not rule out. What will be done differently.",
+    "example": "EDF asks for observations, competing hypotheses, evidence, contradictions and unknowns, each recorded separately. In our three preregistered benchmarks, language models diagnosed no better with it.",
+    "counterexample": "We failed. And it was the best thing that ever happened to us.",
+    "failure_conditions": "Fails when the test was too weak to detect a useful effect and the post says 'no effect'. Say 'we could not detect one'. Fails when a client could be identified.",
+    "evidence": [
+      "F-19",
+      "F-21"
+    ],
+    "contradictory_evidence": [
+      "F-20"
+    ],
+    "contradictory_note": "Correcting a claim lowers trust slightly against a control group that saw no correction.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "Reader's calibrated estimate of the product's value",
+      "Trust in the author's next favorable claim"
+    ],
+    "dependencies": [
+      "Bound claim",
+      "Owner approval"
+    ],
+    "validation": "Show readers a favorable claim by the same author with and without an earlier null report. Kill it if trust in the later claim does not rise."
+  },
+  {
+    "key": "F-P5",
+    "name": "Ledger before channel",
+    "purpose": "Produce several channel versions of one finding without letting any version claim more.",
+    "problem": "Each version is usually rewritten from the previous one, so qualifications erode step by step.",
+    "audience": "Writers and agents adapting research for several channels",
+    "genres": [
+      "LinkedIn post",
+      "X post",
+      "X thread",
+      "newsletter",
+      "article",
+      "site copy"
+    ],
+    "mechanism": "Every version is written from the same frozen list of claims, limits and prohibited inferences, never from another version. Checking is then a comparison with a list.",
+    "structure": "One ledger: claim, population, number, limit that must travel, inference that must not be drawn, source. Then a separate argument for each channel, chosen by what that reader has to decide.",
+    "example": "Ledger row: 'Doubling length went with 24% more engagement within author. Must travel: observational, engagement only. Must not say: longer posts are better.'",
+    "counterexample": "Write the article, summarize it for LinkedIn, then cut the LinkedIn post to 280 characters.",
+    "failure_conditions": "Costs more than it returns for a single informal post. Fails if the ledger itself is wrong, because every channel then repeats the error.",
+    "evidence": [
+      "F-13",
+      "F-14",
+      "F-15"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "No study retrieved compares this workflow with serial shortening.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "Unsupported or overextended claims per version",
+      "Editor minutes per version"
+    ],
+    "dependencies": [
+      "Verified source"
+    ],
+    "validation": "Have writers or models produce five versions of ten findings by each route. Blind raters count lost limits. Kill it if the counts are equal."
+  },
+  {
+    "key": "F-P6",
+    "name": "Thread of whole posts",
+    "purpose": "Use a thread when the argument has separable steps.",
+    "problem": "Threads are often an article cut at the character limit, so a shared middle post is meaningless or misleading.",
+    "audience": "X readers who may meet any single post first",
+    "genres": [
+      "X thread"
+    ],
+    "mechanism": "Each post is a complete claim with its own subject and scope, so the ranking and resharing of single posts does not distort it.",
+    "structure": "First post: the whole finding with its limit. Middle posts: one step each, naming the subject again. Last post: consequence and source.",
+    "example": "The benchmarks tested language models. We have not yet tested whether EDF helps a person diagnose better, so they are no evidence for that and none against it.",
+    "counterexample": "But here is where it gets interesting. (3/9)",
+    "failure_conditions": "Fails for arguments whose steps have no meaning apart from each other; write an article. Fails when repetition of the subject grows tedious after about six posts.",
+    "evidence": [
+      "F-08",
+      "F-09",
+      "F-14"
+    ],
+    "contradictory_evidence": [
+      "F-26"
+    ],
+    "contradictory_note": "Longer formats are now widely available on X, which weakens the case for threads.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "Percent of single posts that raters judge accurate when read alone"
+    ],
+    "dependencies": [
+      "Bound claim"
+    ],
+    "validation": "Show raters one random post from each thread. Kill it if whole-post threads are not judged more accurate alone, or if readers of the full thread understand less."
+  },
+  {
+    "key": "F-P7",
+    "name": "Swap test",
+    "purpose": "Find text that any competitor could publish.",
+    "problem": "Fluent professional prose is abundant, and posts converge on the same openings, shapes and endings.",
+    "audience": "Editors reviewing drafts",
+    "genres": [
+      "LinkedIn post",
+      "X post",
+      "article",
+      "newsletter"
+    ],
+    "mechanism": "Replacing the author, company and product with a competitor's exposes the sentences that carry no information about this author.",
+    "structure": "Swap the names. Mark each sentence that remains true and plausible. Delete it, or add the particular that makes it false for the competitor. Then label the opening, shape and ending of the last ten posts and avoid the most common.",
+    "example": "Kept: 'Praxis will not record a checkpoint unless the local commit, the checkpoint commit and the remote branch head are the same commit.'",
+    "counterexample": "Cut: 'In today's fast-moving AI landscape, trust is everything.'",
+    "failure_conditions": "Definitions and explanations of public facts survive a swap and can still be useful. Fails if writers add trivial detail just to pass.",
+    "evidence": [
+      "F-02",
+      "F-24"
+    ],
+    "contradictory_evidence": [
+      "F-04"
+    ],
+    "contradictory_note": "Engagement in one large sample went to length and solicited comments, features that need no distinctive content.",
+    "maturity": "house-preference",
+    "outcome_measures": [
+      "Blind attribution: percent of readers who can match a post to its author from a set",
+      "Reader rating of new information"
+    ],
+    "dependencies": [
+      "Source facts"
+    ],
+    "validation": "Blind readers match posts to authors before and after the test is applied. Kill it if matching does not improve."
+  },
+  {
+    "key": "F-P8",
+    "name": "Refusal gate",
+    "purpose": "Decide not to publish, and record why.",
+    "problem": "A calendar creates pressure to fill slots, which produces posts with no claim, no evidence or no owner.",
+    "audience": "Anyone running a publishing program",
+    "genres": [
+      "editorial calendar",
+      "LinkedIn post",
+      "X post",
+      "newsletter",
+      "article"
+    ],
+    "mechanism": "The default is not to publish. A draft must state who can use it and what evidence supports it, and a refusal is logged like an acceptance.",
+    "structure": "Seven reasons to refuse, checked before editing. A refusal records the reason and what would reopen the item.",
+    "example": "Refused: 'Checkpoint rule reduces lost work.' Reason: no measurement exists. Reopen when a before-and-after count of lost work is recorded.",
+    "counterexample": "It's Tuesday, so we need something about AI governance.",
+    "failure_conditions": "Fails when the gate becomes a way to avoid criticism, so that only safe pieces pass. Review refusals quarterly for that pattern.",
+    "evidence": [
+      "F-22",
+      "F-23"
+    ],
+    "contradictory_evidence": [
+      "F-04"
+    ],
+    "contradictory_note": "Authors in one dataset who posted more often also gained engagement per post, although cause was not shown.",
+    "maturity": "house-preference",
+    "outcome_measures": [
+      "Share of refusals by reason",
+      "Corrections needed per published piece"
+    ],
+    "dependencies": [
+      "Named approver"
+    ],
+    "validation": "Compare correction rate and reader-rated usefulness for two quarters with and without the gate. Kill it if neither improves."
+  }
+]

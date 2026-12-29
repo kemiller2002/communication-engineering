@@ -1,0 +1,151 @@
+[
+  {
+    "label": "WE-241",
+    "status": "partially-investigated",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-01",
+      "L-02",
+      "L-03",
+      "L-04",
+      "L-05",
+      "L-06",
+      "L-07",
+      "L-08",
+      "L-09",
+      "L-18",
+      "L-20",
+      "L-21"
+    ],
+    "finding": "US writing and editing employment is flat to slightly falling, freelance demand fell most for generic copy, and spending persists for expert collaboration and mandated work.",
+    "gap": "No revenue or market-size figures for any segment; marketing copy and governance segments rest on price pages; mostly US and UK.",
+    "next": "Look for contract-award data on plain language and documentation work."
+  },
+  {
+    "label": "WE-242",
+    "status": "partially-investigated",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-08",
+      "L-09",
+      "L-10",
+      "L-11",
+      "L-12",
+      "L-13",
+      "L-14",
+      "L-15",
+      "L-16",
+      "L-17",
+      "L-18",
+      "L-19"
+    ],
+    "finding": "Published prices were found for per-word, hourly, per-page, per-seat, per-site and per-course models.",
+    "gap": "No verified retainer or enterprise-license price; no transaction prices.",
+    "next": "Collect award values from public contract records."
+  },
+  {
+    "label": "WE-243",
+    "status": "partially-investigated",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-21",
+      "L-25",
+      "L-26"
+    ],
+    "finding": "Documentation drift is the best evidenced problem, but one survey suggests many teams already handle it within a week.",
+    "gap": "No evidence was gathered on multilingual operations or inconsistent voice, and no interviews were held.",
+    "next": "Run the interview plan in the report if the owner approves contact."
+  },
+  {
+    "label": "WE-244",
+    "status": "partially-investigated",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-11",
+      "L-12",
+      "L-13",
+      "L-14",
+      "L-15",
+      "L-16",
+      "L-17",
+      "L-24"
+    ],
+    "finding": "Polish, drafting, style checks, audits and citation checks are cheap or free; establishing what is true and what matters is not covered by the pages read.",
+    "gap": "Comparison rests on vendor pages; no tool was tested; agencies and technical authoring systems were not compared.",
+    "next": "Run two free tools on one real document set and compare their findings with a human audit."
+  },
+  {
+    "label": "WE-245",
+    "status": "experiment-designed",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-25",
+      "L-26",
+      "L-27"
+    ],
+    "finding": "The report states unit-cost assumptions and a pilot that logs time by stage.",
+    "gap": "No baseline was measured.",
+    "next": "Time three internal documents from source to approval, by stage."
+  },
+  {
+    "label": "WE-246",
+    "status": "researched",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-04",
+      "L-05",
+      "L-07",
+      "L-20",
+      "L-22",
+      "L-23",
+      "L-28",
+      "L-29"
+    ],
+    "finding": "Five opportunities are ranked on named criteria; expert evidence interviews rank first, as a hypothesis.",
+    "gap": "The ranking is desk judgment by one agent.",
+    "next": "Have an independent reviewer rank the same options from the evidence alone."
+  },
+  {
+    "label": "WE-247",
+    "status": "researched",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-19"
+    ],
+    "finding": "Of four operating models, a fixed-scope human service is the only one that can be tested without building or claiming anything unproven.",
+    "gap": "Support burden and privacy were reasoned, not measured.",
+    "next": "Revisit after a first paid pilot."
+  },
+  {
+    "label": "WE-248",
+    "status": "experiment-designed",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-27"
+    ],
+    "finding": "A break-even formula shows that saved expert time alone seldom repays the assumed fee.",
+    "gap": "Onboarding, documentation support burden and writer satisfaction were not modeled.",
+    "next": "Replace the assumptions with logged hours from a pilot."
+  },
+  {
+    "label": "WE-249",
+    "status": "partially-investigated",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md",
+      "L-26"
+    ],
+    "finding": "One vendor survey reports that 83% of teams already use agents to draft documentation updates, mostly with human review.",
+    "gap": "No study of resistance, lock-in or brand governance was retrieved; the risks listed are reasoned.",
+    "next": "Add adoption questions to the interview plan."
+  },
+  {
+    "label": "WE-250",
+    "status": "researched",
+    "artifacts": [
+      "research/frameworks/writing/COMMERCIAL-OPPORTUNITIES-REPORT.md"
+    ],
+    "finding": "Recommendation: not yet for any launch; no-go for four categories; go only for owner-approved validation.",
+    "gap": "None of the seven gates has been passed.",
+    "next": "Owner decides whether to approve the first validation step."
+  }
+]

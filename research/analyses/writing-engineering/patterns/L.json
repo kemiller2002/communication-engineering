@@ -1,0 +1,124 @@
+[
+  {
+    "key": "L-P1",
+    "name": "Proposal that opens on the buyer's decision",
+    "purpose": "Let a buyer decide whether to proceed after one page.",
+    "problem": "Proposals open with the seller's history, which now costs nothing to write and so signals little.",
+    "audience": "A buyer comparing two to four offers",
+    "genres": [
+      "proposal"
+    ],
+    "mechanism": "Stating the buyer's decision, the cost of leaving it alone and the evidence behind the plan gives the buyer something to check. Generic enthusiasm does not.",
+    "structure": "Decision the buyer faces; what we saw, with its source; what we will do; what we will not do; price and what changes it; what would make us stop; the next step.",
+    "example": "Hypothetical: 'You need to decide by March whether to rewrite the setup guide or replace it. We followed the guide on a clean machine and stopped at step 6, where it names a menu that is no longer there. For a fixed fee we will run the ten tasks your support team names and show you where each one fails.'",
+    "counterexample": "'We are a passionate team of communication experts who partner with leading organizations to unlock the power of clear content.'",
+    "failure_conditions": "Fails when the buyer has asked for a fixed response format, or when the seller has not actually examined anything and the opening is guesswork.",
+    "evidence": [],
+    "contradictory_evidence": [],
+    "contradictory_note": "No study here tests this structure. EV-PME-C-2026-0022 found that tailored written bids lost much of their value to employers after generative AI, which is why the opening must report something checkable. EV-PME-I-2026-0032 reports that relationship and expert reputation weighed most in a hypothetical choice among research agencies, so the document may matter less than who sends it.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "buyer can restate the offer and its limits",
+      "clarifying questions before a decision",
+      "accept or decline within the stated period"
+    ],
+    "dependencies": [
+      "a real examination of the buyer's material",
+      "written permission to describe it"
+    ],
+    "validation": "Give outside readers two versions of one offer, matched for facts and length. Kill the pattern if they restate the scope no more accurately."
+  },
+  {
+    "key": "L-P2",
+    "name": "Scope statement with a boundary and a trigger",
+    "purpose": "Prevent disputes about what was bought.",
+    "problem": "Scopes list activities, so nobody can tell when the work is finished or has grown.",
+    "audience": "Client sponsor and delivery lead",
+    "genres": [
+      "scope statement",
+      "statement of work"
+    ],
+    "mechanism": "A named deliverable, a countable limit and a rule for changes turn an argument about intent into a check against a number.",
+    "structure": "Deliverable; countable limit; client inputs and dates; exclusions; acceptance test; change trigger and its effect.",
+    "example": "Hypothetical: 'We will test ten tasks on version 4 of the product. We will not rewrite pages. The work is complete when each task has a pass, a fail or a blocked result with a screenshot. An eleventh task, or a new version, needs a written change.'",
+    "counterexample": "'We will provide ongoing support to improve documentation quality as needed.'",
+    "failure_conditions": "Fails in discovery work, where the count is unknown. Use a time limit and a stop point there.",
+    "evidence": [],
+    "contradictory_evidence": [],
+    "contradictory_note": "No direct evidence was found in this review. The pattern rests on contract practice.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "change requests raised before the work, not after",
+      "unbilled hours",
+      "both parties mark the same items as out of scope"
+    ],
+    "dependencies": [
+      "a countable unit",
+      "a named person who accepts the work"
+    ],
+    "validation": "Ask two people to classify 12 borderline requests as in or out of scope using each version. Keep the pattern only if agreement rises."
+  },
+  {
+    "key": "L-P3",
+    "name": "Diagnostic report that ranks by consequence",
+    "purpose": "Tell the reader what to fix first and why.",
+    "problem": "Audits list every defect at the same volume, which free tools already do.",
+    "audience": "A product or operations lead with limited time",
+    "genres": [
+      "diagnostic report",
+      "audit"
+    ],
+    "mechanism": "Tying each finding to a failed task and its consequence lets the reader set priorities without redoing the analysis.",
+    "structure": "Verdict; the few failures that matter, each with task, observation, consequence and fix; what works; method and sample; what was not tested; full log in an appendix.",
+    "example": "Hypothetical: 'Three of ten tasks failed. The costly one is password reset: the guide sends locked-out users to a page that requires them to log in. Fix this before the other two, which delay people but do not stop them.'",
+    "counterexample": "'We identified 214 issues across 80 pages, including passive voice (97), long sentences (61) and inconsistent capitalization (56).'",
+    "failure_conditions": "Fails when tasks are chosen by the auditor and not by the people who see the failures, or when the sample is too small to rank.",
+    "evidence": [
+      "L-15",
+      "L-25"
+    ],
+    "contradictory_evidence": [
+      "L-26"
+    ],
+    "contradictory_note": "Most teams in one vendor survey say docs are updated within a week, so failures of this kind may be rarer than the pattern assumes.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "share of top findings fixed in 30 days",
+      "task success before and after",
+      "reader names the first fix correctly after two minutes"
+    ],
+    "dependencies": [
+      "access to the live product",
+      "a task list from support or customers"
+    ],
+    "validation": "Compare it with a tool-generated defect list on the same documentation. Kill it if the owner fixes the same items in the same order."
+  },
+  {
+    "key": "L-P4",
+    "name": "Case study that shows its limits",
+    "purpose": "Give a buyer usable evidence from past work.",
+    "problem": "Case studies claim results the work may not have caused, and leave out what failed.",
+    "audience": "A skeptical buyer checking a claim",
+    "genres": [
+      "case study"
+    ],
+    "mechanism": "Separating what was done, what was measured and what else changed lets a reader judge whether the result would transfer.",
+    "structure": "Starting state with date; what we did; what was measured, how and by whom; what else changed; what did not work; permission and who can confirm it.",
+    "example": "Hypothetical: 'Before the change, 4 of 9 new staff finished the setup without help. After it, 7 of 9 different new staff did. The groups were small and the installer was also updated that month, so we cannot say how much came from the guide.'",
+    "counterexample": "'Our rewrite transformed onboarding and delighted users, driving a dramatic increase in productivity.'",
+    "failure_conditions": "Fails when there is no measurement or no permission to publish. Do not write one then. It may also sell less well than a bold rival.",
+    "evidence": [],
+    "contradictory_evidence": [],
+    "contradictory_note": "EV-PME commercial assessment (marketing-engineering) judges that honest limits may sell worse until proof exists. That is untested in either direction.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "reader's estimate of the effect against the measured effect",
+      "willingness to contact the reference"
+    ],
+    "dependencies": [
+      "written client permission",
+      "a baseline taken before the work"
+    ],
+    "validation": "Show readers a version with limits and one without. Keep it if their estimates move closer to the measured effect and interest does not collapse."
+  }
+]
