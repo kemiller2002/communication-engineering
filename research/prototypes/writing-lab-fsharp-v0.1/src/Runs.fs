@@ -45,10 +45,10 @@ let calibration packDir outDir =
         |> List.choose (fun (k, r) -> pinnedText r |> Option.bind Json.tryParseLoose |> Option.bind (Json.field "text") |> Option.bind Json.asString |> Option.map (fun t -> k, t))
     let textOf = Map.ofList [ for (p, w), t in bases -> (p.Id, w), t ]
     let comparisons =
-        [ for (p, w, name), t in made -> p, name, ({ Id = $"{p.Id}|{w}|{name}"; A = textOf[p.Id, w]; B = t }: Judging.Comparison)
-          for (p, w), t in bases do
-            p, "shuffled", { Id = $"{p.Id}|{w}|shuffled"; A = t; B = Calibration.shuffleParagraphs (p.Id + w) t }
-            p, "identical", { Id = $"{p.Id}|{w}|identical"; A = t; B = t } ]
+        let pair id a b : Judging.Comparison = { Id = id; A = a; B = b }
+        (made |> List.map (fun ((p, w, name), t) -> p, name, pair $"{p.Id}|{w}|{name}" textOf[p.Id, w] t))
+        @ (bases |> List.map (fun ((p, w), t) -> p, "shuffled", pair $"{p.Id}|{w}|shuffled" t (Calibration.shuffleParagraphs (p.Id + w) t)))
+        @ (bases |> List.map (fun ((p, w), t) -> p, "identical", pair $"{p.Id}|{w}|identical" t t))
         |> List.filter (fun (_, name, c) -> name = "identical" || c.A <> c.B)
     let judged =
         [ for j in judges do
