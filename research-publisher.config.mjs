@@ -19,6 +19,10 @@ export default {
       "build-reports/**",
       "fixtures/**",
       "**/archive/**",
+      // Writing campaign drafts: no person has reviewed them yet. Remove a line here
+      // to publish that folder once its documents are approved.
+      "research/frameworks/writing/**",
+      "research/analyses/writing-engineering/**",
     ],
     drafts: false,
   },

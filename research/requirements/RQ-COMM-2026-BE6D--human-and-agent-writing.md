@@ -30,7 +30,7 @@ derived_from: [INPUT-62c9cc73844870d6]
 
 **Requirement.** Establish what makes writing original, natural, eloquent and useful to its reader; how marketing, manuals, rules and social writing differ; how voice, editing and evaluation should work; and how findings reach agents and Echelon projects.
 
-**State.** Each label has its own row, with status, finding, gap and next step, in the [traceability matrix](../analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md). The full original text is kept in the Praxis intake archive and is not repeated here.
+**State.** Each label has its own row, with status, finding, gap and next step, in the [traceability matrix](https://github.com/kemiller2002/communication-engineering/blob/main/research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md). The full original text is kept in the Praxis intake archive and is not repeated here.
 
 **Acceptance.** Every label in the range has a disposition that names existing artifacts or says why there are none. This is checked by the writing lab's `matrix` command. Acceptance does not mean that the underlying research claims are proven.
 
