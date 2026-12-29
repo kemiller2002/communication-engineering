@@ -6,6 +6,8 @@ version: 0.1
 
 # Writing quick start and decision guide
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 You have something to write and about ten minutes to spend on doing it better. Spend them before the first draft.
 
 ## Ten minutes, any piece
@@ -16,7 +18,7 @@ You have something to write and about ten minutes to spend on doing it better. S
 4. **Write the limit that would change the reader's decision** (one minute). Put it beside the claim.
 5. **List what you don't know** (two minutes). Ask for it, or say that it is missing. Never fill it in.
 
-Then draft, trace every fact back to its source, cut what any competitor could have written, and stop after two revisions.
+Then draft, trace every fact back to its source, cut what any competitor could have written, and revise twice at most, unless a named defect remains. The [editorial handbook](EDITORIAL-ENGINEERING-HANDBOOK.md) covers that case.
 
 ## By genre
 
@@ -73,7 +75,7 @@ Repairing sentences is the most common response to a draft whose problem lies el
 | **Concrete detail** | Helps belief, so it must be true {{D-12}} | Helps when it is part of the task | An example settles a rule | One number beats three | Recalled better {{C-19}}, unless irrelevant {{C-20}} |
 | **Contrast** | Useful against a real alternative | Use for "this, not that" at a known error | Separates two easily confused rules | Overused; needs two real facts | Works when both halves happened |
 | **Story** | A case study owes a source | Usually in the way {{E-10}} | Keep it apart from the rule {{E-27}} | One incident, owned by the author | Remembered better {{G-03}}, and it did not explain better {{G-02}} |
-| **Stating a limit** | Builds a checkable claim; may cost some sales {{D-31}} | At the step {{E-16}} | Beside the rule | In the same sentence | In a main clause {{C-08}} |
+| **Stating a limit** | Builds a checkable claim; may cost some sales {{D-31}} | At the step {{E-16}} | Beside the rule | Beside the claim, in the same sentence if there is only one | Beside the claim, in its own main clause; clause rank mattered for spotting errors {{C-08}} |
 | **A question** | Rarely | "What should I see?" | No | Only if you will use the answers | When the text answers it {{G-08}} |
 | **Technical detail** | After the claim, for those who check | Only if it predicts a step {{E-04}} | Sizes instead of adverbs {{E-29}} | One mechanism | As much as the argument needs |
 

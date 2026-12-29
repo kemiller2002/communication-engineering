@@ -1,0 +1,128 @@
+[
+  {
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-a0ffdb4f58c05ce9"
+    ],
+    "id": "RQ-COMM-2026-2ABD",
+    "owners": [
+      "repository-owner"
+    ],
+    "path": "research/requirements/RQ-COMM-2026-2ABD--discovery-readers-craft-and-commercial-use.md",
+    "priority": "high",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:53.928Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_documents": [
+      "MS-COMM-2026-6108",
+      "DF-COMM-2026-22D0"
+    ],
+    "research_area": "writing-engineering",
+    "status": "accepted",
+    "tags": [
+      "writing-engineering",
+      "requirements"
+    ],
+    "title": "Discovery, readers, craft and commercial use",
+    "updated": "2026-12-29",
+    "version": "1.0.0"
+  },
+  {
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "id": "RQ-COMM-2026-BE6D",
+    "owners": [
+      "repository-owner"
+    ],
+    "path": "research/requirements/RQ-COMM-2026-BE6D--human-and-agent-writing.md",
+    "priority": "high",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:54.246Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_documents": [
+      "MS-COMM-2026-6108",
+      "DF-COMM-2026-22D0"
+    ],
+    "research_area": "writing-engineering",
+    "status": "accepted",
+    "tags": [
+      "writing-engineering",
+      "requirements"
+    ],
+    "title": "Human and agent writing research",
+    "updated": "2026-12-29",
+    "version": "1.0.0"
+  },
+  {
+    "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-85aa7ee186343e0a"
+    ],
+    "id": "RQ-COMM-2026-E26A",
+    "owners": [
+      "repository-owner"
+    ],
+    "path": "research/requirements/RQ-COMM-2026-E26A--elicitation-density-operations-and-verification.md",
+    "priority": "high",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:53:54.588Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_documents": [
+      "MS-COMM-2026-6108",
+      "DF-COMM-2026-22D0"
+    ],
+    "research_area": "writing-engineering",
+    "status": "accepted",
+    "tags": [
+      "writing-engineering",
+      "requirements"
+    ],
+    "title": "Elicitation, density, operations and verification",
+    "updated": "2026-12-29",
+    "version": "1.0.0"
+  }
+]

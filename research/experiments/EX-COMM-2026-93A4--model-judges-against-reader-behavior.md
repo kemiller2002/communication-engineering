@@ -10,6 +10,18 @@ related_theories: []
 inputs: [Upworthy Research Archive exploratory packages 2020-12-03]
 outputs: [experiments/writing-judge-validity-01/]
 tags: [judge-validity, headlines, human-outcomes]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:53:51.106Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Experiment (campaign label EX-W0)

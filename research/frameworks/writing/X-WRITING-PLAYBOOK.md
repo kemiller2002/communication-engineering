@@ -5,6 +5,8 @@ status: draft
 
 # X Writing Playbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 The hard problem on X is keeping a claim true while making it small. Most advice treats brevity as the goal. For professional writing the goal is a sentence that is still accurate when someone screenshots it, and brevity is the constraint under which you reach it.
 
 ## Assume the post is all they will read
@@ -35,9 +37,9 @@ It withholds the result to earn a click. The blunt version, 61 characters:
 
 This one sounds honest and is false, since the tests did not involve people. Compression in the direction of modesty is still distortion. The third version uses 197 of 280 characters, counting the link:
 
-> We ran three preregistered benchmarks of our own diagnostic framework, EDF. It did not improve the diagnoses language models made. Whether it helps people is still untested. [link]
+> We ran three preregistered benchmarks of our own diagnostic framework, EDF, on synthetic cases with one model family. It did not improve the diagnoses. Whether it helps people is still untested. [link]
 
-It names what was tested, on what, with what result, and the inference the reader must not draw. "Our own" does the work of a disclosure. There are 83 characters left, and nothing needs them.
+It names what was tested, on what, with what result, and the inference the reader must not draw. "Our own" does the work of a disclosure. It has room for the two limits that matter, synthetic cases and one model family, and our first draft left them out.
 
 The same discipline applies to other people's research. "Longer LinkedIn posts get 24% more engagement" takes 46 characters and invites a false conclusion. This takes 219:
 
@@ -49,11 +51,11 @@ Ordinary posts hold 280 weighted characters. Any link counts as 23, an emoji as 
 
 Because length is now mostly a choice, a thread needs a better reason than running out of room. Use a **single post** for one claim with its limit. Use a **thread** when the argument has steps that a reader could accept or reject separately, such as a method, a result and a consequence. Use an **article** when the steps make sense only together. Use a **running thread** for research in progress, where each addition is dated and later posts correct earlier ones by name. *Maturity: conjecture.*
 
-Whatever the form, write each post in a thread so that it is true alone. People meet the third post first, through a reply or a repost. That means repeating the subject where an essay would say "it," and never ending a post on a setup. Here is a thread built from the EDF finding. The first post is the 197-character version above. The rest follow:
+Whatever the form, write each post in a thread so that it is true alone. People meet the third post first, through a reply or a repost. That means repeating the subject where an essay would say "it," and never ending a post on a setup. Here is a thread built from the EDF finding. The first post is the version above. The rest follow:
 
 > EDF asks for observations, competing hypotheses, evidence, contradictions and unknowns, each recorded separately. In our three preregistered benchmarks, language models diagnosed no better with it.
 
-> The benchmarks tested language models. We have not yet tested whether EDF helps a person diagnose better, so they are no evidence for that and none against it.
+> The benchmarks tested models from one family on synthetic cases. We have not yet tested whether EDF helps a person diagnose better, so they are no evidence for that and none against it.
 
 > Until someone does, we should describe EDF by what it makes an analyst write down, and link the negative result wherever we describe it: [link]
 

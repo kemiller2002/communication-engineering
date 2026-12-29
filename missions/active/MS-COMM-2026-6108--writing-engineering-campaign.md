@@ -18,6 +18,18 @@ outputs:
   - research/packages/
   - research/frameworks/writing/
   - research/experiments/
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:51:56.651Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Mission

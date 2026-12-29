@@ -5,11 +5,13 @@ status: draft
 
 # LinkedIn Writing Playbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Write a LinkedIn post when you have something a particular reader can use and can check. Do not write one to raise a number, because the number will tell you very little about the writing.
 
 ## What a post's numbers can tell you
 
-When researchers tried to predict how far a shared link would travel on Twitter, the content of the message explained almost nothing: R² stayed well below 0.05. The past success of the person posting raised it to between 0.42 and 0.48, and the rest was unexplained {{F-03}}. A successful post is therefore mostly a fact about the account. Imitating its style copies the part that mattered least.
+When researchers tried to predict how far a shared link would travel on Twitter, coarse features of the content, such as its topic and web domain, explained almost nothing: R² stayed well below 0.05. The past success of the person posting raised it to between 0.42 and 0.48, and the rest was unexplained {{F-03}}. A successful post is therefore mostly a fact about the account. The study did not measure wording, so it cannot say how much style matters. It does show that a successful post is weak evidence for copying one.
 
 Wording is not irrelevant. A second study held the author and the link constant and compared two versions of the same message. People picked the more-shared version 61% of the time and a classifier managed 66%, against 50% for a coin {{F-01}}. Those pairs had been selected for large differences, so ordinary choices are harder still. We found no comparable controlled study of LinkedIn, and no study at all that gives the share of a professional post's outcome caused by its prose. Ask anyone who offers such a figure how it was isolated.
 
@@ -23,7 +25,7 @@ LinkedIn had already said that it discourages requests for likes, shares, commen
 
 ## Constraints checked December 29, 2026
 
-A post may hold 3,000 characters and an article 125,000 {{F-07}}. LinkedIn shortens longer posts behind a "more" control. Vendors give exact cutoffs; we found no figure on the help pages, so put the claim and any disclosure in the first sentence and stop counting. Engagement pods and automated comments are not allowed (EV-PME-G-2026-0037). Anything shared in exchange for value needs the brand partnership label {{F-07}}.
+A post may hold 3,000 characters and an article 125,000 {{F-07}}. LinkedIn shortens longer posts behind a "more" control. Vendors give exact cutoffs; we found no figure on the help pages, so put the claim and any disclosure in the first two sentences and stop counting. Engagement pods and automated comments are not allowed (EV-PME-G-2026-0037). Anything shared in exchange for value needs the brand partnership label {{F-07}}.
 
 Links present an honest conflict. Within the same author's posts, those with a link drew about 17% less engagement {{F-04}}. The usual advice is to hide the link in a comment. We advise the opposite when the post makes a factual claim: put the source where the claim is and accept the cost. Readers who want to check you are the ones worth having. *House preference.*
 

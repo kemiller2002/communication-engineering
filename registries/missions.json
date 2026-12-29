@@ -157,6 +157,58 @@
   },
   {
     "artifact_tier": "full-rep",
+    "created": "2026-12-29",
+    "depends_on": [],
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
+    "discipline": [
+      "rhetoric",
+      "technical-communication",
+      "psycholinguistics",
+      "marketing",
+      "human-computer-interaction"
+    ],
+    "id": "MS-COMM-2026-6108",
+    "outputs": [
+      "research/packages/",
+      "research/frameworks/writing/",
+      "research/experiments/"
+    ],
+    "owner_agent": "anthropic/claude-code",
+    "path": "missions/active/MS-COMM-2026-6108--writing-engineering-campaign.md",
+    "priority": "high",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T06:51:56.651Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
+    "related_projects": [
+      "PROJECT-CHARTER-communication-engineering"
+    ],
+    "required_framework": [
+      "framework/REP-SPECIFICATION.md",
+      "framework/policies/RESEARCH-POLICY.md",
+      "framework/policies/EVIDENCE-POLICY.md"
+    ],
+    "research_area": "writing-engineering",
+    "status": "active",
+    "title": "Writing engineering campaign, first cycle"
+  },
+  {
+    "artifact_tier": "full-rep",
     "created": "2026-08-02",
     "depends_on": [
       "RP-COMM-2026-8FB7"

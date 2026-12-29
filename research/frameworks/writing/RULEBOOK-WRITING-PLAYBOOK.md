@@ -5,6 +5,8 @@ status: draft
 
 # Rulebook writing playbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Spend your next hour of revision on what the rulebook does not say. Polishing unclear sentences comes second. In the one controlled study we found of people learning games from a rulebook alone, play stopped 50 times across 24 sessions. By our sum of its table, 21 of those stops came from a case the rules never covered, 14 from ambiguous wording, 9 from a missing component and 6 from a contradiction {{E-25}}. That is 12 players and rulebooks drafted by AI, in a preprint by the makers of one of the systems, so treat the proportions as a lead. (`human-causal` for the gap between the two systems; `human-observational` for the mix of faults.)
 
 The rest of this playbook uses a real text: Aevor, Playtest Edition 1, a tabletop roleplaying game set in Chicago in 1927. References such as `rules/rules.md:49` give file and line under `design/playtest/edition-1/` in the public Aevor repository, at commit `b3ec635`. No mechanics are invented here. Where the text leaves a question open, we say so and leave it for the game's owner.
@@ -15,7 +17,7 @@ The rest of this playbook uses a real text: Aevor, Playtest Edition 1, a tableto
 
 ## Five things the tables got wrong, and why
 
-**They could not tell which bonuses add up.** At table C four players asked (`reports/blind-table-c.md:93`). Each bonus had its own rule. The question lived between the rules, where no sentence did. The edition now answers it at the point of use: a friend's help and a rope tied beforehand "are the same +3," while the World card's +3 is separate, "so the two together give +6" (`rules/rules.md:49`). The repair names a pair of real things and gives the total. When you own several rules that touch one number, write the sentence that combines them, and include a sum.
+**They could not tell which bonuses add up.** At table C four players asked (`reports/blind-table-c.md:92`). Each bonus had its own rule. The question lived between the rules, where no sentence did. The edition now answers it at the point of use: a friend's help and a rope tied beforehand "are the same +3," while the World card's +3 is separate, "so the two together give +6" (`rules/rules.md:49`). The repair names a pair of real things and gives the total. When you own several rules that touch one number, write the sentence that combines them, and include a sum.
 
 **They met one word doing two jobs.** The edition lets you hold a person, and keep holding without another roll (`rules/rules.md:116`). The first adventure lets you hold a chain. One simulated game master applied the first rule to the second thing, which switched off the adventure's main danger for the whole game (`reports/blind-table-e.md:94`). The adventure now says, "Unlike holding a person, holding it again takes another roll" (`adventure/warehouse-gm.md:223`). That works. A different verb might have needed no repair. The glossary still lists two meanings for Pressure (`glossary.md:48` and `:49`), and gives Threat and Harm a second meaning as card timings (`:61`, `:32`). When you cannot rename, contrast the two uses in the sentence where a reader will be tempted.
 
@@ -83,5 +85,7 @@ Advice from experienced players is worth collecting too. One dissertation gather
 ## The test that comes next
 
 Run two groups of people who have never met the designer, with nobody answering questions, as Aevor's own guide describes (`feedback/how-to-run-the-test.md:20`). Log every stop and ask one question about it: was the rule silent, ambiguous, contradictory, or clear and forgotten? The four call for different repairs. The same stop in two groups is a fault in the text.
+
+One result of our own belongs here. We rewrote the explanation of how to make a roll, following this playbook, and three model judges preferred the ordinary drafts 92 percent of the time (EX-COMM-2026-0F93, one passage). The ordinary draft we read afterward gave the player numbered steps; ours used paragraphs. Model judges are not players, but steps are the safer choice whenever a player must act in order.
 
 The weakest claim in this playbook is its first. "Silence before polish" rests on one preprint about AI-drafted rulebooks and on simulated tables, and both methods notice a stop more easily than a mistake. People who confidently play a rule wrong never stop. To settle it, record sessions with human-written rulebooks and have someone who knows the game count unnoticed errors as well as stops. If silent misplays from clear-looking sentences outnumber the gaps, reverse the order and polish first.

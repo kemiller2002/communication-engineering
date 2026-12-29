@@ -5,6 +5,8 @@ status: draft
 
 # Authorial Voice Framework
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Asking a model to keep your voice helps, and it is not enough. When three frontier models rewrote 300 personal narratives, an instruction to preserve the writer's voice cut the average style change by about a third. What remained still ran mostly the same way in every model: away from "I" and small function words, toward longer and more varied vocabulary {{H-14}}. The instruction held back embellishment better than it held back erasure.
 
 That finding shapes this framework. A voice profile is useful as a list of things to protect and as a record of who agreed to what. It is not a machine for producing a person's prose. Whether a profile keeps a writer *recognizable to people who know them* is untested; we found studies with classifiers and with self-report, but none that asked acquaintances to pick the author out after an edit. The framework as a whole is therefore `conjecture`, with better-supported parts marked as we go.

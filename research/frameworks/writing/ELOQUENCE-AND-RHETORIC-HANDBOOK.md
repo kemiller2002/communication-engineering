@@ -5,6 +5,8 @@ status: draft
 
 # Eloquence and rhetoric handbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Before you polish a sentence, decide what you want the polish to buy. The best-measured rhetorical devices raise how much readers like a sentence, how well they remember it, or how true it seems. Few have been shown to raise how well readers understand it, and some raise belief while lowering understanding. So eloquence is a loan against the facts, and this handbook says when to take it.
 
 ## What eloquence is for
@@ -137,7 +139,13 @@ Edit for truth and argument first, then clause rank, then sound, because every l
 
 ## When eloquence should be refused
 
-Refuse it when the reader must act correctly under pressure. Refuse it when the line is better than its support, since readers will not reliably notice and a warning may not help. Refuse it when the reader is owed bad news, an apology, or an admission, where polish reads as management. Refuse it when the feeling belongs to someone else and you have neither their words nor their leave. Refuse it when uncertainty is the finding, because balance and rhyme have no natural place for "probably." And refuse it when you catch yourself changing a fact, even a small one, to save a cadence. In each case write the adequate version and stop.
+Three situations call for plain words, and the first matters most.
+
+*The reader must act correctly under pressure.* A warning or a recovery step has one job. "Disconnect the battery before you open the case" cannot be improved by rhythm, and any reader who pauses to admire it has been delayed.
+
+*The line is better than its support.* A balanced sentence sounds settled, so it hides uncertainty. If the honest finding is "probably, in the one case we tested," write that. The usual sign is that you have started to adjust a fact to fit the sentence.
+
+*Someone is owed bad news, an apology or an admission.* Polish there reads as management. Say what happened and what you will do.
 
 ## The weakest claim here
 

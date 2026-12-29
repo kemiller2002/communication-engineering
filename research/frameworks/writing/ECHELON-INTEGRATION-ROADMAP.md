@@ -6,6 +6,8 @@ version: 0.1
 
 # Echelon Integration Roadmap
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Integrate documents before software. The evidence supports a few narrow instructions and one evaluation method. It does not support a writing platform, a quality score, an authorship classifier or an automatic style selector. Nothing below has been changed in any other repository, and each proposal needs its owner's approval.
 
 **One risk comes first.** Six sibling repositories carry an installed Communication Engineering manifest. An edit to `agent-context/` here may therefore reach them. This campaign left that directory alone. Its new instructions sit in `research/frameworks/writing/agent-instructions/` as candidates, and moving them is a release decision (step 2 below).
@@ -20,7 +22,7 @@ Integrate documents before software. The evidence supports a few narrow instruct
 | Work, provenance, approvals | praxis | A tested quick start; a ledger attached as evidence | Add an orchestration layer |
 | Screen and print presentation | Forma, Folio, visual-engineering | Structured text, alternatives for figures, microcopy | Set visual style |
 | Diagnosis | echelon-diagnostic-framework | A reader study of whether its record helps people dispute a diagnosis | Imply that it improves accuracy |
-| Game rules and canon | aevor, aevor-virtual | Rule explanations, an ambiguity list, five questions for the owner | Settle any rule |
+| Game rules and canon | aevor, aevor-virtual | Rule explanations, an ambiguity list, two questions for the owner | Settle any rule |
 | Website | echelon-foundry | Reviewed drafts with their limits | Publish |
 
 ## Steps
@@ -28,7 +30,7 @@ Integrate documents before software. The evidence supports a few narrow instruct
 **1. Now, with no code.** Offer three findings to their owners as work items.
    - *Knowledge store:* its compact card shows the opening of a record's limitations for none of the 18 records tested {{J-27}}. Proposed fix: add the first limitation to the card. Test: rerun the same probe.
    - *Website:* the homepage presents EDF without the null results that EDF's own README leads with. Proposed fix: use the limit sentence from sample FP-01 or FP-11.
-   - *Aevor:* three rule questions that surfaced in simulated tables need the owner's answer before human testing. They are listed in the Rulebook Writing Playbook.
+   - *Aevor:* two rule questions need the owner's answer before human testing. May a helper spend Resolve on a friend's roll? That one came up at simulated tables. Does an attacking animal count as a person for *Buy Us Time*? That one came up while we rewrote the card. The Rulebook Writing Playbook also notes that nothing says which wins when a card and the game master's rules disagree.
 
 **2. After an independent review.** Decide whether to release `WRITE.md` and `EDIT.md` through `agent-context/`. The gate is in the evaluation framework, and the result of EX-COMM-2026-E267 is its main input. Roll back by restoring the previous manifest version. Watch for more requests for clarification than writers can answer.
 

@@ -5,6 +5,8 @@ status: draft
 
 # Professional Thought Leadership Playbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 A professional reputation is what other people can predict about your judgment. Publishing helps when it gives them something to predict from: a decision explained, a result that went against you, a claim they can check.
 
 ## What the evidence supports

@@ -10,6 +10,18 @@ related_theories: [TH-COMM-2026-0001]
 inputs: [research/analyses/writing-engineering/source-facts/, agent-context/, research/frameworks/writing/agent-instructions/, research/prototypes/writing-lab-fsharp-v0.1/fixtures/author-notes.json, research/analyses/writing-engineering/patterns/]
 outputs: [experiments/writing-seven-conditions-01/]
 tags: [comparison, held-out, guidance]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:53:51.807Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Experiment (campaign label EX-W2)

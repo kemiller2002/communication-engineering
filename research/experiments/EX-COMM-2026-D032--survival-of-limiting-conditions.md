@@ -10,6 +10,18 @@ related_theories: []
 inputs: [research/prototypes/writing-lab-fsharp-v0.1/fixtures/qualifiers.json]
 outputs: [experiments/writing-qualifier-survival-01/]
 tags: [compression, qualifiers, fidelity, channel-transformation]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:53:51.462Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Experiment (campaign label EX-W5)

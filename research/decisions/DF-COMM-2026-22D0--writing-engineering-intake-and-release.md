@@ -1,7 +1,7 @@
 ---
 id: DF-COMM-2026-22D0
 title: Keep the 300 writing labels as local references and hold new guidance out of agent-context
-status: proposed
+status: review
 version: 1.0.0
 research_area: writing-engineering
 confidence: high
@@ -12,6 +12,18 @@ related_documents: [MS-COMM-2026-6108, RQ-COMM-2026-BE6D, RQ-COMM-2026-2ABD, RQ-
 supersedes: []
 superseded_by: []
 tags: [requirements, intake, release, naming]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:51:49.257Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Decision Record

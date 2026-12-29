@@ -1,7 +1,7 @@
 ---
 id: RQ-COMM-2026-2ABD
 title: Discovery, readers, craft and commercial use
-status: active
+status: accepted
 version: 1.0.0
 owners: [repository-owner]
 created: 2026-12-29
@@ -10,6 +10,18 @@ research_area: writing-engineering
 priority: high
 related_documents: [MS-COMM-2026-6108, DF-COMM-2026-22D0]
 tags: [writing-engineering, requirements]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:53:53.928Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-a0ffdb4f58c05ce9]
 ---
 
 # Discovery, readers, craft and commercial use

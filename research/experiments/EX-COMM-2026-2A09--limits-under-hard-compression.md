@@ -10,6 +10,18 @@ related_theories: [TH-COMM-2026-0001]
 inputs: [research/prototypes/writing-lab-fsharp-v0.1/fixtures/qualifiers.json]
 outputs: [experiments/writing-qualifier-survival-02/]
 tags: [qualification, compression, follow-up]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:53:50.348Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Experiment (campaign label EX-W5b)

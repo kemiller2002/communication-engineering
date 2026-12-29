@@ -5,6 +5,8 @@ status: draft
 
 # Commercial opportunities in professional writing
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 **Recommendation: not yet.** Do not launch a writing service or build a product on the present evidence. Do run one cheap validation, with the owner's approval, on one narrow offer: interviewing an expert, checking what they say, and turning it into a document someone must act on. Stop pursuing four other things now: generic content, page-by-page accessibility remediation, medical and legal writing, and a standalone writing tool.
 
 No customer has been interviewed for this report, and nobody has been offered anything. Everything below comes from public pages, surveys and studies read on December 29, 2026.
@@ -79,7 +81,7 @@ The second names a person, a gap, a test and an unwelcome outcome. It fails if t
 
 These are all **estimates**. Assume $90 an hour as the loaded cost of a skilled person, with model use too small to matter. The hours are guesses that a pilot should replace.
 
-*Expert interview, about 2,000 words.* Preparation 1 hour, interview 1.5, checking 3, structure and drafting 4, revision 3, administration 1.5: 14 hours, or $1,260. At the association's reported 50 cents to $1.00 a word, revenue would be $1,000 to $2,000. The job therefore lands between a $260 loss and a $740 margin before any cost of finding the client. If AI cut drafting from four hours to one, cost would fall by $270, or 21%. That is the most useful number in this report: drafting is not where the money goes, so cheap text neither ruins this service nor makes it profitable.
+*Expert interview, about 2,000 words.* Preparation 1 hour, interview 1.5, checking 3, structure and drafting 4, revision 3, administration 1.5: 14 hours, or $1,260. At the association's reported 50 cents to $1.00 a word, revenue would be $1,000 to $2,000. The job therefore lands between a $260 loss and a $740 margin before any cost of finding the client. If AI cut drafting from four hours to one, cost would fall by $270, or 21%. Drafting is the largest single task, but it is under a third of the hours. Saving that $270 is about enough to break even at the bottom of the price range. It does not create a comfortable margin, because ten of the fourteen hours go to other work.
 
 *Report review, 60 claims.* At 10 minutes a claim plus 6 hours of setup and reporting, 16 hours, or $1,440. At 20 minutes a claim, 26 hours, or $2,340. Price only after seeing a sample.
 

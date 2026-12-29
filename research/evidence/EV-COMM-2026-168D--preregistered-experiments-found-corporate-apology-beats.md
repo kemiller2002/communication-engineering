@@ -14,6 +14,18 @@ supports: []
 contradicts: []
 related_theories: []
 tags: [writing-engineering, randomized-experiment, abstract]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:52:07.465Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Evidence Record

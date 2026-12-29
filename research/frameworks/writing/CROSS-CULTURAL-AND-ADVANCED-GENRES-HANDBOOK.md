@@ -5,6 +5,8 @@ status: draft
 
 # Writing Across Cultures and Demanding Genres
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Before you write for readers in another country, someone will probably tell you that they are "high context" and that you should be indirect. Set that advice aside. A review of 224 articles found the high-context and low-context model to be the most cited framework in its field. The claims tested most often, those about directness in particular, frequently failed {{M-01}}. A country name is a poor instruction to a writer.
 
 Better questions concern the situation. Is this a failure of skill or of honesty? Does the reader have another option? Will the reader act now, or weigh an argument? Has the reader heard this apology before? In the studies gathered here, those details often changed what the words accomplished, and sometimes reversed it. Culture still matters, but as a set of particular facts to learn from particular readers: which term a community prefers, which joke is a joke, whether an apology sounds remorseful.
@@ -95,7 +97,7 @@ For errors, name the field, the rule, and the fix, and say what has been kept: "
 
 ## Long-form work
 
-If the reader must learn the matter, use a story wherever the facts truly form one. If the reader has to find an answer, put it first. The evidence that narrative informs better comes from people asked to read whole articles {{M-21}}. A report with both kinds of reader needs an answer at the top and a narrative beneath it, not a compromise. We found no direct evidence on throughline, motif, or digression at book length, so guidance on those is **practitioner** craft.
+If the events are themselves what the reader must learn, as in news or a case history, tell them as a story. Do not wrap an explanation in one: in two small studies that helped no more than exposition, or less, and often left readers overconfident {{G-02}}. If the reader has to find an answer, put it first. The evidence that narrative informs better comes from people asked to read whole articles {{M-21}}. A report with both kinds of reader needs an answer at the top and a narrative beneath it, not a compromise. We found no direct evidence on throughline, motif, or digression at book length, so guidance on those is **practitioner** craft.
 
 Do not improve the plot. If the team suspected the right component on the first day, say so.
 

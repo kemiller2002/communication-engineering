@@ -5,6 +5,8 @@ status: draft
 
 # Human and Agent Knowledge Representation
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Can one text serve a person and an agent equally well? We do not know, and we found no study that measured both on the same document. What can be decided now is narrower: write the facts once, in Markdown that a person can read, and vary what each reader is handed. Do not maintain a second, terser copy for machines.
 
 Two easy mistakes run through this subject. One is to treat an agent's correct answer as a sign that a person would understand. The other is to assume that because people and models read differently, they need different documents. The evidence supports neither.

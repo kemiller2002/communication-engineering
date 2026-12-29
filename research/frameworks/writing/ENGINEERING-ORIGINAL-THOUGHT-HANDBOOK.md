@@ -5,6 +5,8 @@ status: draft
 
 # Engineering Original Thought Handbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Before drafting, write down the one thing your reader would do differently if your point were true. If you cannot, more drafting will not supply it. Go back to the material or decline the piece. This handbook gives a procedure for finding a point, testing it cheaply, and stopping when the test fails.
 
 Methods for having ideas can be taught, but the effect is smaller than their reputation. A 2024 meta-analysis of 169 creativity-training studies found an effect of 0.53 standard deviations, which fell to about 0.3 after correction for publication bias {{A-01}}. In school writing, inquiry and prewriting activities improved finished text by about the same amount, while setting clear goals for the product did more than twice as well {{A-19}}. The rival explanation, that good ideas come mostly from knowing the subject and choosing well, survives. We found no study that settles it. So the procedure puts little weight on generating and more on material and selection.
@@ -73,7 +75,7 @@ The material is five small experiments in this repository, each comparing an ord
 | Readers of the guided versions would decide better. | Speculation; no reader took part |
 | A manager sends "write an update to leadership" with no decision named. | Hypothetical scenario |
 
-**Candidate A: "Writing guidance doubles the quality of an unclear brief."** Rejected at the support gate. The score counted missing items noticed, and the guided response had been given a list that covers nearly all of them. Asking whether the result could have come out otherwise is what exposed this. Experiment 05, at 6.5 against 10, was not a doubling either.
+**Candidate A: "Writing guidance doubles the quality of an unclear brief."** Rejected at the support gate. Eight of the ten points counted missing items noticed, and the guided response had been given a list that covers nearly all of them. Asking whether the result could have come out otherwise is what exposed this. Experiment 05, at 6.5 against 10, was not a doubling either.
 
 **Candidate B: "Modern models no longer need writing guidance."** Rejected at the support gate, though it was the most quotable. It rests on three ties at full marks. A test on which both sides score the maximum cannot show that guidance is useless, only that the test had no room to show a benefit. Guidance could have lost those tests, but it could not have won them.
 

@@ -5,6 +5,8 @@ status: draft
 
 # Reader Psychology Handbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Suppose five colleagues read your draft and tell you it was clear. You have learned that it felt clear. Across 115 studies, a reader's judgment of which passages they had understood correlated with their test scores at only .18, which the authors translate into 54.5 percent accuracy where a coin toss would give 50 {{G-01}}. That figure describes one reader comparing several texts, so it does not prove that group ratings of a draft are worthless. It does mean that "very clear, thanks" is weak evidence that anyone understood.
 
 This handbook keeps three results apart. **Enjoyment** is whether the reader was glad to be there and stayed. **Felt understanding** is whether they believe they got it. **Tested understanding** is whether they can explain it, or apply it to a case you did not give them. Writers get into trouble by buying one and reporting another. Do enjoyable texts teach more? Sometimes, when the enjoyable part is also the part worth learning.
@@ -27,7 +29,7 @@ The second version (a hypothetical, like the other examples here) gives away its
 
 ## Should you keep the good story?
 
-Keep it if removing it would remove a reason. Stories are understood and remembered better than essays on average, with a pooled advantage of g = .55 {{G-03}}. That is often taken as permission to wrap any explanation in a narrative. When researchers did so, the narrative versions were less helpful than plain exposition or no better, and readers of them often overestimated how much they had understood {{G-02}}. My reading, which neither study tested, is that a story teaches its own events. If the events are the mechanism, the reader leaves with the mechanism. If they merely surround it, the reader leaves with the events.
+Keep it if removing it would remove a reason. Stories are understood and remembered better than essays on average, with a pooled advantage of g = .55 {{G-03}}. That is often taken as permission to wrap any explanation in a narrative. When researchers did so, the narrative versions were less helpful than plain exposition or no better, and readers of them often overestimated how much they had understood {{G-02}}. Our reading, which neither study tested, is that a story teaches its own events. If the events are the mechanism, the reader leaves with the mechanism. If they merely surround it, the reader leaves with the events.
 
 Try this test on an anecdote: ask someone to retell it, and see whether your point survives the retelling. An account of a nurse who gave the wrong dose because two vials had the same cap carries its point, since nobody can retell it without the cap. An account of the same nurse's love of sailing does not.
 
@@ -49,11 +51,11 @@ The revision drops the definition and adds the last clause, which an engineer co
 
 ## How do you respect experts and novices on the same page?
 
-Extra support helps novices (d = .51) slightly more than it holds experts back (d = .43) {{G-11}}, so a single version with an uncertain audience should lean toward support. If you can offer a choice, keep the main line complete and put the prerequisite behind a labeled link at the first place it is needed.
+Extra support helps novices (d = .51) somewhat more than it holds experts back (d = .43) {{G-11}}, so a single version with an uncertain audience should lean toward support. If you can offer a choice, keep the main line complete and put the prerequisite behind a labeled link at the first place it is needed.
 
 Simplifying everything is not neutral for the informed reader. In two of three online studies, people most familiar with a topic skipped more sections of the plainest summary than of the most complex one, while rating the versions about equally {{G-12}}. The authors did not test comprehension, and the effect did not recur in the same form in the third study, where the versions carried more nearly equal information.
 
-Condescension is a harder matter, because I found no experiment that measured it directly. What follows is practitioner judgment. Condescension seems to come less from the information than from the assumption attached to it. "As you may not realize, a contract needs two parties" assigns the reader an ignorance. "Because a contract needs two parties, the unsigned copy does not bind the supplier" uses the same fact to do work. Name what a section requires ("this assumes you have used a rollback"), never what sort of person ought to know it already.
+Condescension is a harder matter, because we found no experiment that measured it directly. What follows is practitioner judgment. Condescension seems to come less from the information than from the assumption attached to it. "As you may not realize, a contract needs two parties" assigns the reader an ignorance. "Because a contract needs two parties, the unsigned copy does not bind the supplier" uses the same fact to do work. Name what a section requires ("this assumes you have used a rollback"), never what sort of person ought to know it already.
 
 *Maturity: human-causal for learners receiving instruction; practitioner for tone. Optional help has its own weakness, which follows from the first paragraph of this handbook: people who misjudge their understanding will walk past the help they need.*
 
@@ -63,7 +65,7 @@ Put it in the claim if it would change what the reader does, and in a note if it
 
 The form matters more than writers expect. A numeric range barely affected trust in the number (d = -.15) or its source (-.03), while a verbal statement of uncertainty cost more (-.55 and -.21) {{G-17}}. "Sales rose 4 to 9 percent" is therefore both more informative and less costly than "sales rose about 6 percent, though there is some uncertainty." Defining your adverbs will not rescue them; readers misjudged official probability terms even with the definitions available {{G-20}}. Careful verbs also do less than their authors hope, since readers do not consistently separate *linked to* from *might cause* {{G-22}}. If the distinction matters, spend a sentence on it: "People who slept less also weighed more; this survey cannot tell us which came first."
 
-Placement is where my advice outruns its evidence. In the summaries study the limitations section was the one most often skipped, a quarter of all skips {{G-12}}, and that is a good reason not to exile an important limit there. Yet an experiment comparing warnings at the beginning and the end of an essay found no difference, and both had stopped working two weeks later {{G-19}}. No study I found tested the position I recommend, inside the sentence that makes the claim.
+Placement is where our advice outruns its evidence. In the summaries study the limitations section was the one most often skipped, a quarter of all skips {{G-12}}, and that is a good reason not to exile an important limit there. Yet an experiment comparing warnings at the beginning and the end of an essay found no difference, and both had stopped working two weeks later {{G-19}}. No study I found tested the position I recommend, inside the sentence that makes the claim.
 
 *Maturity: human-causal for form and for interest; conjecture for placement. It fails when four limits crowd one sentence. State the governing one there and give the others a paragraph of their own.*
 
@@ -85,4 +87,4 @@ Before publishing, read once as each of four people. The professional asks wheth
 
 ## The weakest claim here
 
-It is the caveat rule. It is an inference from skipped sections, and the only placement experiments I found saw little or no effect of position on what readers concluded. To settle it, give 300 adults the same article with one decision-changing limit in the claim sentence, in the next paragraph, or in a closing limitations section. A week later, ask them to retell the finding and to judge one case inside the limit and one outside it. If the three groups judge the cases equally well, delete the rule and put caveats wherever they read best.
+It is the caveat rule. It is an inference from skipped sections, and the only placement experiments we found saw little or no effect of position on what readers concluded. To settle it, give 300 adults the same article with one decision-changing limit in the claim sentence, in the next paragraph, or in a closing limitations section. A week later, ask them to retell the finding and to judge one case inside the limit and one outside it. If the three groups judge the cases equally well, delete the rule and put caveats wherever they read best.

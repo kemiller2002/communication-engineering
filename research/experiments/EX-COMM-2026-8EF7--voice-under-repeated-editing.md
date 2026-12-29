@@ -10,6 +10,18 @@ related_theories: []
 inputs: [Project Gutenberg public-domain books 16722 35793 8092 365 15210 1434 13739 37660 1956 67628 78310 1325]
 outputs: [experiments/writing-voice-editing-01/]
 tags: [voice, editing, stylometry, homogenization]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:53:50.737Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Experiment (campaign label EX-W4)

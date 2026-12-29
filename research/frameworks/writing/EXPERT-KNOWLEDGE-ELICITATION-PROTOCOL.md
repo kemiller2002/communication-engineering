@@ -5,6 +5,8 @@ status: draft
 
 # Expert Knowledge Elicitation Protocol
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Interview the expert before drafting whenever the piece depends on something that happened to them. Spend the first half of the session on one real event, keep your own guesses out of the questions, and publish nothing from the notes until its source has been checked. If the facts already sit in a specification, a changelog or a ticket, read those instead and ask only about the gaps.
 
 This protocol is for an AI agent acting as interviewer. No expert has been interviewed with it yet, so grades below describe the evidence behind each step, and the whole is `conjecture`.
@@ -84,7 +86,7 @@ Anything the interviewer said first is unconfirmed, even if the expert agreed. S
 
 ## Quotes, approval and stopping
 
-Quote only words that software or a person has matched to the transcript. One model asked to analyze interview data produced fabricated quotes at a mean rate of 58 percent, and published human analyses were not clean either {{I-15}}. If you change a word, make it a paraphrase. Send the expert each quotation with the sentences around it, and ask "Which of these is wrong, too strong, or not yours to say?" Silence is not approval. Approval covers one piece in one channel, and can be withdrawn until publication.
+Quote only words that software or a person has matched to the transcript. One product, a version of Microsoft Copilot asked to analyze interview data, fabricated quotes at a mean rate of 58 percent across five datasets, varying widely between them, and published human analyses were not clean either {{I-15}}. If you change a word, make it a paraphrase. Send the expert each quotation with the sentences around it, and ask "Which of these is wrong, too strong, or not yours to say?" Silence is not approval. Approval covers one piece in one channel, and can be withdrawn until publication.
 
 Stop when the expert asks to, when they become distressed, or when they disclose a safety risk, a legal matter or somebody else's private information. Say that you have stopped, and hand the matter to a person. Also stop after two attempts at the same point.
 

@@ -6,6 +6,8 @@ version: 0.1
 
 # Writing Benchmark and Evaluation Framework
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Decide what a piece of writing is supposed to change before you decide how to score it. A manual that people admire and cannot follow has failed. An essay that nobody can act on may have done exactly what it set out to do. For that reason this framework has no overall quality score, and it does not permit one to be derived from the parts.
 
 ## What we mean by quality
@@ -77,11 +79,11 @@ People disagree about writing for good reasons, so an annotation guide has to se
 
 **Primary outcome.** The proportion of retellings that contain both the main finding and its deciding limit, scored blind by two raters.
 
-**Size.** About 100 readers per version are needed to detect a difference between 40 and 60 percent with 80 percent power. A pilot of 12 comes first and tests only the instrument.
+**Size.** About 100 readers per version will detect a 20-point difference, such as 40 against 60 percent, with 80 percent power. That size cannot show that there is no useful difference; showing it would take about 525 per version. A pilot of 12 comes first and tests only the instrument.
 
 **Before it starts.** The owner approves it, RQ-COMM-003 and RQ-COMM-004 are closed for this task, participants consent and can withdraw, no employer sees individual answers, contact details are stored apart from answers and deleted within 30 days, and the materials work with a screen reader and at 200 percent zoom.
 
-**Go or no-go.** Go on if the guided version wins by 10 points or more with an interval above zero and no rise in overconfident errors. Drop the claim if the interval lies inside plus or minus 10 points. Otherwise replicate once and stop.
+**Go or no-go.** With 100 readers per version, go on only if the interval lies wholly above zero, which takes a win of roughly 14 points, and overconfident errors do not rise. Anything else means that the claim is unproven and is not promoted. Decide then whether the question is worth the 525 per version that could settle it.
 
 *Not run. No participants have been recruited.*
 

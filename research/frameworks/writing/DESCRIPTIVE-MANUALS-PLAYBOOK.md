@@ -5,6 +5,8 @@ status: draft
 
 # Descriptive manuals playbook
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Before you choose a structure, finish this sentence: "After reading this page, the reader can ______ without help." If the blank holds an action to do now, write the task first. If it holds a kind of problem to solve next month, teach. If it holds a fact to be found again, build something searchable. Most bad manuals are good answers to the wrong one of these.
 
 The research will not support a stronger rule than that. We asked which order works best: task, concept, example, story or layers. No order won for every reader, and two respectable findings point in opposite directions depending on what the reader already knows.

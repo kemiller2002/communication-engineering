@@ -5,6 +5,8 @@ status: draft
 
 # AI Writing Anti-Pattern Catalog
 
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
 Use this catalog to decide what to fix first in a draft, whoever or whatever wrote it. Entries are ranked by how good the evidence is that the fault harms a reader. How often models produce the fault does not count toward rank, because a habit can be common and harmless.
 
 **No word, phrase or punctuation mark proves AI authorship.** Models learned every form below from people. Five experienced model users, voting together, misjudged only 1 of 300 articles, yet 31% of the explanations attached to such readers' false accusations cited vocabulary {{B-15}}. Automated detectors once flagged an average of 61% of essays by non-native English writers as machine-made {{B-16}}. Use an entry to repair a passage. Never use one to accuse a person, score an applicant or tune a text to escape a detector.
@@ -50,7 +52,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 **Before:** "The new service has transformed how patrons engage with the library."
 **After:** "Renewal calls fell from 610 to 240 in the first month."
 
-**Maturity.** `human-causal` in customer service and political persuasion; `conjecture` elsewhere. **Test.** Swap in a competitor's name. If the sentence stays equally true, it is empty.
+**Maturity.** `human-causal` for satisfaction in customer service experiments; `human-observational` for political persuasion, where the number of claims was measured and not assigned; `conjecture` elsewhere. **Test.** Swap in a competitor's name. If the sentence stays equally true, it is empty.
 
 ### 4. Care that nobody felt
 
@@ -59,7 +61,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 **When the form is right.** When a real person means it. In grief, "I am so sorry" needs no supporting data.
 
 **Before:** "We truly understand how frustrating this transition may be for our valued older patrons."
-**After:** "Sixty-two patrons over 65 called because they could not find the text option. The phone line stays open until September."
+**After:** "Sixty-two of the patrons still calling are over 65 and could not find the text option. The phone line stays open until September."
 
 **Maturity.** `human-causal` for attribution; `conjecture` for the rewrite. **Test.** Hold the remedy constant and compare declared feeling with stated action.
 
@@ -89,7 +91,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 
 ### 7. Telling the reader twice
 
-**Symptom.** A paragraph closes by explaining itself, or a short piece ends with a conclusion that repeats it. **Mechanism.** School essays and helpful answers both end by summarizing. **Harm.** Redundant exposition drew 18% of professional writers' edits to AI paragraphs {{B-08}}. Knowledgeable readers can also learn more from text that leaves some links to them {{B-24}}.
+**Symptom.** A paragraph closes by explaining itself, or a short piece ends with a conclusion that repeats it. **Mechanism.** School essays and helpful answers both end by summarizing. **Harm.** Redundant exposition drew 18% of professional writers' edits to AI paragraphs {{B-08}}. Some knowledgeable readers learned more from text that left links to them {{B-24}}. A later study found this only among less skilled readers who knew the subject, and skilled ones did better with the links in {{G-10}}. For experts, cut definitions and keep connections.
 
 **When the form is right.** Long documents, spoken instruction, safety steps and readers new to the subject.
 
@@ -105,7 +107,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 **When the form is right.** Reference pages, where different readers need different lines.
 
 **Before**, to a caller who asks whether the phone line is closing: "Text renewal began on March 3 and costs $900 a month. The phone line stays until September."
-**After:** "No. The phone line stays until September."
+**After:** "Not yet. It stays open until September."
 
 **Maturity.** `human-observational`. **Test.** Give each sentence to someone holding the reader's question and ask which ones they used.
 
@@ -122,7 +124,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 
 ### 10. The voice polished away
 
-**Symptom.** A signed piece loses its contractions, its "I" and its odd but exact words. **Mechanism.** Model revision pulls prose toward one polished register; asking it to preserve voice reduced the change by 32% and left its direction intact {{B-19}}. **Harm.** Heavy users felt less of their own voice in the result {{B-18}}, and suggestions moved Indian writers toward Western styles {{B-30}}. Whether readers mind is open.
+**Symptom.** A signed piece loses its contractions, its "I" and its odd but exact words. **Mechanism.** Model revision pulls prose toward one polished register; asking it to preserve voice reduced the average change by 32% and left most of its direction intact {{B-19}}. **Harm.** Heavy users felt less of their own voice in the result {{B-18}}, and suggestions moved Indian writers toward Western styles {{B-30}}. Whether readers mind is open.
 
 **When the form is right.** Unsigned notices, shared manuals, or an author who wants the change.
 
@@ -195,7 +197,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 **When the form is right.** Novice readers, and catalogs like this one, whose entries are meant to be looked up and compared.
 
 **Before:** "The service costs $900 a month. Moreover, calls fell from 610 to 240. Additionally, 62 callers over 65 could not find the text option."
-**After:** "The service costs $900 a month and has cut calls from 610 to 240. But 62 of the remaining callers, all over 65, could not find the text option."
+**After:** "The service costs $900 a month. Since it began, calls have fallen from 610 to 240. But 62 of the remaining callers, all over 65, could not find the text option."
 
 **Maturity.** `conjecture`. **Test.** Remove the links and ask readers how the two facts relate.
 

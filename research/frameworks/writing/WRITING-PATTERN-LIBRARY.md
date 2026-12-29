@@ -87,11 +87,11 @@ This file is generated from `research/analyses/writing-engineering/patterns/`. E
 | WP-L3 | Diagnostic report that ranks by consequence | Tell the reader what to fix first and why. | practitioner |
 | WP-L4 | Case study that shows its limits | Give a buyer usable evidence from past work. | conjecture |
 | WP-M1 | Bounded incident update | Let an affected person decide what to do now while the cause is still open. | practitioner |
-| WP-M2 | Correction that names the error | Replace a wrong statement in the reader model, not only on the page. | human-causal |
-| WP-M3 | Refusal with reason and room | Let a refused person understand the decision and use what freedom remains. | human-causal |
-| WP-M4 | Repair before regret | Offer accountability the organization can keep. | human-causal |
+| WP-M2 | Correction that names the error | Replace a wrong statement in the reader model, not only on the page. | conjecture |
+| WP-M3 | Refusal with reason and room | Let a refused person understand the decision and use what freedom remains. | practitioner |
+| WP-M4 | Repair before regret | Offer accountability the organization can keep. | conjecture |
 | WP-M5 | Source packet for translation | Carry meaning, not wording, into another language. | human-observational |
-| WP-M6 | Error message judged by the next attempt | Get the user from a rejected input to an accepted one. | human-causal |
+| WP-M6 | Error message judged by the next attempt | Get the user from a rejected input to an accepted one. | practitioner |
 | WP-M7 | Say the inference aloud | Adapt a written argument for listeners who cannot reread. | conjecture |
 
 ## Finding something to say
@@ -1300,7 +1300,7 @@ Replace a wrong statement in the reader model, not only on the page.
 - **Why it should work:** The wrong claim is restated next to its replacement, with the reason and consequence, so the reader can find and revise what they concluded.
 - **Structure:** What we said; what is correct; who should do something; how it was found; what remains unverified; date, version and owner.
 - **Fails when:** Do not repeat private, defamatory or dangerous wording in full. A trivial typo needs a version record, not a public notice.
-- **Maturity:** `human-causal for restating the error in laboratory reports; conjecture for product documentation`. **Evidence:** [EV-COMM-2026-21A1](../../evidence/EV-COMM-2026-21A1--corrections-work-but-not-completely-and-sooner-is-better.md), [EV-COMM-2026-F367](../../evidence/EV-COMM-2026-F367--repeating-the-error-inside-the-correction-helped.md), [EV-COMM-2026-08CB](../../evidence/EV-COMM-2026-08CB--saying-why-and-how-you-came-to-disclose-adds-credibility.md). **Against:** [EV-COMM-2026-6849](../../evidence/EV-COMM-2026-6849--disclosing-bad-news-first-helps-until-the-audience-is-told.md). Disclosure read as a tactic can lose its benefit; practitioner advice warns against repeating errors, and only one laboratory record here opposes it.
+- **Maturity:** `conjecture; restating the error is human-causal in laboratory reports only`. **Evidence:** [EV-COMM-2026-21A1](../../evidence/EV-COMM-2026-21A1--corrections-work-but-not-completely-and-sooner-is-better.md), [EV-COMM-2026-F367](../../evidence/EV-COMM-2026-F367--repeating-the-error-inside-the-correction-helped.md), [EV-COMM-2026-08CB](../../evidence/EV-COMM-2026-08CB--saying-why-and-how-you-came-to-disclose-adds-credibility.md). **Against:** [EV-COMM-2026-6849](../../evidence/EV-COMM-2026-6849--disclosing-bad-news-first-helps-until-the-audience-is-told.md). Disclosure read as a tactic can lose its benefit; practitioner advice warns against repeating errors, and only one laboratory record here opposes it.
 - **Measure:** corrected belief; correct downstream action; continued use of the old claim. **Needs:** affected-artifact map; materiality decision; approval to publish.
 - **Test:** Give readers a false claim, then a restating or nonspecific correction a week later; test inference and action, not recall of the notice.
 
@@ -1317,7 +1317,7 @@ Let a refused person understand the decision and use what freedom remains.
 - **Why it should work:** The reader is given the reason and the remaining options. Placement is left to convention because evidence does not favor a buffer.
 - **Structure:** Decision and true reason within the first two sentences; what was considered; realistic alternative or appeal; a plain close.
 - **Fails when:** Fails when the alternative is not real, when the reason is confidential and is replaced by an invented one, or when a regulated notice has required wording.
-- **Maturity:** `human-causal for the null on buffers in US student samples; practitioner for the rest`. **Evidence:** [EV-COMM-2026-F4A1](../../evidence/EV-COMM-2026-F4A1--opening-a-refusal-with-a-buffer-made-no-significant.md). **Against:** none recorded. The refusal evidence is a null on buffers. It does not show that a direct opening is better.
+- **Maturity:** `practitioner; the causal evidence is a null result on buffers in US student samples`. **Evidence:** [EV-COMM-2026-F4A1](../../evidence/EV-COMM-2026-F4A1--opening-a-refusal-with-a-buffer-made-no-significant.md). **Against:** none recorded. The refusal evidence is a null on buffers. It does not show that a direct opening is better.
 - **Measure:** decision understood; options recalled; perceived fairness; further correspondence. **Needs:** authority to decide; verified terms.
 - **Test:** Cross reason (present or absent) with alternative (present or absent) in the target locale, with native review of register. Kill the pattern if options do not improve understanding or fairness.
 
@@ -1334,7 +1334,7 @@ Offer accountability the organization can keep.
 - **Why it should work:** Completed remedy signals reform; an unkept promise raises the expectation that the next failure breaks.
 - **Structure:** Specific act and its effect; responsibility at the level the facts support; what has already changed; what the reader is owed; no promise beyond the control of the sender.
 - **Fails when:** Fails when facts are disputed, when the fault recurs, or when an admission has legal effect that no specialist has reviewed.
-- **Maturity:** `human-causal in vignettes for reform signals; conjecture for high-stakes harm`. **Evidence:** [EV-COMM-2026-168D](../../evidence/EV-COMM-2026-168D--preregistered-experiments-found-corporate-apology-beats.md), [EV-COMM-2026-96F2](../../evidence/EV-COMM-2026-96F2--among-1-5-million-late-riders-apology-text-alone-did-little.md), [EV-COMM-2026-7D99](../../evidence/EV-COMM-2026-7D99--apology-repaired-competence-violations-denial-did-better.md). **Against:** [EV-COMM-2026-A618](../../evidence/EV-COMM-2026-A618--a-swedish-experiment-found-denial-as-good-as-or-better-than.md), [EV-COMM-2026-84DF](../../evidence/EV-COMM-2026-84DF--the-same-apology-seemed-less-sincere-to-members-of-an-honor.md). A Swedish vignette study favored denial for integrity violations even with strong evidence, and honor-culture readers may perceive less remorse. Neither justifies a false denial.
+- **Maturity:** `conjecture; reform signals are human-causal in vignettes, not for high-stakes harm`. **Evidence:** [EV-COMM-2026-168D](../../evidence/EV-COMM-2026-168D--preregistered-experiments-found-corporate-apology-beats.md), [EV-COMM-2026-96F2](../../evidence/EV-COMM-2026-96F2--among-1-5-million-late-riders-apology-text-alone-did-little.md), [EV-COMM-2026-7D99](../../evidence/EV-COMM-2026-7D99--apology-repaired-competence-violations-denial-did-better.md). **Against:** [EV-COMM-2026-A618](../../evidence/EV-COMM-2026-A618--a-swedish-experiment-found-denial-as-good-as-or-better-than.md), [EV-COMM-2026-84DF](../../evidence/EV-COMM-2026-84DF--the-same-apology-seemed-less-sincere-to-members-of-an-honor.md). A Swedish vignette study favored denial for integrity violations even with strong evidence, and honor-culture readers may perceive less remorse. Neither justifies a false denial.
 - **Measure:** remedy used; recurrence belief; warranted trust after later facts. **Needs:** established facts; completed remedy; specialist review where consequential.
 - **Test:** Field test on recurring low-stakes failures: remedy only, remedy plus apology, apology only; follow for 90 days including second failures.
 
@@ -1368,7 +1368,7 @@ Get the user from a rejected input to an accepted one.
 - **Why it should work:** The message names the field, the rule and a known fix, and preserves entered work. The interface supplies visual direction.
 - **Structure:** What was not accepted; the rule in the user terms; a valid example or action; what was kept; where to get help.
 - **Fails when:** Fails when the system does not know the true cause, or when the hint would reveal secure information. Then say that the cause is unknown.
-- **Maturity:** `human-causal for a bundled browser-warning redesign; practitioner for the wording itself`. **Evidence:** [EV-COMM-2026-6CF2](../../evidence/EV-COMM-2026-6CF2--wcag-requires-a-known-fix-to-accompany-a-detected-input.md), [EV-COMM-2026-91D0](../../evidence/EV-COMM-2026-91D0--a-simpler-browser-warning-changed-behavior-without.md). **Against:** [EV-COMM-2026-BB40](../../evidence/EV-COMM-2026-BB40--clearer-compiler-error-messages-gave-no-measurable-benefit.md). Clearer compiler messages gave no measurable benefit in one course, so the pattern must be tested per task.
+- **Maturity:** `practitioner; the causal evidence is for a bundled browser-warning redesign`. **Evidence:** [EV-COMM-2026-6CF2](../../evidence/EV-COMM-2026-6CF2--wcag-requires-a-known-fix-to-accompany-a-detected-input.md), [EV-COMM-2026-91D0](../../evidence/EV-COMM-2026-91D0--a-simpler-browser-warning-changed-behavior-without.md). **Against:** [EV-COMM-2026-BB40](../../evidence/EV-COMM-2026-BB40--clearer-compiler-error-messages-gave-no-measurable-benefit.md). Clearer compiler messages gave no measurable benefit in one course, so the pattern must be tested per task.
 - **Measure:** success on next attempt; repeat of the same error; abandonment; comprehension of cause. **Needs:** actual UI state; accessible error association.
 - **Test:** A/B test on one form with next-attempt success as the only primary outcome.
 

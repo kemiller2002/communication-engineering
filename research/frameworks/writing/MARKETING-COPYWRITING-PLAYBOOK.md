@@ -5,7 +5,9 @@ status: draft
 
 # Marketing Copywriting Playbook
 
-If you have a day to improve a page, spend the morning deciding who it is for and what you can prove. Spend what remains on sentences. Editing the headline first feels productive, and the evidence says it is the weakest place to start.
+*Drafted by a language model from the cited records. No person has reviewed it yet.*
+
+If you have a day to improve a page, spend the morning deciding who it is for and what you can prove. Spend what remains on sentences. Editing the headline first feels productive. We think it is the wrong place to start, although no study we found compares it with fixing the offer.
 
 The clearest test comes from Upworthy, which ran thousands of randomized headline experiments. In a preregistered analysis, a model built from emotion, pronouns, length and readability picked the better of two headlines 54.42 percent of the time {{D-01}}, and stayed under 60 even for the pairs with the widest gap in clicks. Some features had real average effects, such as a 2.3 percent relative gain for each negative word {{D-02}}, but on a click rate near 1 percent that is a sliver, and a sliver of attention rather than of sales.
 
@@ -25,11 +27,11 @@ Positioning decides which alternative the reader compares you with. Three are op
 
 | Position | Compared with | What a stranger can check now | What blocks it |
 |---|---|---|---|
-| Record-keeping and checks for teams using coding agents | Convention, prompt files, a custom CI script | Praxis is public and documents what its validation rejects | No outside user results in the sources read |
+| Record-keeping and checks for teams using coding agents | Convention, prompt files, a custom CI script | Praxis is public and documents what its validation rejects | Commercial use needs a separate license; the tool is labeled as under evaluation; no outside user results in the sources read |
 | Diagnosis of troubled systems | Consultancies, internal review | The method is public | Case studies withheld for lack of a source record |
 | A complete engineering system around AI | Large platform vendors | Many public repositories | Nobody can evaluate ten products at once |
 
-Lead with the first. It is narrow and a reader can inspect it this afternoon. This is a `conjecture` until buyers are interviewed, and it fails if they feel no pain there.
+Lead with the first. It is narrow and a reader can inspect it this afternoon, although a company needs a commercial license before using it at work. Say so on the page. This is a `conjecture` until buyers are interviewed, and it fails if they feel no pain there.
 
 ## The claim ladder
 
@@ -38,13 +40,13 @@ Every important claim should answer four questions in order. What happens? How? 
 > **Claim.** Praxis fails your build when a research record is malformed, duplicated, or points at something that does not exist.
 > **Mechanism.** It checks front matter, identifiers, references and generated registries, and installs a CI workflow that runs those checks.
 > **Proof.** The rules are listed in the public README. Read them before you install anything.
-> **Limit.** These are checks on the record. They cannot tell you whether the finding inside it is true.
+> **Limit.** These are checks on the record. They cannot tell you whether the finding inside it is true. Praxis is source available for noncommercial use, and commercial use needs a separate license from Echelon Foundry. It is still under evaluation, so measure it against your current practice.
 
 Compare "Praxis brings trust and accountability to AI-driven engineering." Nobody could disagree with that, or check it.
 
 The ladder matters because concreteness persuades whether or not it is deserved. Statements with the same content were judged more likely to be true when worded concretely {{D-12}}, and readers chose headlines with a digit more often than the same number spelled out {{D-04}}. Be specific only with the proof in hand.
 
-I am least sure of the limit rung. An analysis of 323 television ads found that an overly honest message can hurt sales, especially for pleasure goods {{D-31}}. A buyer who will test the product finds the limit anyway, but treat the rung as `practitioner` advice, and drop limits that would change no one's decision.
+We are least sure of the limit rung. An analysis of 323 television ads found that an overly honest message can hurt sales, especially for pleasure goods {{D-31}}. A buyer who will test the product finds the limit anyway, but treat the rung as `practitioner` advice, and drop limits that would change no one's decision.
 
 ## The homepage hero, honestly
 
@@ -83,7 +85,7 @@ Teasing headlines can win a test and lose the reader. Across more than 500 WeCha
 
 One page should serve one decision by one reader. Put the claim, the proof and the next step where someone who stops early will still meet all three.
 
-A button should state a commitment, because the reader's real question is what the click will cost. "Start a diagnostic" and "Book a working session" now lead to the same contact page. Choose one name and state the duration, what to bring and what comes back. Suggestive rewording has no support {{D-05}}; adding information is a different act, and I recommend it as `conjecture`. It fails when the offer itself is vague.
+A button should state a commitment, because the reader's real question is what the click will cost. "Start a diagnostic" and "Book a working session" now lead to the same contact page. Choose one name and state the duration, what to bring and what comes back. In online shops, rewording such as "contact us" to "get a quote" did not raise revenue {{D-05}}. We do not know whether that holds for a consulting page. Stating the duration and what comes back is `conjecture`. It fails when the offer itself is vague.
 
 Real scarcity and visible use by other customers averaged gains of 2.9 and 2.3 percent in the same vendor's data. Use them when they are true. A countdown on an offer that does not end is a deceptive pattern the Federal Trade Commission names {{D-24}}, and invented reviews can cost up to $53,088 per violation {{D-23}}.
 
@@ -93,7 +95,7 @@ An engineer wants to know what a tool does to the repository, what it refuses, a
 
 > **Developer page, before:** Praxis empowers teams with seamless, evidence-driven governance.
 >
-> **After:** `praxis init` installs work tracking, research records and a CI check in your repository. `praxis verify` tells you whether the installation is intact, and `praxis doctor` names the fix if it is not. You do not need Node.js or a machine-wide .NET runtime.
+> **After:** `praxis init` installs work tracking, research records and a CI check in your repository. `praxis verify` tells you whether the installation is intact, and `praxis doctor` names the fix if it is not. You do not need Node.js or a machine-wide .NET runtime. Praxis is source available for noncommercial use, and commercial use needs a separate license from Echelon Foundry. It is still under evaluation, so measure it against your current practice.
 
 Visible sales technique is costly with this audience. Awareness of a persuasion attempt dampens it, more so when the product is unfamiliar and the reader is experienced {{D-15}}. In a survey of 1,862 technology buyers, vendor collateral came last among resources consulted {{D-30}}, but the publisher sells customer reviews, so discount it. Grade: `practitioner`.
 
@@ -145,4 +147,4 @@ The workflow is `practitioner` grade and slow. It suits public claims and would 
 
 Do not split-test the button. Assuming 2 percent of visitors click, detecting a 10 percent relative improvement takes about 80,700 visitors in each version at the usual thresholds. Even at firms with that traffic, only about 10 to 20 percent of experiments commonly succeed {{D-06}}, and advertising returns are harder still to pin down {{D-07}}. Measure what a small firm can observe: whether ten qualified readers can say what you sell and what it will not do, and whether the people who call are people you can help.
 
-The weakest claim in this playbook is that stating a limit raises qualified interest. The closest sales evidence I found leans the other way. To settle it, randomize engineering leaders to two Praxis pages that differ only in the limit rung. Measure whether they can state what the tool cannot do, would evaluate it, and believe a separate claim on the page. If comprehension stays flat, or willingness to evaluate falls without any gain in belief, take the rung out.
+The weakest claim in this playbook is that stating a limit raises qualified interest. The closest sales evidence we found leans the other way. To settle it, randomize engineering leaders to two Praxis pages that differ only in the limit rung. Measure whether they can state what the tool cannot do, would evaluate it, and believe a separate claim on the page. If comprehension stays flat, or willingness to evaluate falls without any gain in belief, take the rung out.

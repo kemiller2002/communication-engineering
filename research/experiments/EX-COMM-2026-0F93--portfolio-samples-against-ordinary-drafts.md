@@ -10,6 +10,18 @@ related_theories: []
 inputs: [research/analyses/writing-engineering/samples/final/, research/analyses/writing-engineering/source-facts/]
 outputs: [experiments/writing-portfolio-samples-01/]
 tags: [portfolio, samples]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T06:51:40.946Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Experiment (campaign label EX-W6)
