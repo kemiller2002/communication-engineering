@@ -1,6 +1,6 @@
 # Prior art and integration matrix
 
-Compiled 2026-12-29 (workstream S, WI-0012). All integration work below is proposed and none has been performed. "WE" labels are the 300 candidate requirements in `.praxis/processing/*/source/`. Sibling paths are relative to each public repository at the commit named.
+Compiled 2026-12-29 (workstream S, WI-0012). All integration work below is proposed and none has been performed. "WE" labels are the 300 candidate requirements in `.praxis/processed/*/source/`. Sibling paths are relative to each public repository at the commit named.
 
 ## A. Existing Communication Engineering records
 

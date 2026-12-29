@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "communication-engineering",
-  "nextSeq": 13,
+  "nextSeq": 19,
   "items": [
     {
       "id": "CE-LIFECYCLE-001",
@@ -252,6 +252,132 @@
       "attachments": [],
       "createdAt": "2026-12-29T06:19:03.646Z",
       "updatedAt": "2026-12-29T06:19:09.000Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0013",
+      "title": "Writing study with readers: does a plain second pass help them keep the finding and its limit (needs owner approval; RP-COMM-2026-F841)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-29T07:12:45.105Z",
+      "updatedAt": "2026-12-29T07:12:45.105Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0014",
+      "title": "Repeat the seven-condition and compression writing runs with a second model provider (backlog 5)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-29T07:12:45.357Z",
+      "updatedAt": "2026-12-29T07:12:45.357Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0015",
+      "title": "Test whether instructions hidden in source packs change a draft (backlog 7)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-29T07:12:45.609Z",
+      "updatedAt": "2026-12-29T07:12:45.609Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0016",
+      "title": "Write a one-page brief and claim ledger form and test it on incomplete requests (backlog 10a)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-29T07:12:45.868Z",
+      "updatedAt": "2026-12-29T07:12:45.868Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0017",
+      "title": "Decide whether any writing instruction moves into agent-context (DF-COMM-2026-22D0)",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-29T07:12:46.139Z",
+      "updatedAt": "2026-12-29T07:12:46.139Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0018",
+      "title": "Diagnose the 768px text-reflow failure on the preflight prototype page",
+      "description": null,
+      "tags": [],
+      "priority": "medium",
+      "status": "captured",
+      "attachments": [],
+      "createdAt": "2026-12-29T07:12:46.398Z",
+      "updatedAt": "2026-12-29T07:12:46.398Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

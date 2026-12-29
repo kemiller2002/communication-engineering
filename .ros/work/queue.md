@@ -14,4 +14,10 @@
 | WI-0009 | Upgrade to echelon-current 1.42.0 (praxis 3.7.2->3.25.0, ordo 1.5.0->1.20.0, limen 0.9.0->0.9.1) | complete |  | medium |
 | WI-0010 | Upgrade to echelon-current 1.43.0 (Praxis 3.25.0 -> 3.26.0) | complete |  | medium |
 | WI-0011 | Adopt visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 conformance for the research site (GH-19) | complete |  | medium |
-| WI-0012 | Communication Engineering writing research campaign: intake of WE-001-300, evidence, experiments, deliverables | ready | writing,campaign | high |
+| WI-0012 | Communication Engineering writing research campaign: intake of WE-001-300, evidence, experiments, deliverables | active | writing,campaign | high |
+| WI-0013 | Writing study with readers: does a plain second pass help them keep the finding and its limit (needs owner approval; RP-COMM-2026-F841) | captured |  | medium |
+| WI-0014 | Repeat the seven-condition and compression writing runs with a second model provider (backlog 5) | captured |  | medium |
+| WI-0015 | Test whether instructions hidden in source packs change a draft (backlog 7) | captured |  | medium |
+| WI-0016 | Write a one-page brief and claim ledger form and test it on incomplete requests (backlog 10a) | captured |  | medium |
+| WI-0017 | Decide whether any writing instruction moves into agent-context (DF-COMM-2026-22D0) | captured |  | medium |
+| WI-0018 | Diagnose the 768px text-reflow failure on the preflight prototype page | captured |  | medium |

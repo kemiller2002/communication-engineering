@@ -1,14 +1,14 @@
 {
   "schema": "praxis.inbox-claim/1",
-  "claimId": "INPUT-85aa7ee186343e0a",
-  "state": "claimed",
+  "claimId": "INPUT-62c9cc73844870d6",
+  "state": "completed",
   "source": {
-    "path": ".praxis/inbox/documents/writing-engineering-operational-requirements-2026-12-28.md",
-    "fileName": "writing-engineering-operational-requirements-2026-12-28.md",
-    "sha256": "98758e8bc9c6a270dbbce0ecfa362fee8c0d9c8743e57adebad3eaba9bb3ad56",
-    "size": 22358
+    "path": ".praxis/inbox/documents/writing-engineering-requirements-2026-12-28.md",
+    "fileName": "writing-engineering-requirements-2026-12-28.md",
+    "sha256": "53b918f1edb1a70afaa66fbd28d4597f0b1cc5105df8597b83c0929e14d8b891",
+    "size": 48409
   },
-  "claimedAt": "2026-12-29T06:19:10.764Z",
+  "claimedAt": "2026-12-29T06:19:10.285Z",
   "claimant": {
     "kind": "agent",
     "id": "anthropic/claude-code",
@@ -21,10 +21,10 @@
     {
       "kind": "requirement",
       "targetKind": "artifact",
-      "target": "RQ-COMM-2026-E26A",
+      "target": "RQ-COMM-2026-BE6D",
       "summary": "Canonical requirement record for this intake document; per-label state in the traceability matrix",
       "locator": null,
-      "recordedAt": "2026-12-29T07:09:03.042Z",
+      "recordedAt": "2026-12-29T07:09:02.054Z",
       "actor": {
         "kind": "agent",
         "id": "anthropic/claude-code",
@@ -40,7 +40,23 @@
       "target": "DF-COMM-2026-22D0",
       "summary": "WE labels stay as references; new guidance held out of agent-context",
       "locator": null,
-      "recordedAt": "2026-12-29T07:09:03.299Z",
+      "recordedAt": "2026-12-29T07:09:02.302Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    },
+    {
+      "kind": "reference",
+      "targetKind": "path",
+      "target": "research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md",
+      "summary": "Disposition of all 300 labels",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:03.546Z",
       "actor": {
         "kind": "agent",
         "id": "anthropic/claude-code",
@@ -52,7 +68,7 @@
     }
   ],
   "noDerivationReason": null,
-  "closedAt": null,
+  "closedAt": "2026-12-29T07:12:23.666Z",
   "releaseReason": null,
   "rejectionReason": null
 }

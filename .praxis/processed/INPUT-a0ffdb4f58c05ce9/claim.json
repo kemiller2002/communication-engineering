@@ -1,14 +1,14 @@
 {
   "schema": "praxis.inbox-claim/1",
-  "claimId": "INPUT-62c9cc73844870d6",
-  "state": "claimed",
+  "claimId": "INPUT-a0ffdb4f58c05ce9",
+  "state": "completed",
   "source": {
-    "path": ".praxis/inbox/documents/writing-engineering-requirements-2026-12-28.md",
-    "fileName": "writing-engineering-requirements-2026-12-28.md",
-    "sha256": "53b918f1edb1a70afaa66fbd28d4597f0b1cc5105df8597b83c0929e14d8b891",
-    "size": 48409
+    "path": ".praxis/inbox/documents/writing-engineering-advanced-requirements-2026-12-28.md",
+    "fileName": "writing-engineering-advanced-requirements-2026-12-28.md",
+    "sha256": "d171f07c009cc8a91b590f9ec3e35288a886f280df740aebcd6067b5ec9c43e0",
+    "size": 35800
   },
-  "claimedAt": "2026-12-29T06:19:10.285Z",
+  "claimedAt": "2026-12-29T06:19:10.534Z",
   "claimant": {
     "kind": "agent",
     "id": "anthropic/claude-code",
@@ -21,10 +21,10 @@
     {
       "kind": "requirement",
       "targetKind": "artifact",
-      "target": "RQ-COMM-2026-BE6D",
+      "target": "RQ-COMM-2026-2ABD",
       "summary": "Canonical requirement record for this intake document; per-label state in the traceability matrix",
       "locator": null,
-      "recordedAt": "2026-12-29T07:09:02.054Z",
+      "recordedAt": "2026-12-29T07:09:02.550Z",
       "actor": {
         "kind": "agent",
         "id": "anthropic/claude-code",
@@ -40,23 +40,7 @@
       "target": "DF-COMM-2026-22D0",
       "summary": "WE labels stay as references; new guidance held out of agent-context",
       "locator": null,
-      "recordedAt": "2026-12-29T07:09:02.302Z",
-      "actor": {
-        "kind": "agent",
-        "id": "anthropic/claude-code",
-        "provider": "anthropic",
-        "model": "unknown",
-        "runtime": "claude-code"
-      },
-      "executionId": "EXE-20261229T061909956Z-866423a9"
-    },
-    {
-      "kind": "reference",
-      "targetKind": "path",
-      "target": "research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md",
-      "summary": "Disposition of all 300 labels",
-      "locator": null,
-      "recordedAt": "2026-12-29T07:09:03.546Z",
+      "recordedAt": "2026-12-29T07:09:02.799Z",
       "actor": {
         "kind": "agent",
         "id": "anthropic/claude-code",
@@ -68,7 +52,7 @@
     }
   ],
   "noDerivationReason": null,
-  "closedAt": null,
+  "closedAt": "2026-12-29T07:12:23.957Z",
   "releaseReason": null,
   "rejectionReason": null
 }

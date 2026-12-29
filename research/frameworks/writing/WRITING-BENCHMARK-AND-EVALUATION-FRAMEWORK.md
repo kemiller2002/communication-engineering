@@ -73,9 +73,9 @@ People disagree about writing for good reasons, so an annotation guide has to se
 
 ## The human study we recommend first
 
-**Question.** Does a short piece written with our instructions leave readers able to say what was found *and where it stops*, better than an ordinary draft does?
+**Question.** Does the change that model judges liked most, one plain second pass, leave readers able to say what was found *and where it stops*, better than an ordinary draft does?
 
-**Design.** Take three held-out packs whose readers can be recruited: working software developers and engineering managers. Each person reads one version of one piece, either ordinary or guided, assigned at random. The next day they retell it, judge two new cases that the piece should settle, and say how far they would rely on the author.
+**Design.** Take three held-out packs whose readers can be recruited: working software developers and engineering managers. Each person reads one version of one piece, either the ordinary draft or the same draft after "Improve the draft below", assigned at random. Every fact in both versions is checked first. We first planned to test our own instructions here, but a plain second pass beat them with model judges (EX-COMM-2026-1C52), so it is the stronger claim to test. The next day they retell it, judge two new cases that the piece should settle, and say how far they would rely on the author.
 
 **Primary outcome.** The proportion of retellings that contain both the main finding and its deciding limit, scored blind by two raters.
 
