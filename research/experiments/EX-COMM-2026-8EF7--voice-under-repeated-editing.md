@@ -2,7 +2,7 @@
 id: EX-COMM-2026-8EF7
 title: Does repeated AI polishing erase authorial voice?
 research_area: authorial-voice
-status: active
+status: completed
 created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: [HY-COMM-2026-8175]
@@ -50,4 +50,20 @@ memory, which would hide loss. Function-word distance measures a habit that read
 
 ## Results
 
-Pending. Recorded after the run.
+Run 2026-12-29. 36 passages by 12 authors, 432 edits, $10.94. Raw data and summary: `experiments/writing-voice-editing-01/`.
+
+| Version | True author ranked first | Difference between authors | Original three-word sequences kept | Sentence-length SD |
+|---|---|---|---|---|
+| Unedited | 50.0% [28, 72] | 2.91 | 100% | 14.4 |
+| sonnet, polish, pass 3 | 47.2% [25, 69] | 2.96 | 73% | 11.8 |
+| opus, polish, pass 3 | 44.4% [25, 64] | 3.00 | 68% | 12.0 |
+| sonnet, guarded, pass 3 | 47.2% [25, 69] | 2.91 | 99.8% | 14.4 |
+| opus, guarded, pass 3 | 47.2% [25, 69] | 2.91 | 99.7% | 14.2 |
+
+Chance attribution is 8.3 percent.
+
+**Prediction 1 failed.** After three rounds of polishing, attribution was 3 and 6 points below the unedited level, inside the 10 points we had said would count against the claim, and authors did not move closer together. By the rule fixed in advance, the claim that polishing flattens voice is **not supported at this scale** on this measure. Prediction 2 held. Prediction 3 is moot.
+
+**What did change.** Polishing replaced 27 to 32 percent of the author's three-word sequences and cut the variation in sentence length by about a sixth, most of it in the first pass. The guarded instruction kept 99.7 percent of the wording and returned 22 to 24 of 36 passages untouched. The bounded instruction therefore does what it says, and the reason to use it is control over the author's words. This experiment gives no evidence that it saves a statistical fingerprint.
+
+**Limits.** Unedited attribution sat exactly at the 50 percent floor, so the measure is barely strong enough and the intervals are wide. Function words may be the last thing an editor touches; content, stance and pronouns, where the literature finds larger drift (H-12, B-18), were not scored. The authors are canonical, long dead and possibly memorized, and a modern amateur may be flattened more.

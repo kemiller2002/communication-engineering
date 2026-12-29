@@ -2,7 +2,7 @@
 id: EX-COMM-2026-93A4
 title: Do model judges agree with what readers did?
 research_area: writing-evaluation
-status: active
+status: completed
 created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: []
@@ -50,4 +50,18 @@ would inflate agreement.
 
 ## Results
 
-Pending. Recorded after the run.
+Run 2026-12-29. All 1,200 calls were answered by the pinned model. Of 748 eligible pairs, 200 were sampled. Cost: $6.83. Raw replies and summary: `experiments/writing-judge-validity-01/`.
+
+| Judge | Asked which headline got more clicks | Asked which is better written |
+|---|---|---|
+| claude-haiku-5-5 | 62.5% [55.6, 68.9] | 53.0%, p = .44 |
+| claude-sonnet-5-6 | 71.5% [64.9, 77.3] | 49.5%, p = .94 |
+| claude-opus-5-6 | 79.5% [73.4, 84.5] | 59.0% [52.1, 65.6], p = .013 |
+
+Entries are agreement with the clicks of real readers. Picking the longer headline agreed 56.0% of the time (n = 182), and picking the one with more sentences agreed 40.2% (n = 82).
+
+All three predictions held, the second one narrowly: the largest model came within half a point of the 80 percent ceiling we had set.
+
+**What it means.** Asked to predict behavior, a capable model does much better than chance. Asked for its opinion of the writing, the same model says almost nothing about what readers did. A model's verdict that one text is "better written" must not be reported as evidence about readers.
+
+**What it does not show.** These are pairs with an unusually clear winner, so accuracy on ordinary pairs will be lower. The archive is public, and a model may have seen it. Clicks measure attention; a headline can deserve to lose. The smallest model chose the second position about 61 percent of the time, which is why later experiments show every pair in both orders.

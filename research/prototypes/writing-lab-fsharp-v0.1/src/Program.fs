@@ -71,4 +71,8 @@ let main argv =
         Compare.conditions (List.ofArray (judges'.Split ',')) checker packs context instructions notes patterns outDir; 0
     | [ "idea-style"; judges'; checker; topics; outDir ] -> Compare.ideaStyle (List.ofArray (judges'.Split ',')) checker topics outDir; 0
     | [ "citations"; evidence; outFile ] -> Citations.run evidence outFile; 0
+    | [ "evidence"; root ] -> Catalog.evidence root; 0
+    | [ "cites"; root ] -> Catalog.cites root; 0
+    | [ "patterns"; root ] -> min 1 (Catalog.patterns root)
+    | [ "matrix"; root ] -> min 1 (Catalog.matrix root)
     | _ -> eprintfn "usage: see README.md for the commands and their arguments"; 2

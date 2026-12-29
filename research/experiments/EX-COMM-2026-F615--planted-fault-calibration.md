@@ -2,7 +2,7 @@
 id: EX-COMM-2026-F615
 title: Do model judges and checkers notice faults we planted?
 research_area: writing-evaluation
-status: active
+status: completed
 created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: []
@@ -44,4 +44,18 @@ The faults are crude. Passing this test shows that a judge is not blind. It does
 
 ## Results
 
-Pending. Recorded after the run.
+Run 2026-12-29. Twelve base texts, 468 calls, $6.72. Raw data and summary: `experiments/writing-planted-faults-01/`.
+
+Share of judgments that preferred the undamaged original:
+
+| Judge | Filler added | Specifics removed | Padded 60% | Paragraphs shuffled | Identical pair |
+|---|---|---|---|---|---|
+| claude-haiku-5-5 | 0.92 [0.79, 1.00] | 1.00 | 0.67 [0.50, 0.83] | 0.96 | 24 of 24 ties |
+| claude-sonnet-5-6 | 1.00 | 1.00 | 0.96 [0.88, 1.00] | 1.00 | 24 of 24 ties |
+| claude-opus-5-6 | 1.00 | 1.00 | 1.00 | 1.00 | 24 of 24 ties |
+
+Both checkers reported more problems in the drifted copy for 12 of 12 texts (about 2.2 against 0.0 to 0.1), so both found nearly every planted error with almost no false alarms.
+
+**Decisions under the preregistered rules.** All three judges are admitted. Both checkers are admitted, and the larger model is used. No judge preferred padding, so the length rule does not bind, though haiku is weak there and length is reported anyway. No fault here went undetected by all judges.
+
+**What it does not show.** The faults were crude. Passing means a judge is not blind. It leaves open whether a judge can rank two competent pieces the way their readers would.

@@ -29,4 +29,4 @@ A ledger effect under 5 points, or plain survival above 90 percent (EX-COMM-2026
 
 ## Current assessment
 
-Proposed before the experiment named in its record was run. The assessment below is updated only from recorded results.
+Supported under hard compression and not in ordinary summaries. In EX-COMM-2026-D032 the rule had no effect because plain survival was already about 99 percent. In EX-COMM-2026-2A09, where the target was one sentence or a headline, the rule raised survival by 29 points across eight synthetic documents (p = .008). The gain is large for the smallest model and modest for the largest. Confidence stays low until the result is repeated on real reports and with readers.

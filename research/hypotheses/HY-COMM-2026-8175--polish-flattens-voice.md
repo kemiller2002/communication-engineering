@@ -29,4 +29,4 @@ Attribution within 10 points of the unedited level after three polishing passes 
 
 ## Current assessment
 
-Proposed before the experiment named in its record was run. The assessment below is updated only from recorded results.
+Not supported by its first test. In EX-COMM-2026-8EF7, three polishing passes left attribution within 10 points of the unedited level, which is the result named above as contradicting. Wording and sentence variation did change. The hypothesis stays open only in a narrower form, that polishing alters stance, pronouns or content, because published studies report that and this test did not measure it. The second statement, that a bounded instruction limits change, held.

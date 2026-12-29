@@ -2,7 +2,7 @@
 id: EX-COMM-2026-D032
 title: Do limiting conditions survive when a report is shortened?
 research_area: information-density
-status: active
+status: completed
 created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: [HY-COMM-2026-71BF]
@@ -47,4 +47,10 @@ unusually dense in conditions.
 
 ## Results
 
-Pending. Recorded after the run.
+Run 2026-12-29. 384 outputs, $2.26. Raw data and summary: `experiments/writing-qualifier-survival-01/`.
+
+**Null, at the ceiling.** Limits survived in 97.5 to 100 percent of cases in every one of the 24 cells. The ledger rule changed survival by -0.4 points [-0.8, 0.0], p = .50. Placement changed it by less than 0.3 points. Outputs kept nearly all six findings.
+
+A hand reading of three sampled outputs agreed with the pattern scorer.
+
+**What it means.** The prediction failed. These models do not casually drop conditions when the target is about as long as the source, and an instruction to keep them adds nothing. The source texts ran to about 100 words and the targets to 90 and 120, so nothing had to be left out. EX-COMM-2026-2A09 was preregistered afterward to ask the separate question of what happens when something must go. This result stands as a null for ordinary short summaries.

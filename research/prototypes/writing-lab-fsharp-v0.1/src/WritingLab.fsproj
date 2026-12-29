@@ -23,6 +23,7 @@
     <Compile Include="IdeaStyle.fs" />
     <Compile Include="Compare.fs" />
     <Compile Include="Citations.fs" />
+    <Compile Include="Catalog.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
 </Project>

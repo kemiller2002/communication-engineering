@@ -1,0 +1,243 @@
+{
+  "experiment": "EX-W4 voice under repeated editing",
+  "authors": 12,
+  "chanceAttribution": 0.08333,
+  "calls": 432,
+  "costUsd": 10.94197,
+  "rows": [
+    {
+      "model": "none",
+      "edit": "original",
+      "pass": 0,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.5,
+      "ci95": [
+        0.27778,
+        0.72222
+      ],
+      "clusters": 12,
+      "meanRank": 2.52778,
+      "spreadBetweenAuthors": 2.909,
+      "originalTrigramsKept": 1,
+      "unchanged": 36,
+      "meanWords": 487.02778,
+      "sentenceLengthSd": 14.37839
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "edit": "polish",
+      "pass": 1,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.66667
+      ],
+      "clusters": 12,
+      "meanRank": 2.63889,
+      "spreadBetweenAuthors": 2.92817,
+      "originalTrigramsKept": 0.84368,
+      "unchanged": 0,
+      "meanWords": 477.25,
+      "sentenceLengthSd": 12.56714
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "edit": "polish",
+      "pass": 2,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.66667
+      ],
+      "clusters": 12,
+      "meanRank": 2.63889,
+      "spreadBetweenAuthors": 2.94009,
+      "originalTrigramsKept": 0.76936,
+      "unchanged": 0,
+      "meanWords": 470.27778,
+      "sentenceLengthSd": 12.15478
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "edit": "polish",
+      "pass": 3,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.69444
+      ],
+      "clusters": 12,
+      "meanRank": 2.63889,
+      "spreadBetweenAuthors": 2.9558,
+      "originalTrigramsKept": 0.73062,
+      "unchanged": 0,
+      "meanWords": 467.33333,
+      "sentenceLengthSd": 11.8278
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "edit": "guarded",
+      "pass": 1,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.69444
+      ],
+      "clusters": 12,
+      "meanRank": 2.55556,
+      "spreadBetweenAuthors": 2.90828,
+      "originalTrigramsKept": 0.9979,
+      "unchanged": 25,
+      "meanWords": 487.16667,
+      "sentenceLengthSd": 14.37382
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "edit": "guarded",
+      "pass": 2,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.69444
+      ],
+      "clusters": 12,
+      "meanRank": 2.55556,
+      "spreadBetweenAuthors": 2.90777,
+      "originalTrigramsKept": 0.9976,
+      "unchanged": 24,
+      "meanWords": 487.25,
+      "sentenceLengthSd": 14.3838
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "edit": "guarded",
+      "pass": 3,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.69444
+      ],
+      "clusters": 12,
+      "meanRank": 2.55556,
+      "spreadBetweenAuthors": 2.90777,
+      "originalTrigramsKept": 0.9976,
+      "unchanged": 24,
+      "meanWords": 487.25,
+      "sentenceLengthSd": 14.3838
+    },
+    {
+      "model": "claude-opus-5-6",
+      "edit": "polish",
+      "pass": 1,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.44444,
+      "ci95": [
+        0.22222,
+        0.66667
+      ],
+      "clusters": 12,
+      "meanRank": 2.5,
+      "spreadBetweenAuthors": 2.94313,
+      "originalTrigramsKept": 0.81076,
+      "unchanged": 0,
+      "meanWords": 472.61111,
+      "sentenceLengthSd": 12.89959
+    },
+    {
+      "model": "claude-opus-5-6",
+      "edit": "polish",
+      "pass": 2,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.30556,
+        0.66667
+      ],
+      "clusters": 12,
+      "meanRank": 2.63889,
+      "spreadBetweenAuthors": 2.98416,
+      "originalTrigramsKept": 0.72958,
+      "unchanged": 0,
+      "meanWords": 464.88889,
+      "sentenceLengthSd": 12.36288
+    },
+    {
+      "model": "claude-opus-5-6",
+      "edit": "polish",
+      "pass": 3,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.44444,
+      "ci95": [
+        0.25,
+        0.63889
+      ],
+      "clusters": 12,
+      "meanRank": 2.69444,
+      "spreadBetweenAuthors": 3.00155,
+      "originalTrigramsKept": 0.68207,
+      "unchanged": 0,
+      "meanWords": 460.86111,
+      "sentenceLengthSd": 12.02734
+    },
+    {
+      "model": "claude-opus-5-6",
+      "edit": "guarded",
+      "pass": 1,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.69444
+      ],
+      "clusters": 12,
+      "meanRank": 2.55556,
+      "spreadBetweenAuthors": 2.90773,
+      "originalTrigramsKept": 0.99746,
+      "unchanged": 23,
+      "meanWords": 487.22222,
+      "sentenceLengthSd": 14.16912
+    },
+    {
+      "model": "claude-opus-5-6",
+      "edit": "guarded",
+      "pass": 2,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.69444
+      ],
+      "clusters": 12,
+      "meanRank": 2.55556,
+      "spreadBetweenAuthors": 2.90773,
+      "originalTrigramsKept": 0.99729,
+      "unchanged": 23,
+      "meanWords": 487.22222,
+      "sentenceLengthSd": 14.16912
+    },
+    {
+      "model": "claude-opus-5-6",
+      "edit": "guarded",
+      "pass": 3,
+      "texts": 36,
+      "attributedToTrueAuthor": 0.47222,
+      "ci95": [
+        0.25,
+        0.69444
+      ],
+      "clusters": 12,
+      "meanRank": 2.55556,
+      "spreadBetweenAuthors": 2.9078,
+      "originalTrigramsKept": 0.99716,
+      "unchanged": 22,
+      "meanWords": 487.27778,
+      "sentenceLengthSd": 14.16947
+    }
+  ]
+}
