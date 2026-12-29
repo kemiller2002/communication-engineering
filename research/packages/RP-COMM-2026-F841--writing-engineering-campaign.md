@@ -47,7 +47,7 @@ derived_from: [INPUT-62c9cc73844870d6]
 
 Not on this evidence, when the request already contains good facts, a named reader and clear limits. The method's new writing instructions won 62 percent of model judgments against an ordinary request, which did not pass our significance rule, and only 53 percent on held-out briefs. What clearly helped was a second pass: telling the model "Improve the draft below" won 78 percent, and that needs none of our guidance. It also beat our own editing guide, 64 percent to 36. One narrow rule did earn its place. In headlines and single sentences, telling the model to drop a finding before dropping its condition raised the survival of conditions from about 70 to 99 percent. No human reader has been involved.
 
-The rest of the package is in the [results](../frameworks/writing/WRITING-EXPERIMENT-RESULTS.md), the [quick start](../frameworks/writing/WRITING-QUICK-START.md) and the [backlog](../analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md).
+The rest of the package is in the [results](https://github.com/kemiller2002/communication-engineering/blob/main/research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md), the [quick start](https://github.com/kemiller2002/communication-engineering/blob/main/research/frameworks/writing/WRITING-QUICK-START.md) and the [backlog](https://github.com/kemiller2002/communication-engineering/blob/main/research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md).
 
 # Original Objective
 
@@ -99,7 +99,7 @@ That a more thorough guide is a better guide. That a judge who catches planted f
 
 # Open Questions
 
-See the [backlog](../analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md).
+See the [backlog](https://github.com/kemiller2002/communication-engineering/blob/main/research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md).
 
 # Recommended Next Research
 
@@ -163,7 +163,7 @@ Load `agent-instructions/` and at most three pattern cards. Do not load the hand
 
 # Handoff Instructions
 
-Start with `HANDOFF.md`, then the [dashboard](../../context/WRITING-CAMPAIGN-DASHBOARD.md).
+Start with `HANDOFF.md`, then the [dashboard](https://github.com/kemiller2002/communication-engineering/blob/main/context/WRITING-CAMPAIGN-DASHBOARD.md).
 
 # Research Journal
 
@@ -171,7 +171,7 @@ JR-COMM-2026-1E85.
 
 # Appendix
 
-[Traceability matrix](../analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md), [adversarial review](../analyses/writing-engineering/ADVERSARIAL-REVIEW.md), [sample portfolio](../../experiments/writing-portfolio-samples-01/SAMPLE-PORTFOLIO.md).
+[Traceability matrix](https://github.com/kemiller2002/communication-engineering/blob/main/research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md), [adversarial review](https://github.com/kemiller2002/communication-engineering/blob/main/research/analyses/writing-engineering/ADVERSARIAL-REVIEW.md), [sample portfolio](https://github.com/kemiller2002/communication-engineering/blob/main/experiments/writing-portfolio-samples-01/SAMPLE-PORTFOLIO.md).
 
 # Completion Checklist
 

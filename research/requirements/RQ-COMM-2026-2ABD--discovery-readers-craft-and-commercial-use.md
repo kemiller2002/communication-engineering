@@ -30,7 +30,7 @@ derived_from: [INPUT-a0ffdb4f58c05ce9]
 
 **Requirement.** Study how original thought is found, how readers attend to and remember a text, what respects their autonomy, how craft transfers across genres and cultures, how a writing lab stays reproducible, and what is commercially worth doing.
 
-**State.** Each label has its own row, with status, finding, gap and next step, in the [traceability matrix](../analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md). The full original text is kept in the Praxis intake archive and is not repeated here.
+**State.** Each label has its own row, with status, finding, gap and next step, in the [traceability matrix](https://github.com/kemiller2002/communication-engineering/blob/main/research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md). The full original text is kept in the Praxis intake archive and is not repeated here.
 
 **Acceptance.** Every label in the range has a disposition that names existing artifacts or says why there are none. This is checked by the writing lab's `matrix` command. Acceptance does not mean that the underlying research claims are proven.
 
