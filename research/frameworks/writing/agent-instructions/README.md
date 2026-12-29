@@ -1,11 +1,11 @@
 # Agent writing instructions (candidates)
 
-Two short modules, tested against ordinary requests in EX-COMM-2026-E267. Neither is released, and neither belongs in `agent-context/` until the owner decides (DF-COMM-2026-22D0).
+Two short modules, tested against ordinary requests in EX-COMM-2026-E267. **Neither has earned a place as a default.** `WRITE.md` did not pass its test, and a plain second pass beat `EDIT.md`. Neither is released, and neither belongs in `agent-context/` until the owner decides (DF-COMM-2026-22D0).
 
 | Module | Use it | Don't use it | Input it needs | Stop when |
 |---|---|---|---|---|
 | [WRITE.md](WRITE.md) | A person will read the piece to decide, act or understand | A routine notice where the facts say everything | A reader, a purpose, numbered facts, limits, prohibitions | A fact, decision or experience is missing: ask |
-| [EDIT.md](EDIT.md) | A finished draft with facts to protect | No named defect. A polish for its own sake costs meaning (EX-COMM-2026-8EF7 replaced 27 to 32 percent of the three-word sequences) | The draft and its fact sheet | Two rounds, or no change that alters what the reader does |
+| [EDIT.md](EDIT.md) | A draft whose author's words matter | A draft that a model wrote. There, "Improve the draft below" beat this module 64 to 36 (EX-COMM-2026-1C52). Also skip it when there is no named defect: a polish for its own sake costs wording (EX-COMM-2026-8EF7 replaced 27 to 32 percent of the three-word sequences) | The draft and its fact sheet | Two rounds, or no change that alters what the reader does |
 
 ## One extra line for headlines and single sentences
 

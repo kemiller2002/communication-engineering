@@ -44,6 +44,29 @@
   {
     "author_agent": "anthropic/claude-code",
     "created": "2026-12-29",
+    "id": "EX-COMM-2026-1C52",
+    "inputs": [
+      "experiments/writing-seven-conditions-01/",
+      "research/frameworks/writing/agent-instructions/EDIT.md"
+    ],
+    "outputs": [
+      "experiments/writing-edit-controls-01/"
+    ],
+    "path": "research/experiments/EX-COMM-2026-1C52--was-it-the-editing-guidance.md",
+    "related_theories": [],
+    "research_area": "writing-evaluation",
+    "status": "active",
+    "tags": [
+      "editing",
+      "control",
+      "follow-up"
+    ],
+    "tests_hypotheses": [],
+    "title": "Was it the editing guidance, or any second pass?"
+  },
+  {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
     "derived_from": [
       "INPUT-62c9cc73844870d6"
     ],
@@ -74,7 +97,7 @@
     },
     "related_theories": [],
     "research_area": "writing-evaluation",
-    "status": "active",
+    "status": "completed",
     "tags": [
       "original-thought",
       "eloquence",
@@ -302,7 +325,7 @@
       "TH-COMM-2026-0001"
     ],
     "research_area": "writing-evaluation",
-    "status": "active",
+    "status": "completed",
     "tags": [
       "comparison",
       "held-out",

@@ -8,6 +8,12 @@ Research Publisher is installed through the released `@echelon-foundry/research-
 
 The legacy research corpus was preserved during modernization and verified by a protected SHA-256 inventory.
 
+## Writing engineering campaign (2026-12-29)
+
+Not on this evidence, when the request already contains good facts, a named reader and clear limits. The method's new writing instructions won 62 percent of model judgments against an ordinary request, which did not pass our significance rule, and only 53 percent on held-out briefs. What clearly helped was a second pass: telling the model "Improve the draft below" won 78 percent, and that needs none of our guidance. It also beat our own editing guide, 64 percent to 36. One narrow rule did earn its place. In headlines and single sentences, telling the model to drop a finding before dropping its condition raised the survival of conditions from about 70 to 99 percent. No human reader has been involved.
+
+Package `RP-COMM-2026-F841`; one-page view in [`WRITING-CAMPAIGN-DASHBOARD.md`](WRITING-CAMPAIGN-DASHBOARD.md). The operational context under `agent-context/` is unchanged.
+
 ## Observed facts
 
 - `RP-COMM-2026-0001` is in review with six evidence records, two hypotheses, and candidate theory `TH-COMM-2026-0001`.

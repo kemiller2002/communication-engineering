@@ -86,6 +86,30 @@
     "title": "Outcome-measure validity investigation"
   },
   {
+    "author_agent": "anthropic/claude-code",
+    "created": "2026-12-29",
+    "evidence_ids": [],
+    "hypothesis_ids": [
+      "HY-COMM-2026-0700",
+      "HY-COMM-2026-6B87",
+      "HY-COMM-2026-8175",
+      "HY-COMM-2026-71BF"
+    ],
+    "id": "JR-COMM-2026-1E85",
+    "path": "research/journals/JR-COMM-2026-1E85--writing-engineering-campaign.md",
+    "related_mission": "MS-COMM-2026-6108",
+    "related_package": "RP-COMM-2026-F841",
+    "research_area": "writing-engineering",
+    "tags": [
+      "writing-engineering",
+      "journal"
+    ],
+    "theory_ids": [
+      "TH-COMM-2026-0001"
+    ],
+    "title": "Writing engineering campaign journal"
+  },
+  {
     "author_agent": "codex",
     "created": "2026-08-02",
     "evidence_ids": [

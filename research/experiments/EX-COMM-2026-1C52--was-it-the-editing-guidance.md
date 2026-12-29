@@ -2,7 +2,7 @@
 id: EX-COMM-2026-1C52
 title: Was it the editing guidance, or any second pass?
 research_area: writing-evaluation
-status: active
+status: completed
 created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: []
@@ -46,4 +46,24 @@ The generic edit will also win. The guided edit will not clearly beat it.
 
 ## Results
 
-Pending. Recorded after the run.
+**Any second pass gets the credit, and the guidance made the pass weaker.**
+
+| Comparison | Win rate | 95% interval | p | Holm p | Held out | By judge (small / middle / large) |
+|---|---|---|---|---|---|---|
+| Generic against ordinary | 77.8% | 73.4 to 81.9 | .0005 | .0015 | 75.3% | 55.7 / 83.9 / 93.8 |
+| Guided against generic | 36.5% | 30.9 to 43.1 | .0039 | .0078 | 37.2% | 49.0 / 38.5 / 21.9 |
+| Sham against ordinary | 46.4% | 44.1 to 48.8 | .0195 | .0195 | 46.9% | 45.8 / 44.8 / 48.4 |
+
+| Edit | Three-word sequences kept | Mean words | Pieces with a fact problem |
+|---|---|---|---|
+| Guided (`EDIT.md`) | 94.9% | 405 | 3 of 48 (from EX-COMM-2026-E267) |
+| Generic | 63.3% | 398 | 4 of 48 |
+| Sham | 85.4% | 396 | 5 of 48 |
+
+864 judgments, 96 new pieces, $16.69.
+
+By the rules above, the guidance does not get the credit for the win in EX-COMM-2026-E267. The sham edit did not win, so the judges were not simply rewarding altered text. The sham changed more than the requested five percent.
+
+**Prediction.** Correct on both counts, and the guided edit did worse than predicted: it lost.
+
+**Reading.** The guide tells an editor to change little, and the judges preferred the edit that changed more. Whether that preference is worth having is a separate matter. EX-COMM-2026-8EF7 showed that free polishing replaces much of an author's wording, and these judges come from the same family as the editors, so they may share their taste. For a draft written by a model there is no author to protect, and the plain request is simpler and did better.

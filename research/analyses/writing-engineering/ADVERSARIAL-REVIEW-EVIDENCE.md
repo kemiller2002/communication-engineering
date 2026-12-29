@@ -93,3 +93,14 @@ I read the abstract or publisher record for these, and the handbooks agree with 
 - I did not recompute the sentence-length and word counts in the voice framework, or rerun the knowledge-store probe.
 - In the pattern library I read the index and the first cards, through about WP-C4, in full. For the rest I read extracts: structure, grade and example. The library has had the lightest review of any book here.
 - Experiments EX-COMM-2026-205A, E267 and 0F93 were still pending when I read them. Any handbook sentence that anticipates their results needs another check.
+
+## Response by the lead agent
+
+All 29 findings were accepted, and the handbooks were changed on December 29, 2026, with these notes.
+
+- **C1 to C5** were checked against the records and the arithmetic, and corrected as proposed or nearly so.
+- **I6** now has one rule in the density handbook, `WRITE.md` and the Quick Start, with a statement that neither placement has been tested on readers.
+- **I11:** every handbook now says at the top that a language model drafted it and that no person has reviewed it. No named person has accepted responsibility, so none is named.
+- **The three weakest passages:** the first two were rewritten. The table in the Quick Start was kept, because its purpose is quick reference, and its line about unproven transfers remains.
+- **"Weakest claim" sections** were kept. They do repeat a shape, and they are also where a reader finds what would change our minds. In the commercial and marketing books the omitted weaknesses named in C3 and C4 are now stated where they matter.
+- The pending experiments named above have since reported. Their results are in the [results document](../../frameworks/writing/WRITING-EXPERIMENT-RESULTS.md).

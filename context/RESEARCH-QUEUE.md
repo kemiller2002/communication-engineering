@@ -21,6 +21,10 @@ The model is governed by `DF-COMM-2026-0001`.
 | P2 | RQ-COMM-011 | Why does some documentation remain useful for decades? | Idea | Very Low | corpus and outcome definition | longitudinal study scope |
 | P3 | RQ-COMM-009 | How should AI select communication strategies safely? | Idea | Very Low | RQ-004, RQ-008, RQ-010 | validated inputs and abstention rules |
 
+## Writing engineering questions
+
+Sixteen further questions are ranked in the [writing backlog](../research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md). Its first item, the reader study, depends on RQ-COMM-003 and RQ-COMM-004 above and could close RQ-COMM-007 for one task.
+
 ## Portfolio status
 
 - **Highest-value work:** obtain named-audience/task evidence for RQ-COMM-001,

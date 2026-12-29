@@ -32,7 +32,7 @@ Integrate documents before software. The evidence supports a few narrow instruct
    - *Website:* the homepage presents EDF without the null results that EDF's own README leads with. Proposed fix: use the limit sentence from sample FP-01 or FP-11.
    - *Aevor:* two rule questions need the owner's answer before human testing. May a helper spend Resolve on a friend's roll? That one came up at simulated tables. Does an attacking animal count as a person for *Buy Us Time*? That one came up while we rewrote the card. The Rulebook Writing Playbook also notes that nothing says which wins when a card and the game master's rules disagree.
 
-**2. After an independent review.** Decide whether to release `WRITE.md` and `EDIT.md` through `agent-context/`. The gate is in the evaluation framework, and the result of EX-COMM-2026-E267 is its main input. Roll back by restoring the previous manifest version. Watch for more requests for clarification than writers can answer.
+**2. After an independent review.** Decide whether to release `WRITE.md` and `EDIT.md` through `agent-context/`. Our recommendation is not to release either now. `WRITE.md` did not pass its test (EX-COMM-2026-E267), and a plain second pass beat `EDIT.md` (EX-COMM-2026-1C52). The one line worth offering is the rule about conditions in headlines and single sentences. The gate is in the evaluation framework. Roll back by restoring the previous manifest version. Watch for more requests for clarification than writers can answer.
 
 **3. After one human study.** Build the ledger checker described below, if the study shows that claims and limits are where drafts fail.
 

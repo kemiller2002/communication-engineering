@@ -42,7 +42,7 @@ Any run must follow these rules:
 1. **Pin the model and record what answered.** Discard a reply from any other model. Automatic routing invalidated two earlier experiments here.
 2. **Show every pair in both orders** and allow ties. In our headline test the smallest model picked the second position about 61 percent of the time.
 3. **Ask about a named reader**, never about quality in general.
-4. **Plant known faults first.** A judge that misses them is not used.
+4. **Plant known faults first, and test for position.** A judge that misses the faults is not used. Neither is one that keeps choosing the same position between two good texts. Our smallest judge passed the first test and failed the second, picking the second piece in 636 of 672 close comparisons (EX-COMM-2026-E267).
 5. **Report length** beside every preference.
 6. **Count the brief, not the judgment.** Forty judgments of one brief are one observation.
 7. **Publish losses and ties** in the same table as wins.
@@ -91,10 +91,11 @@ People disagree about writing for good reasons, so an annotation guide has to se
 
 A pattern or instruction is promoted only when all of these are on record: the mechanism and scope are stated; at least two independent tests support it, one of them outside the genre where it was found; its counterexamples were looked for; reader evidence exists if the claim concerns readers; a cost is stated; and someone other than its author has reviewed it.
 
-Three candidates are refused promotion today, to show that the gate does something:
+Four candidates are refused promotion today, to show that the gate does something:
 
 - *"Polishing with AI erases an author's statistical voice."* It failed its own preregistered test (EX-COMM-2026-8EF7).
 - *"Always tell the model to keep limits attached."* It has no effect when there is room (EX-COMM-2026-D032). The narrow version, for headlines and single sentences, remains a candidate.
+- *Our editing guide, for drafts written by a model.* A plain request to improve the draft beat it (EX-COMM-2026-1C52).
 - *"Put the important word last in the sentence."* The closest experiment we found supports clause rank instead of position {{C-08}}.
 
 ## Comparing human, assisted and automatic workflows

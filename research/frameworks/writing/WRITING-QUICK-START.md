@@ -18,7 +18,7 @@ You have something to write and about ten minutes to spend on doing it better. S
 4. **Write the limit that would change the reader's decision** (one minute). Put it beside the claim.
 5. **List what you don't know** (two minutes). Ask for it, or say that it is missing. Never fill it in.
 
-Then draft, trace every fact back to its source, cut what any competitor could have written, and revise twice at most, unless a named defect remains. The [editorial handbook](EDITORIAL-ENGINEERING-HANDBOOK.md) covers that case.
+Then draft. If a model wrote the draft, ask it once to improve the draft; in our tests that helped more than any guidance we wrote (EX-COMM-2026-1C52). Trace every fact back to its source, cut what any competitor could have written, and revise twice at most, unless a named defect remains. The [editorial handbook](EDITORIAL-ENGINEERING-HANDBOOK.md) covers that case.
 
 ## By genre
 

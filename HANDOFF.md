@@ -1,5 +1,26 @@
 # Communication Engineering handoff
 
+## Writing engineering campaign, 2026-12-29 (start here)
+
+**State.** The first cycle is complete. `RP-COMM-2026-F841` is the package, and `context/WRITING-CAMPAIGN-DASHBOARD.md` shows everything on one page.
+
+**What we learned.** Not on this evidence, when the request already contains good facts, a named reader and clear limits. The method's new writing instructions won 62 percent of model judgments against an ordinary request, which did not pass our significance rule, and only 53 percent on held-out briefs. What clearly helped was a second pass: telling the model "Improve the draft below" won 78 percent, and that needs none of our guidance. It also beat our own editing guide, 64 percent to 36. One narrow rule did earn its place. In headlines and single sentences, telling the model to drop a finding before dropping its condition raised the survival of conditions from about 70 to 99 percent. No human reader has been involved.
+
+**What is not done.** No person has read, rated or used any of this writing. The handbooks are unreviewed drafts. `agent-context/` was deliberately not changed (DF-COMM-2026-22D0).
+
+**Next actions.**
+
+1. Owner: decide on the reader study and the other items under "Decisions waiting" in the dashboard.
+2. Agent, with no approval needed: repeat the seven-condition and compression runs with a second provider (backlog item 5), then the source-injection test (item 7).
+3. Agent: when a disposition changes, edit `research/analyses/writing-engineering/dispositions/` and rerun the lab's `matrix` command. Do not edit the matrix.
+
+**Commands.** `research/prototypes/writing-lab-fsharp-v0.1/README.md`. Experiments resume from their stored replies.
+
+**Traps.** `claude-haiku-5-5` picks the second text almost every time on close comparisons, so do not use it as a preference judge. Handbook citations were generated from evidence keys; the key map is `evidence-ids.json`. The rest of this file describes earlier work and is unchanged.
+
+---
+
+
 ## Objective
 
 Validate a small, evidence-bounded operational Communication Engineering context while continuing the research portfolio toward a valid participant-facing behavioral test.

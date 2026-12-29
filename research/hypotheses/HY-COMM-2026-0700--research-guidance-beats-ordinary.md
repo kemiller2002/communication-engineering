@@ -41,4 +41,4 @@ A win rate whose interval lies inside 0.40 to 0.60 against the ordinary conditio
 
 ## Current assessment
 
-Proposed before the experiment named in its record was run. The assessment below is updated only from recorded results.
+Not supported, and not refuted. The instructions won 62.2 percent of model judgments (interval 54.5 to 69.4), but the corrected p was .088 and the win rate on held-out packs was 53.5 percent (EX-COMM-2026-E267). Fact problems did not rise materially (5 of 48 against 3). The same instructions did beat the repository's longer context (61.8 percent, corrected p = .023). No reader has been involved.

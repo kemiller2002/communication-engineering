@@ -23,6 +23,8 @@ For applying the current evidence-bounded communication guidance:
 
 The operational context is intentionally more conservative than the research corpus. It exposes supported foundations while keeping strategy-selection claims visibly provisional.
 
+For writing advice, evidence and test results from the writing engineering campaign, start with the [quick start](research/frameworks/writing/WRITING-QUICK-START.md) or the [experiment results](research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md). These are unreviewed drafts, and none of their claims has been tested on readers.
+
 ## Repository lifecycle capability
 
 Communication Engineering now exposes a dependency-free lifecycle CLI for installing the evidence-bounded operational context into another repository:

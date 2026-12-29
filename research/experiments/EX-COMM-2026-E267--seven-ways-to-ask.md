@@ -2,7 +2,7 @@
 id: EX-COMM-2026-E267
 title: Seven ways to ask for the same piece of writing
 research_area: writing-evaluation
-status: active
+status: completed
 created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: [HY-COMM-2026-0700]
@@ -77,4 +77,34 @@ All writers and judges come from one provider and may share taste. The judges' p
 
 ## Results
 
-Pending. Recorded after the run.
+One condition clearly improved on an ordinary request, one comparison between guides favored the new one, and one condition did harm. The rest are inconclusive. Win rates are against A except in the last row.
+
+| Condition | Win rate | 95% interval | Holm p | Held-out packs | By judge (small / middle / large) | Verdict |
+|---|---|---|---|---|---|---|
+| B, quality advice | 56.8% | 47.9 to 64.1 | 0.314 | 50.0% | 51.0 / 57.8 / 61.5 | Inconclusive |
+| C, current context | 56.6% | 48.3 to 64.6 | 0.314 | 47.9% | 50.0 / 59.4 / 60.4 | Inconclusive |
+| D, new instructions | 62.2% | 54.5 to 69.4 | 0.088 | 53.5% | 51.0 / 64.6 / 70.8 | Inconclusive |
+| E, separate edit | 74.0% | 66.1 to 81.2 | 0.007 | 71.2% | 63.5 / 75.0 / 83.3 | **Improvement** |
+| F, supplied point and voice | 39.2% | 30.9 to 47.6 | 0.178 | 41.7% | 47.9 / 34.4 / 35.4 | **Harm**, by the fact-problem rule |
+| G, chosen patterns | 58.9% | 50.5 to 67.4 | 0.243 | 56.9% | 52.1 / 65.1 / 59.4 | Inconclusive |
+| D against C | 61.8% | 56.2 to 67.4 | 0.023 | 60.4% | 51.0 / 61.5 / 72.9 | **Improvement** |
+
+| Condition | Mean words | Pieces with a fact problem | Cost of the final call |
+|---|---|---|---|
+| A | 395 | 3 of 48 | 1.9 cents |
+| B | 410 | 4 of 48 | 2.4 cents |
+| C | 403 | 5 of 48 | 6.2 cents |
+| D | 408 | 5 of 48 | 2.7 cents |
+| E | 405 | 3 of 48 | 4.6 cents |
+| F | 403 | 9 of 48 | 2.4 cents |
+| G | 407 | 1 of 48 | 3.1 cents |
+
+336 pieces, 2,016 judgments, 336 fact checks, $47.88. No reply came from a model other than the one requested.
+
+- **Editing won.** The edited drafts won 74 percent of judgments, on held-out packs too, while changing about 5 percent of the words. That is a large preference for a small change, so a follow-up tested rival explanations. It found that a plain "Improve the draft below" beats this guided edit 64 to 36 (EX-COMM-2026-1C52). The second pass earns the credit, not the guidance.
+- **The new instructions did not pass.** D won 62 percent, but its corrected p is above .05, and on the held-out packs it won 53 percent. The gain came mostly from the packs its author had worked with. This is what overfitting looks like, though chance could also produce it.
+- **D beat the current context.** The 500-word instructions beat the 4,900-word context, on held-out packs as well, at less than half the cost per call.
+- **The supplied point and voice hurt.** F won 39 percent and had the most pieces with a fact problem, 9 of 48 against 3. Reading the nine flags explains part of this: at least six repeat ideas that were in the author's note and not in the fact sheet, so the checker counted the author's own point as unsupported. The preference result does not depend on the checker. The note was written by an AI standing in for an author.
+- **One judge barely judged.** `claude-haiku-5-5` chose the second piece in 636 of 672 judgments. The crossed order cancels the bias but pulls every rate toward 50 percent. The planted-fault test had admitted it, so that test is too easy to screen judges for close comparisons.
+
+**Against the predictions.** Wrong on the two that mattered: F was expected to gain most and lost, and E was expected to gain little and gained most. Right on D beating C, and B not clearly differing from A. C did not lose.

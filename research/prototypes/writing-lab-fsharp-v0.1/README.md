@@ -25,6 +25,7 @@ Experiments need the `claude` command-line tool, signed in. Each writes every re
 | `conditions JUDGES CHECKER PACKS CONTEXT INSTRUCTIONS NOTES PATTERNS OUT` | Seven ways to ask | EX-COMM-2026-E267 |
 | `idea-style JUDGES CHECKER TOPICS OUT` | Idea against style | EX-COMM-2026-205A |
 | `portfolio JUDGES CHECKER PACKS FINALS SEVEN OUT` | Finished samples against ordinary drafts | EX-COMM-2026-0F93 |
+| `edit-controls JUDGES CHECKER PACKS CONTEXT INSTRUCTIONS NOTES PATTERNS SEVEN OUT` | Guided, plain and sham edits of the same drafts | EX-COMM-2026-1C52 |
 | `citations EVIDENCE OUTFILE` | Does each source exist under the recorded title? | `experiments/writing-citation-check/` |
 | `evidence ROOT`, `cites ROOT`, `patterns ROOT`, `matrix ROOT` | Generate canonical records; exit code 1 when a check fails | |
 

@@ -124,7 +124,8 @@ let patternProblems (known: Set<string>) (p: JsonNode) =
     [ for name in requiredPatternFields do if (Json.field name p).IsNone then $"{key}: missing {name}"
       for e in strings "evidence" p @ strings "contradictory_evidence" p do
           if not (known.Contains e) && not (e.StartsWith "EV-") then $"{key}: unknown evidence {e}"
-      if not (maturities |> List.exists (fun m -> (f "maturity" p).StartsWith m)) then key + ": unknown maturity " + f "maturity" p ]
+      // The grade comes first and stands alone; any qualification follows a semicolon, so the index cannot show half of it.
+      if not (maturities |> List.contains ((f "maturity" p).Split(';')[0].Trim())) then key + ": unknown maturity " + f "maturity" p ]
 
 // ---- requirements ---------------------------------------------------------------------------------------------
 
