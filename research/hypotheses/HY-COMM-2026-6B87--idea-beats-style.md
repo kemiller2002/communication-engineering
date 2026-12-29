@@ -2,7 +2,7 @@
 id: HY-COMM-2026-6B87
 title: A better point improves an article more than a better style
 research_area: writing-engineering
-status: proposed
+status: rejected
 confidence: low
 created: 2026-12-29
 author_agent: anthropic/claude-code
@@ -41,4 +41,4 @@ The styled article wins the direct race, or the race is a draw (EX-COMM-2026-205
 
 ## Current assessment
 
-Proposed before the experiment named in its record was run. The assessment below is updated only from recorded results.
+Rejected in the form tested. The direct race was a draw: 48.3 percent, interval 38.9 to 56.9 (EX-COMM-2026-205A). The found point tended to win when points were judged alone (62.8 percent, corrected p = .29), and the advantage was gone once an article had been written. The test used model judges and points derived from supplied evidence. It says nothing about ideas that come from a person's own work.
