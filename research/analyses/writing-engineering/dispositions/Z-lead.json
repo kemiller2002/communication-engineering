@@ -1,0 +1,912 @@
+[
+ {
+  "label": "WE-001",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/PRIOR-ART-AND-INTEGRATION-MATRIX.md"
+  ],
+  "finding": "Existing records, sibling repositories and answered questions were mapped before new work began.",
+  "gap": "Private repositories were left out of a public document.",
+  "next": ""
+ },
+ {
+  "label": "WE-002",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "Eight dimensions are kept apart and correctness acts as a gate; no composite is allowed.",
+  "gap": "Definitions have not been tested for rater agreement.",
+  "next": "Agreement study on 20 items."
+ },
+ {
+  "label": "WE-003",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Purpose, reader, stakes, accessibility and decision gates are defined in the framework and roadmap.",
+  "gap": "The owner has not approved stakeholder roles.",
+  "next": ""
+ },
+ {
+  "label": "WE-004",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md"
+  ],
+  "finding": "The research package compares what the fields contribute and where they conflict.",
+  "gap": "A synthesis from targeted reading, not a systematic review of each discipline.",
+  "next": ""
+ },
+ {
+  "label": "WE-005",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
+  ],
+  "finding": "Open questions are ranked with a decision, a rival explanation, a next test and an owner.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-006",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Nulls and failed predictions are reported beside gains, including two of our own hypotheses that failed or were narrowed.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-007",
+  "status": "researched",
+  "artifacts": [
+   "research/evidence",
+   "experiments/writing-citation-check/verdicts.json"
+  ],
+  "finding": "Every external source has a canonical record with access level, limits and an automated identity check.",
+  "gap": "Most records rest on abstracts; the check confirms identity, not interpretation.",
+  "next": "Full-text reading of the 20 records that carry the most weight."
+ },
+ {
+  "label": "WE-008",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "Six promotion conditions are set, and three refused promotions show the gate working.",
+  "gap": "No candidate has been taken through the whole gate.",
+  "next": ""
+ },
+ {
+  "label": "WE-009",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-PATTERN-LIBRARY.md",
+   "research/frameworks/writing/"
+  ],
+  "finding": "Each handbook and pattern labels recommendations by maturity, with house preferences named as such.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-010",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Triggers for review, versioning and retirement are defined.",
+  "gap": "No review has come due yet.",
+  "next": ""
+ },
+ {
+  "label": "WE-108",
+  "status": "researched",
+  "artifacts": [
+   "research/experiments/EX-COMM-2026-E267--seven-ways-to-ask.md",
+   "research/experiments/EX-COMM-2026-205A--idea-against-style.md"
+  ],
+  "finding": "Seven experiments were preregistered in Git before their outputs existed; changes were recorded as new experiments.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-109",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/analyses/writing-engineering/source-facts"
+  ],
+  "finding": "Twelve frozen fact packs with sources, limits and prohibitions, six held out.",
+  "gap": "Twelve is far below the target of forty, and all describe one company.",
+  "next": "Add 12 packs from outside Echelon."
+ },
+ {
+  "label": "WE-110",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/analyses/writing-engineering/PRIOR-ART-AND-INTEGRATION-MATRIX.md"
+  ],
+  "finding": "Fully specified briefs were used, and earlier incomplete-brief results were kept separate.",
+  "gap": "Contradictory, poorly sourced and refusable briefs are not in the set.",
+  "next": "Build one pack of each kind."
+ },
+ {
+  "label": "WE-111",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Seven conditions were compared on the same facts, with bundled and single-factor effects kept apart.",
+  "gap": "Human-edited conditions were not possible.",
+  "next": ""
+ },
+ {
+  "label": "WE-112",
+  "status": "researched",
+  "artifacts": [
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md",
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Every call pins a model and records which model answered, with tokens, cost and time.",
+  "gap": "Temperature could not be controlled.",
+  "next": ""
+ },
+ {
+  "label": "WE-113",
+  "status": "researched",
+  "artifacts": [
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md",
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Facts and readers were held constant; judges were blind and saw each pair in both orders; length is reported.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-114",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Faithfulness is checked separately, and a fact problem cannot be offset by preference.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-115",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "Dimensions are defined with the test that settles each one.",
+  "gap": "No anchored examples or reliability data.",
+  "next": "Anchor set of 20 items."
+ },
+ {
+  "label": "WE-116",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md"
+  ],
+  "finding": "Understanding and qualified action are separated from clicks.",
+  "gap": "No live page test.",
+  "next": ""
+ },
+ {
+  "label": "WE-117",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md"
+  ],
+  "finding": "Correct unassisted completion comes first, with critical errors and assistance as guardrails.",
+  "gap": "No participants; earlier gates still apply.",
+  "next": ""
+ },
+ {
+  "label": "WE-118",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "Engagement is treated as attention, not as quality or understanding.",
+  "gap": "No first-party data.",
+  "next": ""
+ },
+ {
+  "label": "WE-119",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md"
+  ],
+  "finding": "Preference, memory, ease, precision and faithfulness are listed as separate measures.",
+  "gap": "Recall was not measured.",
+  "next": ""
+ },
+ {
+  "label": "WE-120",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md",
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Length, surface habits, sentence variation and overlap are reported as descriptions and never used as scores.",
+  "gap": "No correlation with human judgment.",
+  "next": ""
+ },
+ {
+  "label": "WE-121",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/experiments/EX-COMM-2026-93A4--model-judges-against-reader-behavior.md",
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "Model opinions of writing barely tracked real clicks; predictions of clicks did better.",
+  "gap": "No human raters.",
+  "next": "Pilot of the reader study."
+ },
+ {
+  "label": "WE-122",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "A consent-based study is designed with a pilot, privacy rules and stopping criteria.",
+  "gap": "Not authorized or run.",
+  "next": "Owner decision."
+ },
+ {
+  "label": "WE-123",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "Tests treat the brief as the unit, use exact tests and correct for multiple comparisons.",
+  "gap": "Twelve units detect only large effects.",
+  "next": ""
+ },
+ {
+  "label": "WE-124",
+  "status": "researched",
+  "artifacts": [
+   "experiments",
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "Prompts, replies, models and summaries are stored as raw lines with content hashes.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-125",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Results are reported by writer, judge, genre and split.",
+  "gap": "One provider; no human writers; no replication over time.",
+  "next": "Repeat with a second provider."
+ },
+ {
+  "label": "WE-126",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Words, tokens and call cost are reported by condition.",
+  "gap": "Human time and rework were not measured.",
+  "next": ""
+ },
+ {
+  "label": "WE-127",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/experiments/EX-COMM-2026-F615--planted-fault-calibration.md",
+   "research/experiments/EX-COMM-2026-2A09--limits-under-hard-compression.md"
+  ],
+  "finding": "Fact drift, padding, loss of specifics and dropped limits were planted and measured.",
+  "gap": "Analogy, manipulation and injection cases are listed and untested.",
+  "next": "Injection fixture first."
+ },
+ {
+  "label": "WE-128",
+  "status": "researched",
+  "artifacts": [
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "A tested, resumable harness runs every experiment here from a documented command.",
+  "gap": "The human protocol is a design only.",
+  "next": ""
+ },
+ {
+  "label": "WE-129",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/agent-instructions/WRITE.md",
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "New instructions are kept as candidates outside agent-context because that directory may reach six other repositories.",
+  "gap": "Release undecided.",
+  "next": "Independent review, then an owner decision."
+ },
+ {
+  "label": "WE-130",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Types for claims, limits, uses and approvals include unknown and disputed as ordinary values.",
+  "gap": "Signatures only.",
+  "next": ""
+ },
+ {
+  "label": "WE-131",
+  "status": "researched",
+  "artifacts": [
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "All new deterministic code is F#, with judgment left outside it and unit tests beside it.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-132",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "Evidence identity, pattern fields, unknown citations, duplicate sources and label coverage are checked, with positive and negative tests.",
+  "gap": "No terminology or punctuation rules.",
+  "next": ""
+ },
+ {
+  "label": "WE-133",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/agent-instructions/WRITE.md",
+   "research/frameworks/writing/agent-instructions/EDIT.md",
+   "research/frameworks/writing/WRITING-PATTERN-LIBRARY.md"
+  ],
+  "finding": "Two instruction modules and a pattern library were built and compared with ordinary requests.",
+  "gap": "Claim audit, proof and voice modules are described in handbooks, not packaged.",
+  "next": ""
+ },
+ {
+  "label": "WE-134",
+  "status": "merged",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "research/frameworks/writing/agent-instructions/EDIT.md"
+  ],
+  "finding": "Merged with WE-019: two rounds, a protected list and a stop when diagnosis finds nothing.",
+  "gap": "Stopping rules are untested on real editing.",
+  "next": ""
+ },
+ {
+  "label": "WE-135",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "File-based, provider-neutral interfaces and isolation rules are proposed.",
+  "gap": "No implementation.",
+  "next": ""
+ },
+ {
+  "label": "WE-136",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/PRIOR-ART-AND-INTEGRATION-MATRIX.md",
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Fourteen repositories were read at named commits, with owners and boundaries recorded.",
+  "gap": "Interfaces not confirmed by owners.",
+  "next": ""
+ },
+ {
+  "label": "WE-137",
+  "status": "deferred",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Deferred: Forma and Folio were read but no conversion was run.",
+  "gap": "No sample conversion.",
+  "next": "Render one handbook through Folio."
+ },
+ {
+  "label": "WE-139",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Six threats have a named control.",
+  "gap": "No adversarial test was run.",
+  "next": "Plant an instruction inside a source."
+ },
+ {
+  "label": "WE-140",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Readiness was judged against the gates: selector, score, classifier and optimizer all remain refused.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-141",
+  "status": "deferred",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Deferred: no component is justified yet, so there is nothing to install or version.",
+  "gap": "",
+  "next": "Revisit if the ledger checker is approved."
+ },
+ {
+  "label": "WE-142",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Release, regression, rollback and retirement conditions are listed.",
+  "gap": "No release has used them.",
+  "next": ""
+ },
+ {
+  "label": "WE-143",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Authors can export every stage as plain files and nothing replaces the original.",
+  "gap": "Not implemented.",
+  "next": ""
+ },
+ {
+  "label": "WE-144",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-QUICK-START.md",
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Medical, legal, financial and safety content stops and names the specialist.",
+  "gap": "No escalation test.",
+  "next": ""
+ },
+ {
+  "label": "WE-145",
+  "status": "researched",
+  "artifacts": [
+   "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md"
+  ],
+  "finding": "The research package gives findings, counterevidence, limits and priorities with record identifiers.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-146",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
+   "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md"
+  ],
+  "finding": "Handbook and catalog include graded examples and exceptions.",
+  "gap": "Not tested with readers or editors.",
+  "next": ""
+ },
+ {
+  "label": "WE-147",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md"
+  ],
+  "finding": "Covers positioning, claims, headlines, page order and buttons.",
+  "gap": "No live test.",
+  "next": ""
+ },
+ {
+  "label": "WE-148",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md"
+  ],
+  "finding": "Two playbooks cover layered explanation, procedure and rule clarity.",
+  "gap": "No usability session.",
+  "next": ""
+ },
+ {
+  "label": "WE-149",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
+   "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
+   "research/analyses/writing-engineering/samples/LINKEDIN-DRAFTS.md",
+   "research/analyses/writing-engineering/samples/X-DRAFTS.md"
+  ],
+  "finding": "Distinct channel guidance with a draft portfolio and an approval note.",
+  "gap": "Nothing published or measured.",
+  "next": ""
+ },
+ {
+  "label": "WE-150",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md"
+  ],
+  "finding": "Consent, profile fields, overrides and roles are specified.",
+  "gap": "No author has supplied a sample.",
+  "next": "Owner decides whether to provide one."
+ },
+ {
+  "label": "WE-151",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-PATTERN-LIBRARY.md",
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "75 candidate patterns share one checked structure; none is marked promoted.",
+  "gap": "Retrieval was tested only as a menu an agent chooses from.",
+  "next": ""
+ },
+ {
+  "label": "WE-152",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md",
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "Protocols, fixtures, baselines, results and unrun studies are packaged together.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-153",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/samples/SAMPLE-PORTFOLIO.md"
+  ],
+  "finding": "Thirteen content types are covered, each with its source pack, ordinary draft, analysis and check.",
+  "gap": "Samples were judged by models only.",
+  "next": ""
+ },
+ {
+  "label": "WE-154",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Order of work, one candidate component, gates and costs are set out.",
+  "gap": "Costs of people are not estimated.",
+  "next": ""
+ },
+ {
+  "label": "WE-155",
+  "status": "researched",
+  "artifacts": [
+   "HANDOFF.md",
+   "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md"
+  ],
+  "finding": "Work items, results, validation output and next actions are recorded through Praxis.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-156",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "Audience, outcome, size, pilot, consent and a go or no-go rule are defined.",
+  "gap": "Awaiting authorization.",
+  "next": ""
+ },
+ {
+  "label": "WE-157",
+  "status": "researched",
+  "artifacts": [
+   "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md"
+  ],
+  "finding": "New records use the existing schemas, and the publisher and Praxis checks were run with results reported.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-158",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-QUICK-START.md"
+  ],
+  "finding": "A ten-minute start and one path per genre need no other reading.",
+  "gap": "Not timed with a newcomer.",
+  "next": ""
+ },
+ {
+  "label": "WE-159",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
+  ],
+  "finding": "Follow-on questions are ranked, and the leading ones are Praxis work items.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-160",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/ADVERSARIAL-REVIEW.md"
+  ],
+  "finding": "An independent agent reviewed requirements and outputs; findings and responses are recorded.",
+  "gap": "The reviewer is a model from the same family.",
+  "next": "Review by a person."
+ },
+ {
+  "label": "WE-221",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/",
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "The lab lives inside existing Praxis folders and record types.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-222",
+  "status": "deferred",
+  "artifacts": [
+   "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
+  ],
+  "finding": "Deferred: judging excellence across periods needs raters and a rights review.",
+  "gap": "No corpus criteria applied.",
+  "next": "Start with 20 public-domain passages."
+ },
+ {
+  "label": "WE-223",
+  "status": "deferred",
+  "artifacts": [
+   "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
+  ],
+  "finding": "Deferred: revision histories need consenting authors.",
+  "gap": "Only model edits of public-domain text exist here.",
+  "next": "Ask one author."
+ },
+ {
+  "label": "WE-224",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-QUICK-START.md"
+  ],
+  "finding": "Eight failures are organized by cause, each with a rival explanation and a test.",
+  "gap": "House judgment; not checked against real sessions.",
+  "next": ""
+ },
+ {
+  "label": "WE-225",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/analyses/writing-engineering/source-facts",
+   "research/prototypes/writing-lab-fsharp-v0.1/fixtures/idea-style-topics.json"
+  ],
+  "finding": "Thought discovery, faithfulness and compression have tasks.",
+  "gap": "Editorial taste and long-form organization do not.",
+  "next": ""
+ },
+ {
+  "label": "WE-226",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "A two-rater procedure keeps disagreement on record.",
+  "gap": "Not run.",
+  "next": ""
+ },
+ {
+  "label": "WE-227",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "A balanced design with twelve writers is written.",
+  "gap": "Needs paid, consenting writers.",
+  "next": ""
+ },
+ {
+  "label": "WE-228",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/experiments/EX-COMM-2026-8EF7--voice-under-repeated-editing.md",
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Voice was followed through three edits, and overlap across pieces was measured.",
+  "gap": "No sequence of articles by one author.",
+  "next": ""
+ },
+ {
+  "label": "WE-229",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md",
+   "research/prototypes/writing-lab-fsharp-v0.1/README.md"
+  ],
+  "finding": "Two writers and three judges ran on fixed fixtures with recorded identity.",
+  "gap": "One provider; context budget not varied.",
+  "next": ""
+ },
+ {
+  "label": "WE-230",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
+  ],
+  "finding": "Freezing, replacement, retirement and leakage rules are set.",
+  "gap": "The first refresh has not happened.",
+  "next": ""
+ },
+ {
+  "label": "WE-251",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-QUICK-START.md"
+  ],
+  "finding": "Six moves are mapped across five media, with failed or unproven transfers named.",
+  "gap": "Most cells rest on one study or on judgment.",
+  "next": ""
+ },
+ {
+  "label": "WE-252",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-QUICK-START.md"
+  ],
+  "finding": "Two questions set the level of care, with five scenarios and a rule for refusing.",
+  "gap": "Not tested with users.",
+  "next": ""
+ },
+ {
+  "label": "WE-255",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
+  ],
+  "finding": "Shared claims are separated from individual voice, and a person owns each decision.",
+  "gap": "No multi-author fixture.",
+  "next": ""
+ },
+ {
+  "label": "WE-256",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md",
+   "research/frameworks/writing/agent-instructions/EDIT.md"
+  ],
+  "finding": "A draft names its ledger version, its uses and its approver; raw prompts are not kept by default.",
+  "gap": "Not implemented.",
+  "next": ""
+ },
+ {
+  "label": "WE-257",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md",
+   "research/analyses/writing-engineering/PRIOR-ART-AND-INTEGRATION-MATRIX.md"
+  ],
+  "finding": "Three scoped proposals are ready for their owners.",
+  "gap": "No owner has responded.",
+  "next": ""
+ },
+ {
+  "label": "WE-258",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/"
+  ],
+  "finding": "The supplemental handbooks exist, each with its weakest claim named.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-259",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md",
+   "research/analyses/writing-engineering/ADVERSARIAL-REVIEW.md"
+  ],
+  "finding": "Coverage is checked by code and was reviewed by an independent agent.",
+  "gap": "",
+  "next": ""
+ },
+ {
+  "label": "WE-260",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
+  ],
+  "finding": "Triggers, cost limits and exit conditions are proposed.",
+  "gap": "No owner assigned.",
+  "next": ""
+ },
+ {
+  "label": "WE-295",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Existing systems keep their roles and hand over files; no new platform.",
+  "gap": "Permissions not agreed.",
+  "next": ""
+ },
+ {
+  "label": "WE-296",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/analyses/writing-engineering/samples/SAMPLE-PORTFOLIO.md",
+   "research/analyses/writing-engineering/samples/final/FP-08.md"
+  ],
+  "finding": "Twelve reference assignments have frozen facts, readers, purposes, ordinary drafts and held-out cases.",
+  "gap": "The multi-interaction correction assignment was not built.",
+  "next": "Add a correction pack with three exchanges."
+ },
+ {
+  "label": "WE-297",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Ordinary, full-context, distilled, pattern-selected and edited conditions were compared under pinned models.",
+  "gap": "No human editor.",
+  "next": ""
+ },
+ {
+  "label": "WE-298",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
+  ],
+  "finding": "Agents chose their own patterns from an index, and the results were judged blind.",
+  "gap": "Their explanations of fit were not scored.",
+  "next": ""
+ },
+ {
+  "label": "WE-299",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
+   "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
+  ],
+  "finding": "Under the gate, no guidance is released this cycle.",
+  "gap": "",
+  "next": "Independent replication."
+ },
+ {
+  "label": "WE-300",
+  "status": "researched",
+  "artifacts": [
+   "research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md",
+   "research/analyses/writing-engineering/ADVERSARIAL-REVIEW.md",
+   "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
+  ],
+  "finding": "Every label has a disposition, checked by code, and the next work is research, not more requirements.",
+  "gap": "",
+  "next": ""
+ }
+]
