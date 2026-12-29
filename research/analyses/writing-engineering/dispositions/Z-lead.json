@@ -42,12 +42,12 @@
  },
  {
   "label": "WE-005",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
   ],
   "finding": "Open questions are ranked with a decision, a rival explanation, a next test and an owner.",
-  "gap": "",
+  "gap": "The backlog has no owner or uncertainty column, items 5 to 16 name no rival explanation, and no question maps to a work item ID.",
   "next": ""
  },
  {
@@ -62,13 +62,13 @@
  },
  {
   "label": "WE-007",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/evidence",
    "experiments/writing-citation-check/verdicts.json"
   ],
   "finding": "Every external source has a canonical record with access level, limits and an automated identity check.",
-  "gap": "Most records rest on abstracts; the check confirms identity, not interpretation.",
+  "gap": "Evidence records have no licensing field, and 43 of 359 titles were not matched automatically.",
   "next": "Full-text reading of the 20 records that carry the most weight."
  },
  {
@@ -83,13 +83,13 @@
  },
  {
   "label": "WE-009",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/WRITING-PATTERN-LIBRARY.md",
    "research/frameworks/writing/"
   ],
   "finding": "Each handbook and pattern labels recommendations by maturity, with house preferences named as such.",
-  "gap": "",
+  "gap": "Evidence labels are not in every handbook: the evaluation framework and integration roadmap label none of their own recommendations.",
   "next": ""
  },
  {
@@ -110,7 +110,7 @@
    "research/experiments/EX-COMM-2026-E267--seven-ways-to-ask.md",
    "research/experiments/EX-COMM-2026-205A--idea-against-style.md"
   ],
-  "finding": "Seven experiments were preregistered in Git before their outputs existed; changes were recorded as new experiments.",
+  "finding": "Nine experiments were registered in Git before their own outputs existed; two were follow-ups designed after an earlier result.",
   "gap": "",
   "next": ""
  },
@@ -137,12 +137,12 @@
  },
  {
   "label": "WE-111",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
   ],
   "finding": "Seven conditions were compared on the same facts, with bundled and single-factor effects kept apart.",
-  "gap": "Human-edited conditions were not possible.",
+  "gap": "The author-supplied voice condition used notes written by an AI, not by an author.",
   "next": ""
  },
  {
@@ -169,23 +169,23 @@
  },
  {
   "label": "WE-114",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
    "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
   ],
   "finding": "Faithfulness is checked separately, and a fact problem cannot be offset by preference.",
-  "gap": "",
+  "gap": "Only facts and limits were checked; human authority, accessibility and harmful persuasion had no guardrail check.",
   "next": ""
  },
  {
   "label": "WE-115",
-  "status": "specified",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md"
   ],
   "finding": "Dimensions are defined with the test that settles each one.",
-  "gap": "No anchored examples or reliability data.",
+  "gap": "No anchor examples or rater instruction for the dimensions.",
   "next": "Anchor set of 20 items."
  },
  {
@@ -394,23 +394,23 @@
  },
  {
   "label": "WE-135",
-  "status": "specified",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
   ],
   "finding": "File-based, provider-neutral interfaces and isolation rules are proposed.",
-  "gap": "No implementation.",
+  "gap": "Interfaces for voice profile, prompt modules and project context are not defined.",
   "next": ""
  },
  {
   "label": "WE-136",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/analyses/writing-engineering/PRIOR-ART-AND-INTEGRATION-MATRIX.md",
    "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
   ],
-  "finding": "Fourteen repositories were read at named commits, with owners and boundaries recorded.",
-  "gap": "Interfaces not confirmed by owners.",
+  "finding": "Thirteen sibling repositories were read at named commits, with owners and boundaries recorded.",
+  "gap": "Clarity, Fides/Arca and the business repository are named in the requirement and have no verified owner or boundary.",
   "next": ""
  },
  {
@@ -476,35 +476,35 @@
  },
  {
   "label": "WE-144",
-  "status": "specified",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/WRITING-QUICK-START.md",
    "research/frameworks/writing/ECHELON-INTEGRATION-ROADMAP.md"
   ],
   "finding": "Medical, legal, financial and safety content stops and names the specialist.",
-  "gap": "No escalation test.",
+  "gap": "One sentence of policy, with no escalation cases.",
   "next": ""
  },
  {
   "label": "WE-145",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md"
   ],
   "finding": "The research package gives findings, counterevidence, limits and priorities with record identifiers.",
-  "gap": "",
+  "gap": "The five \"what the fields contribute\" claims in the package cite no record.",
   "next": ""
  },
  {
   "label": "WE-146",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
    "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
    "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md"
   ],
   "finding": "Handbook and catalog include graded examples and exceptions.",
-  "gap": "Not tested with readers or editors.",
+  "gap": "There are no editing exercises.",
   "next": ""
  },
  {
@@ -519,13 +519,13 @@
  },
  {
   "label": "WE-148",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
    "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md"
   ],
   "finding": "Two playbooks cover layered explanation, procedure and rule clarity.",
-  "gap": "No usability session.",
+  "gap": "Accessible navigation is absent from both playbooks.",
   "next": ""
  },
  {
@@ -534,8 +534,8 @@
   "artifacts": [
    "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
    "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
-   "research/analyses/writing-engineering/samples/LINKEDIN-DRAFTS.md",
-   "research/analyses/writing-engineering/samples/X-DRAFTS.md"
+   "experiments/writing-portfolio-samples-01/LINKEDIN-DRAFTS.md",
+   "experiments/writing-portfolio-samples-01/X-DRAFTS.md"
   ],
   "finding": "Distinct channel guidance with a draft portfolio and an approval note.",
   "gap": "Nothing published or measured.",
@@ -577,12 +577,12 @@
  },
  {
   "label": "WE-153",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
-   "research/analyses/writing-engineering/samples/SAMPLE-PORTFOLIO.md"
+   "experiments/writing-portfolio-samples-01/SAMPLE-PORTFOLIO.md"
   ],
-  "finding": "Thirteen content types are covered, each with its source pack, ordinary draft, analysis and check.",
-  "gap": "Samples were judged by models only.",
+  "finding": "Twelve pieces cover most of the listed content types, each with its source pack, ordinary draft, analysis and check. LinkedIn and X drafts are separate.",
+  "gap": "There is no manual, only an unexecuted quick start, and no sample has a claim-by-claim ledger.",
   "next": ""
  },
  {
@@ -618,12 +618,12 @@
  },
  {
   "label": "WE-157",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md"
   ],
   "finding": "New records use the existing schemas, and the publisher and Praxis checks were run with results reported.",
-  "gap": "",
+  "gap": "The cited package reports no validate, build or verify result; cite the output.",
   "next": ""
  },
  {
@@ -638,12 +638,12 @@
  },
  {
   "label": "WE-159",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
   ],
-  "finding": "Follow-on questions are ranked, and the leading ones are Praxis work items.",
-  "gap": "",
+  "finding": "Seventeen follow-on questions are ranked in the backlog.",
+  "gap": "The questions are not yet separate work items.",
   "next": ""
  },
  {
@@ -782,7 +782,7 @@
  },
  {
   "label": "WE-255",
-  "status": "specified",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
    "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
@@ -815,12 +815,12 @@
  },
  {
   "label": "WE-258",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/"
   ],
   "finding": "The supplemental handbooks exist, each with its weakest claim named.",
-  "gap": "",
+  "gap": "There is no Localization and Accessibility handbook and no Continuous Learning handbook, only sections in other books.",
   "next": ""
  },
  {
@@ -836,13 +836,13 @@
  },
  {
   "label": "WE-260",
-  "status": "specified",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/WRITING-BENCHMARK-AND-EVALUATION-FRAMEWORK.md",
    "research/analyses/writing-engineering/PRIORITIZED-RESEARCH-BACKLOG.md"
   ],
   "finding": "Triggers, cost limits and exit conditions are proposed.",
-  "gap": "No owner assigned.",
+  "gap": "No owner or role proposed.",
   "next": ""
  },
  {
@@ -859,8 +859,8 @@
   "label": "WE-296",
   "status": "partially-investigated",
   "artifacts": [
-   "research/analyses/writing-engineering/samples/SAMPLE-PORTFOLIO.md",
-   "research/analyses/writing-engineering/samples/final/FP-08.md"
+   "experiments/writing-portfolio-samples-01/SAMPLE-PORTFOLIO.md",
+   "experiments/writing-portfolio-samples-01/final/FP-08.md"
   ],
   "finding": "Twelve reference assignments have frozen facts, readers, purposes, ordinary drafts and held-out cases.",
   "gap": "The multi-interaction correction assignment was not built.",
@@ -868,12 +868,12 @@
  },
  {
   "label": "WE-297",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/WRITING-EXPERIMENT-RESULTS.md"
   ],
   "finding": "Ordinary, full-context, distilled, pattern-selected and edited conditions were compared under pinned models.",
-  "gap": "No human editor.",
+  "gap": "There is no human or editor-assisted arm, and rework was not measured.",
   "next": ""
  },
  {

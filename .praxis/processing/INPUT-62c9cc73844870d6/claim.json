@@ -17,7 +17,56 @@
     "runtime": "claude-code"
   },
   "executionId": "EXE-20261229T061909956Z-866423a9",
-  "derivations": [],
+  "derivations": [
+    {
+      "kind": "requirement",
+      "targetKind": "artifact",
+      "target": "RQ-COMM-2026-BE6D",
+      "summary": "Canonical requirement record for this intake document; per-label state in the traceability matrix",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:02.054Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    },
+    {
+      "kind": "decision",
+      "targetKind": "artifact",
+      "target": "DF-COMM-2026-22D0",
+      "summary": "WE labels stay as references; new guidance held out of agent-context",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:02.302Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    },
+    {
+      "kind": "reference",
+      "targetKind": "path",
+      "target": "research/analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md",
+      "summary": "Disposition of all 300 labels",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:03.546Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    }
+  ],
   "noDerivationReason": null,
   "closedAt": null,
   "releaseReason": null,

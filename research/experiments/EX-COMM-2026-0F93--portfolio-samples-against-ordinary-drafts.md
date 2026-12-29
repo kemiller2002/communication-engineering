@@ -7,7 +7,7 @@ created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: []
 related_theories: []
-inputs: [research/analyses/writing-engineering/samples/final/, research/analyses/writing-engineering/source-facts/]
+inputs: [experiments/writing-portfolio-samples-01/final/, research/analyses/writing-engineering/source-facts/]
 outputs: [experiments/writing-portfolio-samples-01/]
 tags: [portfolio, samples]
 provenance:
@@ -56,6 +56,6 @@ This is a demonstration, not a test of a method. The writer had far more context
 
 By pack: FP-01 58, FP-02 54, FP-03 63, FP-04 42, FP-05 8, FP-06 71, FP-07 71, FP-08 33, FP-09 42, FP-10 63, FP-11 71, FP-12 42 percent.
 
-The checker found no distorted fact and no omitted limit in any sample, and flagged unsupported statements in seven of twelve. On reading each flag, four samples were corrected: FP-01, FP-10, FP-11 and FP-12. The rest were false alarms, or statements supported in another pack or in the pack's own notes. The judged versions are kept in `samples/as-judged/` and the comparison was not rerun. Cost: $3.93.
+The checker found no distorted fact and no omitted limit in any sample, and flagged unsupported statements in seven of twelve. On reading each flag, four samples were corrected: FP-01, FP-10, FP-11 and FP-12. The rest were false alarms, or statements supported in another pack or in the pack's own notes. A reviewer then found faults that the model checker had missed, and FP-04, FP-05, FP-07, FP-08 and FP-09 were corrected as well, with further changes to FP-10 and FP-11. So a model checker that passes a draft has not shown that the draft is sound. The judged versions are kept in `experiments/writing-portfolio-samples-01/as-judged/` and the comparison was not rerun. Cost: $3.93.
 
 **Reading.** A writer with the whole campaign in context, writing with care, did not beat an ordinary request that already contained good facts, a named reader and explicit limits. The likely reason is that the fact pack does most of the work that the handbooks recommend. That explanation is untested. The clearest loss, on game rules, went to drafts that used numbered steps where ours used prose.

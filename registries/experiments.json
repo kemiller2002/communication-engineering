@@ -7,7 +7,7 @@
     ],
     "id": "EX-COMM-2026-0F93",
     "inputs": [
-      "research/analyses/writing-engineering/samples/final/",
+      "experiments/writing-portfolio-samples-01/final/",
       "research/analyses/writing-engineering/source-facts/"
     ],
     "outputs": [
@@ -44,6 +44,9 @@
   {
     "author_agent": "anthropic/claude-code",
     "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
     "id": "EX-COMM-2026-1C52",
     "inputs": [
       "experiments/writing-seven-conditions-01/",
@@ -53,9 +56,26 @@
       "experiments/writing-edit-controls-01/"
     ],
     "path": "research/experiments/EX-COMM-2026-1C52--was-it-the-editing-guidance.md",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T07:09:00.949Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
     "related_theories": [],
     "research_area": "writing-evaluation",
-    "status": "active",
+    "status": "completed",
     "tags": [
       "editing",
       "control",

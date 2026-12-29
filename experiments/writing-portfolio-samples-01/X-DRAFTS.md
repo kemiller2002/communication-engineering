@@ -17,11 +17,11 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 
 3. > "Did you understand it?" is a poor test of writing. Readers' sense of which texts they understood correlates about .18 with their scores. Ask them to retell it tomorrow.
 
-   *EV G-01.*
+   *EV-COMM-2026-DB70.*
 
 4. > 59% of links shared on Twitter in a one-month 2015 study were never clicked. Put the limit of your claim in the post. Most people who pass it on won't have read the article.
 
-   *EV F-14. "Won't have read" is an inference from clicks; one URL shortener, news links.*
+   *EV-COMM-2026-DDB9. "Won't have read" is an inference from clicks; one URL shortener, news links.*
 
 5. > A test where both versions score 100% can't tell you they're equal. It can only tell you the test was easy.
 
@@ -33,15 +33,15 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 
 7. > Rulebook writers: in 24 observed sessions, play stopped most often because the rules said nothing about the situation, not because they said it badly. Look for silence first.
 
-   *EV E-25, preprint, AI-drafted rulebooks.*
+   *EV-COMM-2026-4932, preprint, AI-drafted rulebooks.*
 
 8. > A vendor pooled 172 tests of call-to-action wording. Average change in revenue per visitor: -0.3%. If your page isn't selling, the button text is an unlikely culprit.
 
-   *EV D-05. Vendor data, short-term consumer revenue.*
+   *EV-COMM-2026-AFE7. Vendor data, short-term consumer revenue.*
 
 9. > Saying "between 5 and 9" costs a writer very little trust. Saying "there is some uncertainty" costs more and tells the reader less.
 
-   *EV G-17: numeric d = -.15, verbal d = -.55 for trust in the numbers. "Tells less" is our judgment.*
+   *EV-COMM-2026-3AA8: numeric d = -.15, verbal d = -.55 for trust in the numbers. "Tells less" is our judgment.*
 
 10. > Two AI-assisted diagnoses can agree and still both be wrong. Ask each for the evidence that would change its mind, and compare those.
 

@@ -9,9 +9,9 @@ Two short modules, tested against ordinary requests in EX-COMM-2026-E267. **Neit
 
 ## One extra line for headlines and single sentences
 
-> *If the finding holds only under a condition, keep the condition in the same sentence.*
+> *Every finding you keep must keep its limiting condition in the same sentence or the next one. If there is no room for both, drop the finding, not the condition.*
 
-In very short formats this raised the survival of conditions from about 70 to 99 percent (EX-COMM-2026-2A09). With normal space it changed nothing (EX-COMM-2026-D032).
+In very short formats this raised the survival of conditions from about 70 to 99 percent (EX-COMM-2026-2A09). The smallest model gained most, from 32 percent; the largest rose from 92 to 100. With normal space it changed nothing (EX-COMM-2026-D032).
 
 ## Choosing a pattern
 

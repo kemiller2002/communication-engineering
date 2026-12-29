@@ -1,8 +1,8 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net8.0": {
-      "FSharp.Core/10.0.112": {
+      "FSharp.Core/10.1.405": {
         "type": "package",
         "compile": {
           "lib/netstandard2.1/FSharp.Core.dll": {
@@ -60,7 +60,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
-          "FSharp.Core": "10.0.112"
+          "FSharp.Core": "10.1.405"
         },
         "compile": {
           "bin/placeholder/CommunicationPreflight.dll": {}
@@ -72,15 +72,31 @@
     }
   },
   "libraries": {
-    "FSharp.Core/10.0.112": {
-      "sha512": "iL8KaoIEMZxgWpGcbdPoB76CzAUrEd3BxG5fMt+2Nmo05Lib/xuFF/sCWGs8dY7AMEsGrx/sW270RZQjPthEdw==",
+    "FSharp.Core/10.1.405": {
+      "sha512": "uHt1YdyTdtPKtcD/OWkaxqRsG4RMOfWWxiCQjJ/VkkkJXHns5T5S/N7vBbz7F9Bsvv54ZJEVPaMLToIAomaocg==",
       "type": "package",
-      "path": "fsharp.core/10.0.112",
+      "path": "fsharp.core/10.1.405",
       "files": [
         ".nupkg.metadata",
+        ".signature.p7s",
         "Icon.png",
-        "fsharp.core.10.0.112.nupkg.sha512",
+        "fsharp.core.10.1.405.nupkg.sha512",
         "fsharp.core.nuspec",
+        "lib/net10.0/FSharp.Core.dll",
+        "lib/net10.0/FSharp.Core.xml",
+        "lib/net10.0/cs/FSharp.Core.resources.dll",
+        "lib/net10.0/de/FSharp.Core.resources.dll",
+        "lib/net10.0/es/FSharp.Core.resources.dll",
+        "lib/net10.0/fr/FSharp.Core.resources.dll",
+        "lib/net10.0/it/FSharp.Core.resources.dll",
+        "lib/net10.0/ja/FSharp.Core.resources.dll",
+        "lib/net10.0/ko/FSharp.Core.resources.dll",
+        "lib/net10.0/pl/FSharp.Core.resources.dll",
+        "lib/net10.0/pt-BR/FSharp.Core.resources.dll",
+        "lib/net10.0/ru/FSharp.Core.resources.dll",
+        "lib/net10.0/tr/FSharp.Core.resources.dll",
+        "lib/net10.0/zh-Hans/FSharp.Core.resources.dll",
+        "lib/net10.0/zh-Hant/FSharp.Core.resources.dll",
         "lib/netstandard2.0/FSharp.Core.dll",
         "lib/netstandard2.0/FSharp.Core.xml",
         "lib/netstandard2.0/cs/FSharp.Core.resources.dll",
@@ -122,7 +138,7 @@
   "projectFileDependencyGroups": {
     "net8.0": [
       "CommunicationPreflight >= 1.0.0",
-      "FSharp.Core >= 10.0.112"
+      "FSharp.Core >= 10.1.405"
     ]
   },
   "packageFolders": {
@@ -131,11 +147,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/tmp/claude-0/-home-user-praxis/7bcb3038-90cc-534e-8e5b-9be62aa1de8c/scratchpad/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/tests/CommunicationPreflight.Tests.fsproj",
+      "projectUniqueName": "/home/user/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/tests/CommunicationPreflight.Tests.fsproj",
       "projectName": "CommunicationPreflight.Tests",
-      "projectPath": "/tmp/claude-0/-home-user-praxis/7bcb3038-90cc-534e-8e5b-9be62aa1de8c/scratchpad/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/tests/CommunicationPreflight.Tests.fsproj",
+      "projectPath": "/home/user/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/tests/CommunicationPreflight.Tests.fsproj",
       "packagesPath": "/root/.nuget/packages/",
-      "outputPath": "/tmp/claude-0/-home-user-praxis/7bcb3038-90cc-534e-8e5b-9be62aa1de8c/scratchpad/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/tests/obj/",
+      "outputPath": "/home/user/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/tests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/root/.nuget/NuGet/NuGet.Config"
@@ -144,16 +160,16 @@
         "net8.0"
       ],
       "sources": {
-        "/usr/lib/dotnet/library-packs": {},
-        "/usr/lib/dotnet/sdk/10.0.112/FSharp/library-packs": {},
+        "/root/.dotnet/sdk/10.0.405/FSharp/library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {
-            "/tmp/claude-0/-home-user-praxis/7bcb3038-90cc-534e-8e5b-9be62aa1de8c/scratchpad/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/src/CommunicationPreflight.fsproj": {
-              "projectPath": "/tmp/claude-0/-home-user-praxis/7bcb3038-90cc-534e-8e5b-9be62aa1de8c/scratchpad/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/src/CommunicationPreflight.fsproj"
+            "/home/user/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/src/CommunicationPreflight.fsproj": {
+              "projectPath": "/home/user/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/src/CommunicationPreflight.fsproj"
             }
           }
         }
@@ -166,16 +182,17 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net8.0": {
+        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "FSharp.Core": {
             "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
             "target": "Package",
-            "version": "[10.0.112, )",
+            "version": "[10.1.405, )",
             "generatePathProperty": true
           }
         },
@@ -192,8 +209,16 @@
         "warn": true,
         "downloadDependencies": [
           {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
             "name": "Microsoft.NETCore.App.Host.linux-x64",
-            "version": "[8.0.31, 8.0.31]"
+            "version": "[8.0.34, 8.0.34]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.34, 8.0.34]"
           }
         ],
         "frameworkReferences": {
@@ -201,7 +226,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/10.0.112/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/root/.dotnet/sdk/10.0.405/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

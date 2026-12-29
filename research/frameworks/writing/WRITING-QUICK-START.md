@@ -72,11 +72,27 @@ Repairing sentences is the most common response to a draft whose problem lies el
 
 | Move | Marketing | Manual | Rulebook | Social post | Article |
 |---|---|---|---|---|---|
-| **Concrete detail** | Helps belief, so it must be true {{D-12}} | Helps when it is part of the task | An example settles a rule | One number beats three | Recalled better {{C-19}}, unless irrelevant {{C-20}} |
+| **Concrete detail** | Helps belief, so it must be true[^1] | Helps when it is part of the task | An example settles a rule | One number beats three | Recalled better,[^2] unless irrelevant[^3] |
 | **Contrast** | Useful against a real alternative | Use for "this, not that" at a known error | Separates two easily confused rules | Overused; needs two real facts | Works when both halves happened |
-| **Story** | A case study owes a source | Usually in the way {{E-10}} | Keep it apart from the rule {{E-27}} | One incident, owned by the author | Remembered better {{G-03}}, and it did not explain better {{G-02}} |
-| **Stating a limit** | Builds a checkable claim; may cost some sales {{D-31}} | At the step {{E-16}} | Beside the rule | Beside the claim, in the same sentence if there is only one | Beside the claim, in its own main clause; clause rank mattered for spotting errors {{C-08}} |
-| **A question** | Rarely | "What should I see?" | No | Only if you will use the answers | When the text answers it {{G-08}} |
-| **Technical detail** | After the claim, for those who check | Only if it predicts a step {{E-04}} | Sizes instead of adverbs {{E-29}} | One mechanism | As much as the argument needs |
+| **Story** | A case study owes a source | Usually in the way[^4] | Keep it apart from the rule[^5] | One incident, owned by the author | Remembered better,[^6] and it did not explain better[^7] |
+| **Stating a limit** | Builds a checkable claim; may cost some sales[^8] | At the step[^9] | Beside the rule | Beside the claim, in the same sentence if there is only one | Beside the claim, in its own main clause; clause rank mattered for spotting errors[^10] |
+| **A question** | Rarely | "What should I see?" | No | Only if you will use the answers | When the text answers it[^11] |
+| **Technical detail** | After the claim, for those who check | Only if it predicts a step[^12] | Sizes instead of adverbs[^13] | One mechanism | As much as the argument needs |
 
 Transfers that failed or are unproven: call-to-action wording studied in shops does not tell you about a consulting page; emotional wording that spreads news says nothing good about technical posts; caveat placement has not been tested on readers in any of these genres.
+
+## Sources
+
+[^1]: Jochim Hansen; Michaela Wänke, "Truth From Language and Truth From Fit: The Impact of Linguistic Concreteness and Level of Construal on Subjective Truth" (2010). Abstract only. [EV-COMM-2026-4422](../../evidence/EV-COMM-2026-4422--the-same-statement-seems-truer-when-phrased-concretely.md)
+[^2]: Mark Sadoski; Ernest T. Goetz; Maximo Rodriguez, "Engaging texts: Effects of concreteness on comprehensibility, interest, and recall in four text types" (2000). Abstract only. [EV-COMM-2026-363E](../../evidence/EV-COMM-2026-363E--concrete-texts-were-recalled-better-in-all-four-text-types.md)
+[^3]: Shannon F. Harp; Richard E. Mayer, "How seductive details do their damage: A theory of cognitive interest in science learning" (1998). Abstract only. [EV-COMM-2026-01E1](../../evidence/EV-COMM-2026-01E1--irrelevant-but-interesting-details-lowered-recall-and.md)
+[^4]: NarayanKripa Sundararajan; Olusola Adesope, "Keep it Coherent: A Meta-Analysis of the Seductive Details Effect (read through the university press release)" (2020). metadata-only. [EV-COMM-2026-81FF](../../evidence/EV-COMM-2026-81FF--a-meta-analysis-of-58-studies-confirms-that-seductive.md)
+[^5]: Wizards of the Coast, "Magic: The Gathering Comprehensive Rules, effective June 19, 2026 (rules 101, 207.2 and glossary)" (2026). [EV-COMM-2026-0357](../../evidence/EV-COMM-2026-0357--magic-defines-flavor-text-once-and-gives-it-a-fixed-look.md)
+[^6]: Raymond A. Mar; Jingyuan Li; Anh T. P. Nguyen; Cindy P. Ta, "Memory and comprehension of narrative versus expository texts: A meta-analysis" (2021). [EV-COMM-2026-DE33](../../evidence/EV-COMM-2026-DE33--stories-are-understood-and-remembered-better-than-essays.md)
+[^7]: Stefanie Golke, Romina Hagen, Jörg Wittwer, "Lost in narrative? The effect of informative narratives on text comprehension and metacomprehension accuracy" (2019). Abstract only. [EV-COMM-2026-4B46](../../evidence/EV-COMM-2026-4B46--wrapping-an-explanation-in-a-story-did-not-improve.md)
+[^8]: Maren Becker; Nico Wiegand; Werner J. Reinartz, "Does It Pay to Be Real? Understanding Authenticity in TV Advertising" (2018). Abstract only. [EV-COMM-2026-E352](../../evidence/EV-COMM-2026-E352--overly-honest-advertising-can-hurt-sales.md)
+[^9]: J. Paul Frantz, "Effect of Location and Procedural Explicitness on User Processing of and Compliance with Product Warnings" (1994). Abstract only. [EV-COMM-2026-F78C](../../evidence/EV-COMM-2026-F78C--precautions-placed-inside-the-directions-were-read-and.md)
+[^10]: Linda Baker; Jody L. Wagner, "Evaluating information for truthfulness: The effects of logical subordination" (1987). [EV-COMM-2026-6B27](../../evidence/EV-COMM-2026-6B27--readers-missed-false-facts-in-subordinate-clauses-sentence.md)
+[^11]: Quentin W. King-Shepard, Julia Walker, Timothy J. Nokes-Malach, Shana K. Carpenter, Scott H. Fraundorf, "The Effect of Prequestions on Learning: A Multilevel Meta-Analysis" (2025). Abstract only. [EV-COMM-2026-125F](../../evidence/EV-COMM-2026-125F--questions-asked-first-help-readers-learn-the-answers-and.md)
+[^12]: David E. Kieras; Susan Bovair, "The Role of a Mental Model in Learning to Operate a Device" (1984). Abstract only. [EV-COMM-2026-5663](../../evidence/EV-COMM-2026-5663--a-how-it-works-model-helped-only-when-it-let-people-infer.md)
+[^13]: Echelon Foundry (Aevor project), "Do GMs rule alike on magic? (Aevor Playtest Edition 1 report)" (2026). [EV-COMM-2026-FCAB](../../evidence/EV-COMM-2026-FCAB--four-simulated-game-masters-agreed-once-an-adverb-was.md)

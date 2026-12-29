@@ -28,7 +28,9 @@
     "confidence": "high",
     "created": "2026-12-29",
     "derived_from": [
-      "INPUT-62c9cc73844870d6"
+      "INPUT-62c9cc73844870d6",
+      "INPUT-a0ffdb4f58c05ce9",
+      "INPUT-85aa7ee186343e0a"
     ],
     "id": "DF-COMM-2026-22D0",
     "path": "research/decisions/DF-COMM-2026-22D0--writing-engineering-intake-and-release.md",
@@ -43,6 +45,7 @@
             "runtime": "claude-code"
           },
           "at": "2026-12-29T06:51:49.257Z",
+          "last": "2026-12-29T07:11:21.713Z",
           "operations": [
             "created"
           ]

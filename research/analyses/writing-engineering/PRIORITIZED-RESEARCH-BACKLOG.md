@@ -29,6 +29,7 @@ Order reflects three questions: which decision would change, how likely the answ
 | 8 | Which part of the instructions does the work? | Remove one part at a time from `WRITE.md` | No part changes any measure, so shorten it |
 | 9 | Do the packs represent anything besides Echelon? | Twelve packs from public material by other organizations | Results differ in direction |
 | 10 | Do limits survive when an article becomes five posts, over several exchanges? | A correction pack with three exchanges | The plain request keeps them all |
+| 10a | Does a one-page brief and claim ledger form help an agent on incomplete and contradictory requests? The main experiment supplied every fact, so it could not show this | Write the form, then rerun four conditions on requests with planted gaps and conflicts | The form finds no more gaps than an ordinary request |
 
 ## Later
 

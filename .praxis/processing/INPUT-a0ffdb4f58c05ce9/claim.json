@@ -17,7 +17,40 @@
     "runtime": "claude-code"
   },
   "executionId": "EXE-20261229T061909956Z-866423a9",
-  "derivations": [],
+  "derivations": [
+    {
+      "kind": "requirement",
+      "targetKind": "artifact",
+      "target": "RQ-COMM-2026-2ABD",
+      "summary": "Canonical requirement record for this intake document; per-label state in the traceability matrix",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:02.550Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    },
+    {
+      "kind": "decision",
+      "targetKind": "artifact",
+      "target": "DF-COMM-2026-22D0",
+      "summary": "WE labels stay as references; new guidance held out of agent-context",
+      "locator": null,
+      "recordedAt": "2026-12-29T07:09:02.799Z",
+      "actor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "executionId": "EXE-20261229T061909956Z-866423a9"
+    }
+  ],
   "noDerivationReason": null,
   "closedAt": null,
   "releaseReason": null,

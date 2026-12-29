@@ -46,7 +46,7 @@ Every condition receives the same brief, reader, facts, limits and prohibitions.
 
 ## Materials
 
-Twelve fact packs, frozen before any condition was written. Six (FP-07 to FP-12) are held out. The instructions for D and E were written from the evidence records, before any output of this experiment existed. The author's exposure is disclosed: the lead agent wrote the notes for F from all twelve packs, and so had read them when the last wording change was made to `WRITE.md` (a main-clause rule taken from C-08). Three research agents also saw some held-out packs while writing pattern files; each reported not using them. "Held out" here therefore means not tuned on, not unseen.
+Twelve fact packs, frozen before any condition was written. Six (FP-07 to FP-12) are held out. The instructions for D and E were written from the evidence records, before any output of this experiment existed. The author's exposure is disclosed: the lead agent wrote the notes for F from all twelve packs, and so had read them when the last wording change was made to `WRITE.md` (a main-clause rule taken from EV-COMM-2026-6B27). Three research agents also saw some held-out packs while writing pattern files; each reported not using them. "Held out" here therefore means not tuned on, not unseen.
 
 Two writers (`claude-sonnet-5-6`, `claude-opus-5-6`), two samples per cell: 336 pieces. Every call pins its model, and a reply from any other model is discarded.
 
@@ -77,7 +77,7 @@ All writers and judges come from one provider and may share taste. The judges' p
 
 ## Results
 
-One condition clearly improved on an ordinary request, one comparison between guides favored the new one, and one condition did harm. The rest are inconclusive. Win rates are against A except in the last row.
+One condition clearly improved on an ordinary request, one comparison between guides favored the new one, and one condition broke the fact-problem rule on weak grounds. The rest are inconclusive. Win rates are against A except in the last row.
 
 | Condition | Win rate | 95% interval | Holm p | Held-out packs | By judge (small / middle / large) | Verdict |
 |---|---|---|---|---|---|---|
@@ -95,7 +95,7 @@ One condition clearly improved on an ordinary request, one comparison between gu
 | B | 410 | 4 of 48 | 2.4 cents |
 | C | 403 | 5 of 48 | 6.2 cents |
 | D | 408 | 5 of 48 | 2.7 cents |
-| E | 405 | 3 of 48 | 4.6 cents |
+| E | 405 | 3 of 48 | 4.6 cents, plus 1.9 for the first draft |
 | F | 403 | 9 of 48 | 2.4 cents |
 | G | 407 | 1 of 48 | 3.1 cents |
 
@@ -104,7 +104,7 @@ One condition clearly improved on an ordinary request, one comparison between gu
 - **Editing won.** The edited drafts won 74 percent of judgments, on held-out packs too, while changing about 5 percent of the words. That is a large preference for a small change, so a follow-up tested rival explanations. It found that a plain "Improve the draft below" beats this guided edit 64 to 36 (EX-COMM-2026-1C52). The second pass earns the credit, not the guidance.
 - **The new instructions did not pass.** D won 62 percent, but its corrected p is above .05, and on the held-out packs it won 53 percent. The gain came mostly from the packs its author had worked with. This is what overfitting looks like, though chance could also produce it.
 - **D beat the current context.** The 500-word instructions beat the 4,900-word context, on held-out packs as well, at less than half the cost per call.
-- **The supplied point and voice hurt.** F won 39 percent and had the most pieces with a fact problem, 9 of 48 against 3. Reading the nine flags explains part of this: at least six repeat ideas that were in the author's note and not in the fact sheet, so the checker counted the author's own point as unsupported. The preference result does not depend on the checker. The note was written by an AI standing in for an author.
-- **One judge barely judged.** `claude-haiku-5-5` chose the second piece in 636 of 672 judgments. The crossed order cancels the bias but pulls every rate toward 50 percent. The planted-fault test had admitted it, so that test is too easy to screen judges for close comparisons.
+- **The supplied point and voice did not help, and may have hurt.** F won 39 percent (corrected p = .18) and had the most pieces with a fact problem, 9 of 48 against 3. Reading the nine flags explains part of this: at least six repeat ideas that were in the author's note and not in the fact sheet, so the checker counted the author's own point as unsupported. Without those six, F would have three, the same as A, and would not break the rule. The preregistered verdict stands as written, but it rests on a flaw in the check. The note was written by an AI standing in for an author.
+- **One judge barely judged.** `claude-haiku-5-5` chose the second piece in 636 of 672 judgments. The crossed order cancels the bias but pulls every rate toward 50 percent. The other two judges also leaned toward the second piece (426 and 410 of 672). The planted-fault test had admitted it, so that test is too easy to screen judges for close comparisons.
 
 **Against the predictions.** Wrong on the two that mattered: F was expected to gain most and lost, and E was expected to gain little and gained most. Right on D beating C, and B not clearly differing from A. C did not lose.

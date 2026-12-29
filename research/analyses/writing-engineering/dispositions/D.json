@@ -1,236 +1,236 @@
 [
-  {
-    "label": "WE-041",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md"
-    ],
-    "finding": "Echelon's checkable repository tooling is the best-supported lead position; outcome-based diagnosis is not yet publishable.",
-    "gap": "The ledger compares three positions from public sources only; no buyer interviews or competitor comparison.",
-    "next": "Interview eight to twelve prospective buyers about alternatives they used."
-  },
-  {
-    "label": "WE-042",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-14",
-      "D-15"
-    ],
-    "finding": "Story and direct-response structures have conditional support and no compulsory formula is justified.",
-    "gap": "The catalog covers six patterns, not every architecture named; no head-to-head evidence was found.",
-    "next": "Add comparison and demonstration patterns after testing."
-  },
-  {
-    "label": "WE-043",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-12",
-      "D-11",
-      "D-22"
-    ],
-    "finding": "Concrete phrasing raises belief even at equal content, so it needs verification rather than trust.",
-    "gap": "Matched alternatives were written but not tested for comprehension, credibility or intent.",
-    "next": "Run the ladder experiment."
-  },
-  {
-    "label": "WE-044",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-01",
-      "D-02",
-      "D-03",
-      "D-04"
-    ],
-    "finding": "Headline features have small average click effects and poor power to pick a winner.",
-    "gap": "No reader test of recall or expectation fulfillment was run on Echelon headlines.",
-    "next": "Run the cold-reader prediction test."
-  },
-  {
-    "label": "WE-045",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-31",
-      "D-14"
-    ],
-    "finding": "Fit with what the brand is matters more consistently than honesty as a style.",
-    "gap": "Founder narrative and advertising examples were not produced; examples given mark hypothetical facts.",
-    "next": "Write a founder narrative only from sourced facts."
-  },
-  {
-    "label": "WE-046",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-09",
-      "D-10",
-      "D-15",
-      "D-21",
-      "D-23"
-    ],
-    "finding": "Persuasion effects are real, small on average and dampened by visible technique.",
-    "gap": "Risk reversal was not researched; the two-sided meta-analysis could not be retrieved.",
-    "next": "Obtain the two-sided advertising meta-analysis."
-  },
-  {
-    "label": "WE-047",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-05",
-      "D-24"
-    ],
-    "finding": "Rewording calls to action averaged a slightly negative revenue effect across 172 treatments.",
-    "gap": "Informed action was not compared with superficial engagement in any test.",
-    "next": "Track poor-fit calls before and after a priced next step."
-  },
-  {
-    "label": "WE-048",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-30",
-      "D-15"
-    ],
-    "finding": "Buyer choice evidence points to expertise and relationship over brand and copy.",
-    "gap": "Independent evidence on developer marketing is thin; separate audience briefs were not produced.",
-    "next": "Coordinate with EV-PME-I-2026-0032 and commission buyer interviews."
-  },
-  {
-    "label": "WE-049",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-13"
-    ],
-    "finding": "Liked phrasing and remembered phrasing pull in opposite directions.",
-    "gap": "Voice dimensions and channel tests were not specified here.",
-    "next": "Merge with the voice workstream."
-  },
-  {
-    "label": "WE-050",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-05"
-    ],
-    "finding": "Landing-page changes averaged no revenue gain in one vendor data set.",
-    "gap": "Hero, developer page, call to action and case study are covered; About, comparison, onboarding and release notes are not.",
-    "next": "Draft the missing artifacts after positioning is chosen."
-  },
-  {
-    "label": "WE-051",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-16",
-      "D-11",
-      "D-19"
-    ],
-    "finding": "Token personalization decays, while answering a person's stated problem has better support.",
-    "gap": "No editorial calendar or nurture sequence was specified; permission rules are cited from EV-PME-A-2026-0053.",
-    "next": "Specify a monthly newsletter with a permission log."
-  },
-  {
-    "label": "WE-052",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-28"
-    ],
-    "finding": "One page per real question is the safe unit under current search policy.",
-    "gap": "No search-intent map; limited to platform policy.",
-    "next": "Hand the intent map to marketing-engineering."
-  },
-  {
-    "label": "WE-053",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-25",
-      "D-08",
-      "D-22",
-      "D-07"
-    ],
-    "finding": "Two campaigns that looked sound failed under evaluation, and one product claim ended in a federal order.",
-    "gap": "Successful campaigns were not analyzed because no strong causal record was retrieved.",
-    "next": "Retrieve the truth anti-smoking evaluations."
-  },
-  {
-    "label": "WE-054",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-06",
-      "D-07",
-      "D-17"
-    ],
-    "finding": "At Echelon's scale comprehension and fit are measurable and wording effects on conversion are not.",
-    "gap": "The plan has not been preregistered or run.",
-    "next": "Register and run the ladder experiment."
-  },
-  {
-    "label": "WE-055",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md"
-    ],
-    "finding": "Original hero, developer, launch, positioning and case-study template copy was drafted from pinned public sources.",
-    "gap": "Service descriptions are thin and nothing was approved for publication.",
-    "next": "Owner review of the hero alternative."
-  },
-  {
-    "label": "WE-056",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-21",
-      "D-23",
-      "D-24"
-    ],
-    "finding": "A five-case failing set and source-pinning workflow are defined.",
-    "gap": "The workflow was exercised only on written examples, not by an independent editor or tool.",
-    "next": "Give the five cases to two editors blind and score detection."
-  },
-  {
-    "label": "WE-057",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-03",
-      "D-13",
-      "D-31"
-    ],
-    "finding": "Plainness has causal support for headlines, but concrete is not always better liked.",
-    "gap": "No reader test of distinctiveness, relevance and trust.",
-    "next": "Add distinctiveness ratings to the ladder experiment."
-  },
-  {
-    "label": "WE-058",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-18",
-      "D-17",
-      "D-19"
-    ],
-    "finding": "AI assistance raises output and sameness; the effect on B2B trust in vendor copy is still a hypothesis.",
-    "gap": "No experiment on B2B buyers was found.",
-    "next": "Link to HY-PME-2026-0010 and test with buyers."
-  },
-  {
-    "label": "WE-197",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
-      "D-13",
-      "D-29"
-    ],
-    "finding": "Taglines trade liking for recall, and odd spellings cost an unknown brand sincerity.",
-    "gap": "Candidate taglines had no recall test and no trademark or search review; no clearance is claimed.",
-    "next": "Commission a trademark search before any commercial use."
-  }
+ {
+  "label": "WE-041",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md"
+  ],
+  "finding": "Echelon's checkable repository tooling is the best-supported lead position; outcome-based diagnosis is not yet publishable.",
+  "gap": "The ledger compares three positions from public sources only; no buyer interviews or competitor comparison.",
+  "next": "Interview eight to twelve prospective buyers about alternatives they used."
+ },
+ {
+  "label": "WE-042",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-14",
+   "D-15"
+  ],
+  "finding": "Story and direct-response structures have conditional support and no compulsory formula is justified.",
+  "gap": "The catalog covers six patterns, not every architecture named; no head-to-head evidence was found.",
+  "next": "Add comparison and demonstration patterns after testing."
+ },
+ {
+  "label": "WE-043",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-12",
+   "D-11",
+   "D-22"
+  ],
+  "finding": "Concrete phrasing raises belief even at equal content, so it needs verification rather than trust.",
+  "gap": "Matched alternatives were written but not tested for comprehension, credibility or intent.",
+  "next": "Run the ladder experiment."
+ },
+ {
+  "label": "WE-044",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-01",
+   "D-02",
+   "D-03",
+   "D-04"
+  ],
+  "finding": "Headline features have small average click effects and poor power to pick a winner.",
+  "gap": "No headline variants were evaluated for accuracy, recall or expectation fulfillment.",
+  "next": "Run the cold-reader prediction test."
+ },
+ {
+  "label": "WE-045",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-31",
+   "D-14"
+  ],
+  "finding": "Fit with what the brand is matters more consistently than honesty as a style.",
+  "gap": "Founder narrative and advertising examples were not produced; examples given mark hypothetical facts.",
+  "next": "Write a founder narrative only from sourced facts."
+ },
+ {
+  "label": "WE-046",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-09",
+   "D-10",
+   "D-15",
+   "D-21",
+   "D-23"
+  ],
+  "finding": "Persuasion effects are real, small on average and dampened by visible technique.",
+  "gap": "Risk reversal was not researched.",
+  "next": "Obtain the two-sided advertising meta-analysis."
+ },
+ {
+  "label": "WE-047",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-05",
+   "D-24"
+  ],
+  "finding": "Rewording calls to action averaged a slightly negative revenue effect across 172 treatments.",
+  "gap": "Informed action was not compared with superficial engagement in any test.",
+  "next": "Track poor-fit calls before and after a priced next step."
+ },
+ {
+  "label": "WE-048",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-30",
+   "D-15"
+  ],
+  "finding": "Buyer choice evidence points to expertise and relationship over brand and copy.",
+  "gap": "Independent evidence on developer marketing is thin; separate audience briefs were not produced.",
+  "next": "Coordinate with EV-PME-I-2026-0032 and commission buyer interviews."
+ },
+ {
+  "label": "WE-049",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-13"
+  ],
+  "finding": "Liked phrasing and remembered phrasing pull in opposite directions.",
+  "gap": "Voice dimensions and channel tests were not specified here.",
+  "next": "Merge with the voice workstream."
+ },
+ {
+  "label": "WE-050",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-05"
+  ],
+  "finding": "Landing-page changes averaged no revenue gain in one vendor data set.",
+  "gap": "Hero, developer page, call to action and case study are covered; About, comparison, onboarding and release notes are not.",
+  "next": "Draft the missing artifacts after positioning is chosen."
+ },
+ {
+  "label": "WE-051",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-16",
+   "D-11",
+   "D-19"
+  ],
+  "finding": "Token personalization decays, while answering a person's stated problem has better support.",
+  "gap": "No editorial calendar or nurture sequence was specified; permission rules are cited from EV-PME-A-2026-0053.",
+  "next": "Specify a monthly newsletter with a permission log."
+ },
+ {
+  "label": "WE-052",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-28"
+  ],
+  "finding": "One page per real question is the safe unit under current search policy.",
+  "gap": "No search-intent map; limited to platform policy.",
+  "next": "Hand the intent map to marketing-engineering."
+ },
+ {
+  "label": "WE-053",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-25",
+   "D-08",
+   "D-22",
+   "D-07"
+  ],
+  "finding": "Two campaigns that looked sound failed under evaluation, and one product claim ended in a federal order.",
+  "gap": "No successful campaign was analyzed, so there is no comparison.",
+  "next": "Retrieve the truth anti-smoking evaluations."
+ },
+ {
+  "label": "WE-054",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-06",
+   "D-07",
+   "D-17"
+  ],
+  "finding": "At Echelon's scale comprehension and fit are measurable and wording effects on conversion are not.",
+  "gap": "The plan has not been preregistered or run.",
+  "next": "Register and run the ladder experiment."
+ },
+ {
+  "label": "WE-055",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md"
+  ],
+  "finding": "Original hero, developer, launch, positioning and case-study template copy was drafted from pinned public sources.",
+  "gap": "Service descriptions are thin and nothing was approved for publication.",
+  "next": "Owner review of the hero alternative."
+ },
+ {
+  "label": "WE-056",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-21",
+   "D-23",
+   "D-24"
+  ],
+  "finding": "A five-case failing set and source-pinning workflow are defined.",
+  "gap": "The workflow was exercised only on written examples, not by an independent editor or tool.",
+  "next": "Give the five cases to two editors blind and score detection."
+ },
+ {
+  "label": "WE-057",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-03",
+   "D-13",
+   "D-31"
+  ],
+  "finding": "Plainness has causal support for headlines, but concrete is not always better liked.",
+  "gap": "No reader test of distinctiveness, relevance and trust.",
+  "next": "Add distinctiveness ratings to the ladder experiment."
+ },
+ {
+  "label": "WE-058",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-18",
+   "D-17",
+   "D-19"
+  ],
+  "finding": "AI assistance raises output and sameness; the effect on B2B trust in vendor copy is still a hypothesis.",
+  "gap": "No experiment on B2B buyers was found.",
+  "next": "Link to HY-PME-2026-0010 and test with buyers."
+ },
+ {
+  "label": "WE-197",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/MARKETING-COPYWRITING-PLAYBOOK.md",
+   "D-13",
+   "D-29"
+  ],
+  "finding": "Taglines trade liking for recall, and odd spellings cost an unknown brand sincerity.",
+  "gap": "Candidate taglines had no recall test and no trademark or search review; no clearance is claimed.",
+  "next": "Commission a trademark search before any commercial use."
+ }
 ]

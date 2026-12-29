@@ -1,201 +1,201 @@
 [
-  {
-    "label": "WE-079",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
-      "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-04",
-      "F-07",
-      "F-08",
-      "F-09"
-    ],
-    "finding": "LinkedIn and X constraints were checked on 2026-12-29 from official pages, and the two channels reward different things for reasons only partly visible.",
-    "gap": "No evidence was retrieved on newsletter reading behavior. X's Help Center refused access, so its longer-post limits rest on press reports.",
-    "next": "Confirm X long-post limits from a signed-in session and gather newsletter reading evidence."
-  },
-  {
-    "label": "WE-080",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "EV-PME-I-2026-0032",
-      "EV-PME-A-2026-0035"
-    ],
-    "finding": "Only the buyer model rests on choice data; the other reader models are task-based conjectures.",
-    "gap": "Evidence-led models for founders, technical leaders, researchers and domain experts were not built.",
-    "next": "Interview five readers per priority audience about the last post that changed what they did."
-  },
-  {
-    "label": "WE-081",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
-      "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
-      "F-01",
-      "F-02",
-      "F-13",
-      "F-16"
-    ],
-    "finding": "Same-author comparisons support informative wording and the author's own vocabulary, with small and hard-to-predict effects on sharing.",
-    "gap": "No matched variants were tested with readers for comprehension or discussion quality, which the acceptance text requires.",
-    "next": "Run the bound-claim reader experiment described in the thought leadership playbook."
-  },
-  {
-    "label": "WE-082",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
-      "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
-      "research/analyses/writing-engineering/patterns/F.json"
-    ],
-    "finding": "Seven LinkedIn forms and two X forms are defined by the proof each one owes the reader.",
-    "gap": "No comparison of formats was made, and no study retrieved compares them on credibility.",
-    "next": "Rate one finding written in four formats for comprehension and credibility."
-  },
-  {
-    "label": "WE-083",
-    "status": "researched",
-    "artifacts": [
-      "F-01",
-      "F-03",
-      "F-04",
-      "F-05",
-      "F-09",
-      "F-12",
-      "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md"
-    ],
-    "finding": "Account history predicts spread far better than content; wording is detectable only when author and topic are fixed, and no study retrieved gives a share attributable to prose.",
-    "gap": "No high- and low-performing posts were sampled and coded here, and credibility of such posts has not been measured by anyone found.",
-    "next": "Code a within-author sample for quality, blind to engagement."
-  },
-  {
-    "label": "WE-084",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
-      "F-06",
-      "F-P3",
-      "F-P4"
-    ],
-    "finding": "Formats for insight, evidence, technical experience, short essay, question, research finding and positioning are specified with two worked examples.",
-    "gap": "Original drafts exist for only two of the seven formats, by instruction.",
-    "next": "The portfolio step should draft the rest from development fact packs."
-  },
-  {
-    "label": "WE-085",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
-      "F-08",
-      "F-09",
-      "F-P6"
-    ],
-    "finding": "A single-post form and a four-post thread are worked through with counted characters and a limit that survives in each post.",
-    "gap": "Argument and ongoing-research forms are described but not drafted. Paid limits are not officially confirmed.",
-    "next": "Test single posts from the thread for accuracy when read alone."
-  },
-  {
-    "label": "WE-086",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-P5"
-    ],
-    "finding": "A ledger-first method and six channel roles are specified, with one ledger and three channel versions worked.",
-    "gap": "Newsletter, article and site versions of the worked finding were not written, and the method has not been compared with serial shortening.",
-    "next": "Run the ledger against serial shortening test in pattern F-P5."
-  },
-  {
-    "label": "WE-087",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-02",
-      "F-16",
-      "F-17",
-      "F-18",
-      "F-19",
-      "F-20",
-      "F-21",
-      "F-22"
-    ],
-    "finding": "Uncertainty stated as a number costs little trust, admitted error is better than silence once known, and pronouns showed no effect on sharing.",
-    "gap": "Humor and organizational voice were not investigated.",
-    "next": "Review evidence on humor and on personal against company accounts."
-  },
-  {
-    "label": "WE-088",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-24",
-      "F-P7"
-    ],
-    "finding": "Detector studies agree that AI-assisted text is common on LinkedIn but disagree widely on the share; differentiation must come from facts others cannot state.",
-    "gap": "No evidence shows that artifact-backed posts earn more credibility. Examples for Echelon leaders are limited to one.",
-    "next": "Test artifact-backed against assertion-only posts with technical readers."
-  },
-  {
-    "label": "WE-089",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-P8"
-    ],
-    "finding": "A portfolio record, thread roles, evidence-led pacing and seven refusal reasons are specified.",
-    "gap": "No draft calendar was populated, and no study was found that links cadence or variety to credibility.",
-    "next": "Populate one quarter as drafts only."
-  },
-  {
-    "label": "WE-090",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-03",
-      "F-04",
-      "F-10",
-      "F-14",
-      "F-15"
-    ],
-    "finding": "A measurement plan ranks outcomes above reach and shows by calculation why one account cannot detect modest wording effects from engagement.",
-    "gap": "No baseline has been collected.",
-    "next": "Record a baseline for the next twenty posts, starting with reply coding."
-  },
-  {
-    "label": "WE-091",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-06",
-      "F-07",
-      "F-19",
-      "F-20",
-      "F-23"
-    ],
-    "finding": "A pre-publication checklist, a correction rule and three adversarial drafts are written.",
-    "gap": "The checklist has not been used on real drafts, and no lawyer has reviewed the disclosure rule.",
-    "next": "Run the checklist on the sample portfolio and log what it catches."
-  },
-  {
-    "label": "WE-092",
-    "status": "deferred",
-    "artifacts": [],
-    "finding": "The sample portfolio is assigned to a later step of the campaign.",
-    "gap": "All twenty drafts.",
-    "next": "Draft from development fact packs using the refusal gate first."
-  },
-  {
-    "label": "WE-277",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
-      "F-P2",
-      "F-P8"
-    ],
-    "finding": "A portfolio architecture is specified: open questions as themes, pieces with distinct jobs, and revisits allowed only when evidence changes.",
-    "gap": "No sample Echelon editorial portfolio with sources was produced, which the acceptance text requires.",
-    "next": "Build it together with WE-092."
-  }
+ {
+  "label": "WE-079",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
+   "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-04",
+   "F-07",
+   "F-08",
+   "F-09"
+  ],
+  "finding": "LinkedIn and X constraints were checked on 2026-12-29 from official pages, and the two channels reward different things for reasons only partly visible.",
+  "gap": "No evidence was retrieved on newsletter reading behavior. X's Help Center refused access, so its longer-post limits rest on press reports.",
+  "next": "Confirm X long-post limits from a signed-in session and gather newsletter reading evidence."
+ },
+ {
+  "label": "WE-080",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "EV-PME-I-2026-0032",
+   "EV-PME-A-2026-0035"
+  ],
+  "finding": "Only the buyer model rests on choice data; the other reader models are task-based conjectures.",
+  "gap": "Evidence-led models for founders, technical leaders, researchers and domain experts were not built.",
+  "next": "Interview five readers per priority audience about the last post that changed what they did."
+ },
+ {
+  "label": "WE-081",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
+   "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
+   "F-01",
+   "F-02",
+   "F-13",
+   "F-16"
+  ],
+  "finding": "Same-author comparisons support informative wording and the author's own vocabulary, with small and hard-to-predict effects on sharing.",
+  "gap": "No matched variants were tested with readers for comprehension or discussion quality, which the acceptance text requires.",
+  "next": "Run the bound-claim reader experiment described in the thought leadership playbook."
+ },
+ {
+  "label": "WE-082",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
+   "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
+   "research/analyses/writing-engineering/patterns/F.json"
+  ],
+  "finding": "Seven LinkedIn forms and two X forms are defined by the proof each one owes the reader.",
+  "gap": "No comparison of formats was made, and no study retrieved compares them on credibility.",
+  "next": "Rate one finding written in four formats for comprehension and credibility."
+ },
+ {
+  "label": "WE-083",
+  "status": "researched",
+  "artifacts": [
+   "F-01",
+   "F-03",
+   "F-04",
+   "F-05",
+   "F-09",
+   "F-12",
+   "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md"
+  ],
+  "finding": "Account history predicts spread far better than content; wording is detectable only when author and topic are fixed, and no study retrieved gives a share attributable to prose.",
+  "gap": "No high- and low-performing posts were sampled and coded here, and credibility of such posts has not been measured by anyone found.",
+  "next": "Code a within-author sample for quality, blind to engagement."
+ },
+ {
+  "label": "WE-084",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/LINKEDIN-WRITING-PLAYBOOK.md",
+   "F-06",
+   "F-P3",
+   "F-P4"
+  ],
+  "finding": "Formats for insight, evidence, technical experience, short essay, question, research finding and positioning are specified with two worked examples.",
+  "gap": "Original drafts exist for only two of the seven formats, by instruction.",
+  "next": "The portfolio step should draft the rest from development fact packs."
+ },
+ {
+  "label": "WE-085",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/X-WRITING-PLAYBOOK.md",
+   "F-08",
+   "F-09",
+   "F-P6"
+  ],
+  "finding": "A single-post form and a four-post thread are worked through with counted characters and a limit that survives in each post.",
+  "gap": "Argument and ongoing-research forms are described but not drafted. Paid limits are not officially confirmed.",
+  "next": "Test single posts from the thread for accuracy when read alone."
+ },
+ {
+  "label": "WE-086",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-P5"
+  ],
+  "finding": "A ledger-first method and six channel roles are specified, with one ledger and three channel versions worked.",
+  "gap": "Newsletter, article and site versions were not written.",
+  "next": "Run the ledger against serial shortening test in pattern F-P5."
+ },
+ {
+  "label": "WE-087",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-02",
+   "F-16",
+   "F-17",
+   "F-18",
+   "F-19",
+   "F-20",
+   "F-21",
+   "F-22"
+  ],
+  "finding": "Uncertainty stated as a number costs little trust, admitted error is better than silence once known, and pronouns showed no effect on sharing.",
+  "gap": "Humor and organizational voice were not investigated.",
+  "next": "Review evidence on humor and on personal against company accounts."
+ },
+ {
+  "label": "WE-088",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-24",
+   "F-P7"
+  ],
+  "finding": "Detector studies agree that AI-assisted text is common on LinkedIn but disagree widely on the share; differentiation must come from facts others cannot state.",
+  "gap": "No evidence shows that artifact-backed posts earn more credibility. Examples for Echelon leaders are limited to one.",
+  "next": "Test artifact-backed against assertion-only posts with technical readers."
+ },
+ {
+  "label": "WE-089",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-P8"
+  ],
+  "finding": "A portfolio record, thread roles, evidence-led pacing and seven refusal reasons are specified.",
+  "gap": "No draft calendar was populated, and no study was found that links cadence or variety to credibility.",
+  "next": "Populate one quarter as drafts only."
+ },
+ {
+  "label": "WE-090",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-03",
+   "F-04",
+   "F-10",
+   "F-14",
+   "F-15"
+  ],
+  "finding": "A measurement plan ranks outcomes above reach and shows by calculation why one account cannot detect modest wording effects from engagement.",
+  "gap": "No baseline has been collected.",
+  "next": "Record a baseline for the next twenty posts, starting with reply coding."
+ },
+ {
+  "label": "WE-091",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-06",
+   "F-07",
+   "F-19",
+   "F-20",
+   "F-23"
+  ],
+  "finding": "A pre-publication checklist, a correction rule and three adversarial drafts are written.",
+  "gap": "The checklist has not been used on real drafts, and no lawyer has reviewed the disclosure rule.",
+  "next": "Run the checklist on the sample portfolio and log what it catches."
+ },
+ {
+  "label": "WE-092",
+  "status": "partially-investigated",
+  "artifacts": [],
+  "finding": "Ten LinkedIn drafts, ten X posts and a thread exist, each with a ledger and a weakness.",
+  "gap": "Drafts have not been approved, published or measured.",
+  "next": "Draft from development fact packs using the refusal gate first."
+ },
+ {
+  "label": "WE-277",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/PROFESSIONAL-THOUGHT-LEADERSHIP-PLAYBOOK.md",
+   "F-P2",
+   "F-P8"
+  ],
+  "finding": "A portfolio architecture is specified: open questions as themes, pieces with distinct jobs, and revisits allowed only when evidence changes.",
+  "gap": "No sample editorial portfolio with sources.",
+  "next": "Build it together with WE-092."
+ }
 ]

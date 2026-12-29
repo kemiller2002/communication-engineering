@@ -7,13 +7,13 @@ status: draft
 
 *Drafted by a language model from the cited records. No person has reviewed it yet.*
 
-Spend your next hour of revision on what the rulebook does not say. Polishing unclear sentences comes second. In the one controlled study we found of people learning games from a rulebook alone, play stopped 50 times across 24 sessions. By our sum of its table, 21 of those stops came from a case the rules never covered, 14 from ambiguous wording, 9 from a missing component and 6 from a contradiction {{E-25}}. That is 12 players and rulebooks drafted by AI, in a preprint by the makers of one of the systems, so treat the proportions as a lead. (`human-causal` for the gap between the two systems; `human-observational` for the mix of faults.)
+Spend your next hour of revision on what the rulebook does not say. Polishing unclear sentences comes second. In the one controlled study we found of people learning games from a rulebook alone, play stopped 50 times across 24 sessions. By our sum of its table, 21 of those stops came from a case the rules never covered, 14 from ambiguous wording, 9 from a missing component and 6 from a contradiction.[^1] That is 12 players and rulebooks drafted by AI, in a preprint by the makers of one of the systems, so treat the proportions as a lead. (`human-causal` for the gap between the two systems; `human-observational` for the mix of faults.)
 
 The rest of this playbook uses a real text: Aevor, Playtest Edition 1, a tabletop roleplaying game set in Chicago in 1927. References such as `rules/rules.md:49` give file and line under `design/playtest/edition-1/` in the public Aevor repository, at commit `b3ec635`. No mechanics are invented here. Where the text leaves a question open, we say so and leave it for the game's owner.
 
 ## What kind of evidence the table reports are
 
-**Every Aevor table test so far is a simulation.** AI sessions played the game master and each of the players. The project's own register says it plainly: "No person has played PE1" (`reports/testing-register.md:3`). The tests are good at finding gaps and contradictions. They are poor evidence about boredom or confusion, because the readers are the same kind of AI that wrote the text (`reports/readiness-report.md:61`). The present author is also an AI. Everything below that rests on the tables {{E-28}} is `model-judged`.
+**Every Aevor table test so far is a simulation.** AI sessions played the game master and each of the players. The project's own register says it plainly: "No person has played PE1" (`reports/testing-register.md:3`). The tests are good at finding gaps and contradictions. They are poor evidence about boredom or confusion, because the readers are the same kind of AI that wrote the text (`reports/readiness-report.md:61`). The present author is also an AI. Everything below that rests on the tables[^2] is `model-judged`.
 
 ## Five things the tables got wrong, and why
 
@@ -43,19 +43,19 @@ It is crisp, and it assumes that somebody is behind the threat. When the threat 
 
 The revision adds no mechanics. It moves the exception to the place where the decision is made, and gives a test, person or not, in place of a list. It more than doubles the text of a small card, which may not fit. If it doesn't, the card can say, "Some threats that aren't people work differently. Ask before you play it." Writing the test also exposed a new gap: is an attacking animal a person here? The text does not say, so that is another question for the owner.
 
-Aevor already has a good model of the form. "Taking someone out stops their threat" is followed in the same paragraph by the threats "already under way," with two examples and what you can do instead (`rules/rules.md:104`): general rule, boundary with a name, consequence. Magic: The Gathering settles the larger question by ruling that a card beats the general rules when they conflict {{E-27}}. State your own order of precedence once. PE1's rules do say that they win over other Aevor documents (`rules/rules.md:3`), but they do not say which wins between a card and the game master's rules.
+Aevor already has a good model of the form. "Taking someone out stops their threat" is followed in the same paragraph by the threats "already under way," with two examples and what you can do instead (`rules/rules.md:104`): general rule, boundary with a name, consequence. Magic: The Gathering settles the larger question by ruling that a card beats the general rules when they conflict.[^3] State your own order of precedence once. PE1's rules do say that they win over other Aevor documents (`rules/rules.md:3`), but they do not say which wins between a card and the game master's rules.
 
 This advice fails when exceptions multiply. If a rule needs a third, use a table, or ask whether the rule is wrong.
 
 ## Say how strongly you mean it
 
-Ask 445 people in health services how binding a word is, and "must" lands at full obligation with little spread. "May" sits low. The words between scatter and overlap {{E-19}}. (`human-observational`, and a different field.) Rules therefore need very few strengths. Say what happens, what someone must do, what they can't do and what they may do. Move "should" into advice.
+Ask 445 people in health services how binding a word is, and "must" lands at full obligation with little spread. "May" sits low. The words between scatter and overlap.[^4] (`human-observational`, and a different field.) Rules therefore need very few strengths. Say what happens, what someone must do, what they can't do and what they may do. Move "should" into advice.
 
-You do not need capitals. The Internet standard that defines MUST and MAY says that plenty of binding text uses neither and is still binding {{E-20}}. Aevor's core rules contain no "should" at all and "must" only twice, by our count, yet they bind perfectly well: "It never moves more than two" (`rules/rules.md:50`).
+You do not need capitals. The Internet standard that defines MUST and MAY says that plenty of binding text uses neither and is still binding.[^5] Aevor's core rules contain no "should" at all and "must" only twice, by our count, yet they bind perfectly well: "It never moves more than two" (`rules/rules.md:50`).
 
 Watch "may," which means permission in one line and possibility in the next. "You may roll again" (`rules/rules.md:34`) is a right. "People may notice" (`rules/rules.md:241`) is a warning. Use "might" for the second.
 
-Replace adverbs with sizes. When simulated game masters were told that an invented power works "only in a small way," they had to guess. Told "one person, or one thing you could hold in your hands, within arm's reach," four of four agreed on five different powers (`reports/magic-rulings-test.md:69` and `:73`) {{E-29}}. That is one model agreeing with itself, and another redraft in the same report made matters worse (`:89`). Retest each repair as if it were a new rule.
+Replace adverbs with sizes. When simulated game masters were told that an invented power works "only in a small way," they had to guess. Told "one person, or one thing you could hold in your hands, within arm's reach," four of four agreed on five different powers (`reports/magic-rulings-test.md:69` and `:73`).[^6] That is one model agreeing with itself, and another redraft in the same report made matters worse (`:89`). Retest each repair as if it were a new rule.
 
 ## Separate flavor from rules
 
@@ -68,7 +68,7 @@ So sort every sentence into one of four kinds, using a question for each.
 3. **Flavor.** Does it only shape how the thing feels? "It is your character's determination" (`rules/rules.md:54`).
 4. **In-world evidence.** Will a player act on it as a fact about the world? Every handout, label and overheard line belongs here, and each needs a fact check against the adventure's truth.
 
-Then give each kind a place and one visible signal, and state the convention once, near the front. Magic does this with italics below the rules text {{E-27}}, though it also uses italics for other things, so choose a signal with a single job. Italics alone will not reach someone listening to a screen reader; use a label or a position. Signals of this sort help learning in other settings {{E-13}}, but applying that here is `conjecture`.
+Then give each kind a place and one visible signal, and state the convention once, near the front. Magic does this with italics below the rules text,[^3] though it also uses italics for other things, so choose a signal with a single job. Italics alone will not reach someone listening to a screen reader; use a label or a position. Signals of this sort help learning in other settings,[^7] but applying that here is `conjecture`.
 
 Finally, look for sentences that fall into two kinds. "Practicing magic gets noticed. People may notice, and so may other things" (`rules/rules.md:241`) reads as atmosphere. It also announces a real procedure, in which the game master turns over a card after a new working (`gm/gm-rules.md:126`). In Aevor the vagueness may be intended, since players are supposed to be surprised. The method doesn't forbid that. It asks you to do it on purpose, and to make sure the player cannot later say, fairly, that nobody told them.
 
@@ -76,11 +76,11 @@ The sort fails in a light party game, where four labels on a page would feel lik
 
 ## Teach first, settle disputes second
 
-A rulebook is read once in order and then opened a hundred times in the middle of an argument. Beginners need a complete correct example {{E-07}}; someone settling a dispute needs one sentence. Aevor separates a five-minute quick start, the rules and a glossary, and puts a worked roll directly after the rule. In that example (`rules/rules.md:77`), 9 + 5 = 14, and a Resolve die of 2 counts as 10, giving 24. The edition checks its published sums by script (`examples/check-examples.mjs`). Any rulebook with arithmetic in it should do the same, since a wrong example teaches a wrong rule convincingly.
+A rulebook is read once in order and then opened a hundred times in the middle of an argument. Beginners need a complete correct example;[^8] someone settling a dispute needs one sentence. Aevor separates a five-minute quick start, the rules and a glossary, and puts a worked roll directly after the rule. In that example (`rules/rules.md:77`), 9 + 5 = 14, and a Resolve die of 2 counts as 10, giving 24. The edition checks its published sums by script (`examples/check-examples.mjs`). Any rulebook with arithmetic in it should do the same, since a wrong example teaches a wrong rule convincingly.
 
 For the case you did not foresee, give the referee a procedure. Aevor's is one line: pick the closest rule, say it aloud, use it for the rest of the night and write it down (`gm/gm-rules.md:149`). The last clause turns each silence into a bug report.
 
-Advice from experienced players is worth collecting too. One dissertation gathered 92 features of a comprehensible rulebook from 21 experts and 541 forum users {{E-26}}. It records what people recommend (`practitioner`). It did not watch anyone read.
+Advice from experienced players is worth collecting too. One dissertation gathered 92 features of a comprehensible rulebook from 21 experts and 541 forum users.[^9] It records what people recommend (`practitioner`). It did not watch anyone read.
 
 ## The test that comes next
 
@@ -89,3 +89,15 @@ Run two groups of people who have never met the designer, with nobody answering 
 One result of our own belongs here. We rewrote the explanation of how to make a roll, following this playbook, and against ordinary drafts it won only 8 percent of model judgments (EX-COMM-2026-0F93, one passage). The ordinary draft we read afterward gave the player numbered steps; ours used paragraphs. Model judges are not players, but steps are the safer choice whenever a player must act in order.
 
 The weakest claim in this playbook is its first. "Silence before polish" rests on one preprint about AI-drafted rulebooks and on simulated tables, and both methods notice a stop more easily than a mistake. People who confidently play a rule wrong never stop. To settle it, record sessions with human-written rulebooks and have someone who knows the game count unnoticed errors as well as stops. If silent misplays from clear-looking sentences outnumber the gaps, reverse the order and polish first.
+
+## Sources
+
+[^1]: Zizhen Li; Jianwen Sun; Yukang Feng; Chuanhao Li; Yibin Wang; Fanrui Zhang; Yifei Huang; Mingzhu Sun; Kaipeng Zhang, "CoBG: Learning from Player Reviews to Design, Critique, and Revise Board Game Rulebooks" (2026). [EV-COMM-2026-4932](../../evidence/EV-COMM-2026-4932--when-people-learned-games-from-a-rulebook-alone-play.md)
+[^2]: Echelon Foundry (Aevor project), "Aevor Playtest Edition 1 reports: blind tables A, B, C, E, F, G, H, I and J, and the testing register" (2026). [EV-COMM-2026-2AAB](../../evidence/EV-COMM-2026-2AAB--simulated-tables-found-silences-and-cross-file.md)
+[^3]: Wizards of the Coast, "Magic: The Gathering Comprehensive Rules, effective June 19, 2026 (rules 101, 207.2 and glossary)" (2026). [EV-COMM-2026-0357](../../evidence/EV-COMM-2026-0357--magic-defines-flavor-text-once-and-gives-it-a-fixed-look.md)
+[^4]: Edwin A. Lomotan; George Michel; Zhenqiu Lin; Richard N. Shiffman, "How "should" we write guideline recommendations? Interpretation of deontic terminology in clinical practice guidelines: survey of the health services community" (2010). Abstract only. [EV-COMM-2026-51FE](../../evidence/EV-COMM-2026-51FE--must-is-read-consistently-should-is-not.md)
+[^5]: Barry Leiba; Scott Bradner, "RFC 8174: Ambiguity of Uppercase vs Lowercase in RFC 2119 Key Words (with RFC 2119)" (2017). [EV-COMM-2026-15FA](../../evidence/EV-COMM-2026-15FA--internet-standards-bind-the-key-words-only-in-capitals-and.md)
+[^6]: Echelon Foundry (Aevor project), "Do GMs rule alike on magic? (Aevor Playtest Edition 1 report)" (2026). [EV-COMM-2026-FCAB](../../evidence/EV-COMM-2026-FCAB--four-simulated-game-masters-agreed-once-an-adverb-was.md)
+[^7]: David Alpizar; Olusola O. Adesope; Rachel M. Wong, "A meta-analysis of signaling principle in multimedia learning environments" (2020). Abstract only. [EV-COMM-2026-B690](../../evidence/EV-COMM-2026-B690--signals-that-point-to-the-important-part-help-learning.md)
+[^8]: Christina Areizaga Barbieri; Dana Miller-Cotto; Sarah N. Clerjuste; Kamal Chawla, "A Meta-analysis of the Worked Examples Effect on Mathematics Performance" (2023). Abstract only. [EV-COMM-2026-2D96](../../evidence/EV-COMM-2026-2D96--worked-examples-have-a-medium-benefit-in-mathematics-and.md)
+[^9]: David Matthew Niecikowski, "Comprehensibility of Game Rulebooks: Perspectives from a Community of Practice" (2020). Abstract only. [EV-COMM-2026-AA53](../../evidence/EV-COMM-2026-AA53--rulebook-advice-from-experts-and-forum-users-exists-but-it.md)

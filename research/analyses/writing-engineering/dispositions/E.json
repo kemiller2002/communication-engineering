@@ -1,258 +1,258 @@
 [
-  {
-    "label": "WE-059",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-01",
-      "E-03",
-      "E-21"
-    ],
-    "finding": "Structure follows what must be true after reading, and the playbook gives a purpose table with a first sentence for each kind of page.",
-    "gap": "The table is argued, not tested; troubleshooting and policy rest on inference.",
-    "next": "Sort 30 real Echelon pages with two raters and record disagreements."
-  },
-  {
-    "label": "WE-060",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-03",
-      "E-04",
-      "E-05",
-      "E-06",
-      "E-09",
-      "E-15"
-    ],
-    "finding": "A conceptual model earns its place when the reader can infer a step from it.",
-    "gap": "No comprehension or transfer test run; misconception repair was not reviewed.",
-    "next": "Include a missing-step task in the first manual study."
-  },
-  {
-    "label": "WE-061",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-07",
-      "E-08",
-      "E-09",
-      "E-10",
-      "E-11"
-    ],
-    "finding": "No order wins for all readers; expertise and the wanted outcome decide.",
-    "gap": "Content-matched variants were not written, and the design is an outline without a sample size.",
-    "next": "Write the variants for one real task and preregister."
-  },
-  {
-    "label": "WE-062",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-04",
-      "E-11"
-    ],
-    "finding": "Literal connections between parts have the best support; evidence on analogy was not reviewed here.",
-    "gap": "No test of analogy, scenario, mechanism or a combination on novel cases.",
-    "next": "Ask workstreams that cover analogy for their evidence, then test on the cache example."
-  },
-  {
-    "label": "WE-063",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-P1",
-      "E-P3",
-      "E-01",
-      "E-02",
-      "E-16",
-      "E-17"
-    ],
-    "finding": "The minimal manual studies and one label study support short steps, error recovery and precautions placed at the step.",
-    "gap": "One procedure was run by the author, in success, failure and wrong-location cases; no reader has tried it.",
-    "next": "Observe five people using the rewritten procedure."
-  },
-  {
-    "label": "WE-064",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-22",
-      "E-24"
-    ],
-    "finding": "Guideline-based API documentation reduced errors in one two-group test, and documentation commonly names code that is gone.",
-    "gap": "UI, permission, workflow and state-transition descriptions were not covered.",
-    "next": "Check one Echelon tool page against its running version."
-  },
-  {
-    "label": "WE-065",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
-      "E-19",
-      "E-20",
-      "E-29"
-    ],
-    "finding": "\"Must\" is read consistently and \"should\" is not, so binding text should avoid the middle words.",
-    "gap": "No tested ambiguity lint; legal drafting research was not reviewed.",
-    "next": "Build a check that lists \"should\", \"may\" and scale adverbs in rule text."
-  },
-  {
-    "label": "WE-066",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
-      "E-07",
-      "E-09",
-      "E-28"
-    ],
-    "finding": "Lead with a correct example for novices; counterexamples come after it.",
-    "gap": "Transfer to a new case was not tested. The sums in one Aevor rule example were rechecked by hand only.",
-    "next": "Test the exception card with five planted cases."
-  },
-  {
-    "label": "WE-067",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-13",
-      "E-14",
-      "E-23"
-    ],
-    "finding": "People avoid help they cannot search, so headings should use their words.",
-    "gap": "Information foraging theory was identified but not read; no findability study was run.",
-    "next": "Run a tree test on one documentation set."
-  },
-  {
-    "label": "WE-068",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-P7",
-      "E-08",
-      "E-14"
-    ],
-    "finding": "Skippable layers follow from expertise reversal, but no retrieved study tested layered documents directly.",
-    "gap": "No retrieval or comprehension test with novices and experts.",
-    "next": "Run the HY-COMM-2026-CFF5 comparison."
-  },
-  {
-    "label": "WE-069",
-    "status": "partially-investigated",
-    "artifacts": [
-      "E-13",
-      "E-18"
-    ],
-    "finding": "Signals help learning, and flowcharts beat paragraphs for branching instructions.",
-    "gap": "Captions, tables, alternatives for blind readers and coordination with Forma and Folio were not studied.",
-    "next": "Hand to the visual workstream with E-18 as a starting point."
-  },
-  {
-    "label": "WE-070",
-    "status": "deferred",
-    "artifacts": [
-      "EV-COMM-2026-0006"
-    ],
-    "finding": "Nothing new was found here beyond the existing accessibility record.",
-    "gap": "No accessibility testing or user review.",
-    "next": "Assign to an accessibility workstream with real assistive-technology users."
-  },
-  {
-    "label": "WE-071",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-16",
-      "E-18"
-    ],
-    "finding": "Precautions work best at the step and branches should not be paragraphs.",
-    "gap": "Diagnostic questions, symptom and cause confusion and failed first steps were not researched.",
-    "next": "Write one troubleshooting tree from real support questions."
-  },
-  {
-    "label": "WE-072",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-24"
-    ],
-    "finding": "References to things that no longer exist are common and can be caught by machine.",
-    "gap": "No drift test or maintenance plan; RQ-COMM-011 remains open.",
-    "next": "Run a reference check over this repository."
-  },
-  {
-    "label": "WE-073",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
-      "E-24"
-    ],
-    "finding": "The Aevor edition checks sums, links and typed tables by machine, and its notes report one rule change caught that way (reports/website-notes.md:7).",
-    "gap": "No source-to-manual pipeline was defined or tested for stale content.",
-    "next": "Document the Aevor checks as a reusable pattern with its owner."
-  },
-  {
-    "label": "WE-074",
-    "status": "deferred",
-    "artifacts": [],
-    "finding": "No Echelon product manual or quick start was written.",
-    "gap": "The whole acceptance text.",
-    "next": "Choose one tool whose behavior can be run, and write the manual from its output."
-  },
-  {
-    "label": "WE-075",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
-      "E-25",
-      "E-26",
-      "E-28",
-      "E-29"
-    ],
-    "finding": "Simulated tables exposed silences, split exceptions and shared words; one card was rewritten with file and line for each source.",
-    "gap": "Beginner introduction, world description, character creation and reference samples were not written; no human novice or game master has read any of it.",
-    "next": "Put the open questions to the Aevor owner, then test the two card texts with people."
-  },
-  {
-    "label": "WE-076",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
-      "E-P6",
-      "E-27",
-      "E-28"
-    ],
-    "finding": "In-world text was read as evidence at simulated tables, which is a larger risk than flavor being mistaken for a rule.",
-    "gap": "No original atmosphere sample was produced, and nobody has tested whether readers mistake flavor for rules.",
-    "next": "Plant one line of each kind in a human playtest."
-  },
-  {
-    "label": "WE-077",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "E-08",
-      "E-10",
-      "E-11",
-      "E-12"
-    ],
-    "finding": "Story helps memory overall and irrelevant interest can hurt; no retrieved study measured repeat lookup.",
-    "gap": "The test has not been run and no layered pair was written.",
-    "next": "Run the story, no-story and side-story comparison with first-use and repeat-lookup tasks."
-  },
-  {
-    "label": "WE-078",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
-      "EV-COMM-2026-0007",
-      "EV-COMM-2026-0008",
-      "EV-COMM-2026-0009",
-      "EV-COMM-2026-0010"
-    ],
-    "finding": "Existing records already set the primary measure as unassisted correct completion, with critical errors as a guardrail.",
-    "gap": "No preregistration, scoring sheet or feasibility run.",
-    "next": "Write the scoring sheet for the first manual study."
-  }
+ {
+  "label": "WE-059",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-01",
+   "E-03",
+   "E-21"
+  ],
+  "finding": "Structure follows what must be true after reading, and the playbook gives a purpose table with a first sentence for each kind of page.",
+  "gap": "The table is argued, not tested; troubleshooting and policy rest on inference.",
+  "next": "Sort 30 real Echelon pages with two raters and record disagreements."
+ },
+ {
+  "label": "WE-060",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-03",
+   "E-04",
+   "E-05",
+   "E-06",
+   "E-09",
+   "E-15"
+  ],
+  "finding": "A conceptual model earns its place when the reader can infer a step from it.",
+  "gap": "No comprehension or transfer test run; misconception repair was not reviewed.",
+  "next": "Include a missing-step task in the first manual study."
+ },
+ {
+  "label": "WE-061",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-07",
+   "E-08",
+   "E-09",
+   "E-10",
+   "E-11"
+  ],
+  "finding": "No order wins for all readers; expertise and the wanted outcome decide.",
+  "gap": "Content-matched variants were not written, and the design is an outline without a sample size.",
+  "next": "Write the variants for one real task and preregister."
+ },
+ {
+  "label": "WE-062",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-04",
+   "E-11"
+  ],
+  "finding": "Literal connections between parts have the best support; evidence on analogy was not reviewed here.",
+  "gap": "No test of analogy, scenario, mechanism or a combination on novel cases.",
+  "next": "Ask workstreams that cover analogy for their evidence, then test on the cache example."
+ },
+ {
+  "label": "WE-063",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-P1",
+   "E-P3",
+   "E-01",
+   "E-02",
+   "E-16",
+   "E-17"
+  ],
+  "finding": "The minimal manual studies and one label study support short steps, error recovery and precautions placed at the step.",
+  "gap": "One procedure was run by the author, in success, failure and wrong-location cases; no reader has tried it.",
+  "next": "Observe five people using the rewritten procedure."
+ },
+ {
+  "label": "WE-064",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-22",
+   "E-24"
+  ],
+  "finding": "Guideline-based API documentation reduced errors in one two-group test, and documentation commonly names code that is gone.",
+  "gap": "UI, permission, workflow and state-transition descriptions were not covered.",
+  "next": "Check one Echelon tool page against its running version."
+ },
+ {
+  "label": "WE-065",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
+   "E-19",
+   "E-20",
+   "E-29"
+  ],
+  "finding": "\"Must\" is read consistently and \"should\" is not, so binding text should avoid the middle words.",
+  "gap": "No review tests for ambiguous obligations or conflicts.",
+  "next": "Build a check that lists \"should\", \"may\" and scale adverbs in rule text."
+ },
+ {
+  "label": "WE-066",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
+   "E-07",
+   "E-09",
+   "E-28"
+  ],
+  "finding": "Lead with a correct example for novices; counterexamples come after it.",
+  "gap": "Transfer to a new case was not tested. The sums in one Aevor rule example were rechecked by hand only.",
+  "next": "Test the exception card with five planted cases."
+ },
+ {
+  "label": "WE-067",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-13",
+   "E-14",
+   "E-23"
+  ],
+  "finding": "People avoid help they cannot search, so headings should use their words.",
+  "gap": "Information foraging theory was identified but not read; no findability study was run.",
+  "next": "Run a tree test on one documentation set."
+ },
+ {
+  "label": "WE-068",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-P7",
+   "E-08",
+   "E-14"
+  ],
+  "finding": "Skippable layers follow from expertise reversal, but no retrieved study tested layered documents directly.",
+  "gap": "No retrieval or comprehension test with novices and experts.",
+  "next": "Run the HY-COMM-2026-CFF5 comparison."
+ },
+ {
+  "label": "WE-069",
+  "status": "partially-investigated",
+  "artifacts": [
+   "E-13",
+   "E-18"
+  ],
+  "finding": "Signals help learning, and flowcharts beat paragraphs for branching instructions.",
+  "gap": "Captions, tables, alternatives for blind readers and coordination with Forma and Folio were not studied.",
+  "next": "Hand to the visual workstream with E-18 as a starting point."
+ },
+ {
+  "label": "WE-070",
+  "status": "deferred",
+  "artifacts": [
+   "EV-COMM-2026-0006"
+  ],
+  "finding": "Nothing new was found here beyond the existing accessibility record.",
+  "gap": "No accessibility testing or user review.",
+  "next": "Assign to an accessibility workstream with real assistive-technology users."
+ },
+ {
+  "label": "WE-071",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-16",
+   "E-18"
+  ],
+  "finding": "Precautions work best at the step and branches should not be paragraphs.",
+  "gap": "Diagnostic questions, symptom and cause confusion and failed first steps were not researched.",
+  "next": "Write one troubleshooting tree from real support questions."
+ },
+ {
+  "label": "WE-072",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-24"
+  ],
+  "finding": "References to things that no longer exist are common and can be caught by machine.",
+  "gap": "No drift test or maintenance plan; RQ-COMM-011 remains open.",
+  "next": "Run a reference check over this repository."
+ },
+ {
+  "label": "WE-073",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
+   "E-24"
+  ],
+  "finding": "The Aevor edition checks sums, links and typed tables by machine, and its notes report one rule change caught that way (reports/website-notes.md:7).",
+  "gap": "No source-to-manual pipeline was defined or tested for stale content.",
+  "next": "Document the Aevor checks as a reusable pattern with its owner."
+ },
+ {
+  "label": "WE-074",
+  "status": "partially-investigated",
+  "artifacts": [],
+  "finding": "No Echelon product manual or quick start was written.",
+  "gap": "A quick start exists; no full product manual, and its commands were never run by us or by a newcomer.",
+  "next": "Choose one tool whose behavior can be run, and write the manual from its output."
+ },
+ {
+  "label": "WE-075",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
+   "E-25",
+   "E-26",
+   "E-28",
+   "E-29"
+  ],
+  "finding": "Simulated tables exposed silences, split exceptions and shared words; one card was rewritten with file and line for each source.",
+  "gap": "Beginner introduction, world description, character creation and reference samples were not written; no human novice or game master has read any of it.",
+  "next": "Put the open questions to the Aevor owner, then test the two card texts with people."
+ },
+ {
+  "label": "WE-076",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/RULEBOOK-WRITING-PLAYBOOK.md",
+   "E-P6",
+   "E-27",
+   "E-28"
+  ],
+  "finding": "In-world text was read as evidence at simulated tables, which is a larger risk than flavor being mistaken for a rule.",
+  "gap": "No original atmosphere sample was produced, and nobody has tested whether readers mistake flavor for rules.",
+  "next": "Plant one line of each kind in a human playtest."
+ },
+ {
+  "label": "WE-077",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "E-08",
+   "E-10",
+   "E-11",
+   "E-12"
+  ],
+  "finding": "Story helps memory overall and irrelevant interest can hurt; no retrieved study measured repeat lookup.",
+  "gap": "The test has not been run and no layered pair was written.",
+  "next": "Run the story, no-story and side-story comparison with first-use and repeat-lookup tasks."
+ },
+ {
+  "label": "WE-078",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/DESCRIPTIVE-MANUALS-PLAYBOOK.md",
+   "EV-COMM-2026-0007",
+   "EV-COMM-2026-0008",
+   "EV-COMM-2026-0009",
+   "EV-COMM-2026-0010"
+  ],
+  "finding": "Existing records already set the primary measure as unassisted correct completion, with critical errors as a guardrail.",
+  "gap": "No preregistration, scoring sheet or feasibility run.",
+  "next": "Write the scoring sheet for the first manual study."
+ }
 ]

@@ -55,7 +55,7 @@
  },
  {
   "label": "WE-029",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
    "C-13",
@@ -71,7 +71,7 @@
    "C-P6"
   ],
   "finding": "Concreteness helps recall when relevant; metaphor persuades slightly; analogy can inflate confidence.",
-  "gap": "No comparison of analogy against literal explanation was run by us, and strong verbs and abstraction ladders were not studied.",
+  "gap": "Analogy was not compared with literal explanation; strong verbs and abstraction ladders were not studied.",
   "next": "Run the three-arm analogy test in C-P4."
  },
  {
@@ -164,14 +164,14 @@
  },
  {
   "label": "WE-036",
-  "status": "specified",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md",
    "C-26",
    "C-P7"
   ],
   "finding": "An order of passes is recommended because later polish can disguise earlier faults; only the read-aloud pass has evidence.",
-  "gap": "No isolated comparison of passes.",
+  "gap": "Two dispositions disagree; the acceptance condition is an isolated comparison of passes, and none was run.",
   "next": "Compare editing-pass orders on seeded drafts and count faults remaining."
  },
  {
@@ -203,12 +203,12 @@
  },
  {
   "label": "WE-039",
-  "status": "researched",
+  "status": "partially-investigated",
   "artifacts": [
    "research/frameworks/writing/ELOQUENCE-AND-RHETORIC-HANDBOOK.md"
   ],
   "finding": "The handbook gives four techniques in weak, adequate, excellent and overworked versions with matched facts.",
-  "gap": "Rankings are the author's, not readers'; evaluation instructions are brief; only four techniques are covered.",
+  "gap": "Four techniques only, with no exercises beyond \"rank them\" and no evaluation instructions per technique.",
   "next": "Have blind readers rank the sixteen versions and replace any that do not separate."
  },
  {

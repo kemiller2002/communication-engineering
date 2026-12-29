@@ -1,185 +1,185 @@
 [
-  {
-    "label": "WE-018",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-07",
-      "I-12",
-      "I-15",
-      "I-17",
-      "I-P3"
-    ],
-    "finding": "Missing personal material can be requested, tagged by status, omitted or held for author review, with rules that forbid supplying it.",
-    "gap": "Not run with a real author.",
-    "next": "Run it once with a consenting author and log every tag change."
-  },
-  {
-    "label": "WE-088",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-P1"
-    ],
-    "finding": "The protocol tests distinctiveness by asking what the expert has seen that a competent stranger could not write.",
-    "gap": "No market evidence gathered here on what differentiates professionals; no real examples for developers or Echelon leaders, only synthetic ones.",
-    "next": "Join to the marketing-engineering expertise records and test real drafts with buyers."
-  },
-  {
-    "label": "WE-254",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-21",
-      "I-25"
-    ],
-    "finding": "Seven role exercises are given, each with expected performance, an independent check and an unaided transfer task.",
-    "gap": "Nobody has done them; the ratings and transfer measures are untested.",
-    "next": "Pilot two exercises with four people each."
-  },
-  {
-    "label": "WE-261",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-01",
-      "I-02",
-      "I-03",
-      "I-04",
-      "I-05",
-      "I-06",
-      "I-07",
-      "I-16",
-      "I-17",
-      "I-18",
-      "I-19",
-      "I-20"
-    ],
-    "finding": "Structured elicitation recovers more than unaided recall, but the 70 percent omission figure rests on tiny samples and one study had a single interviewee in its structured arm.",
-    "gap": "Reflective practice is covered only by our own reasoning, with no source.",
-    "next": "Find controlled evidence on reflective practice and on elicitation for writing."
-  },
-  {
-    "label": "WE-262",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-02",
-      "I-08",
-      "I-11",
-      "I-P1",
-      "I-P2"
-    ],
-    "finding": "Four original scripts, a shared sequence and neutral follow-ups are written.",
-    "gap": "Open and leading questions were compared from the literature only; the scripts were not run.",
-    "next": "Run the planted-premise test."
-  },
-  {
-    "label": "WE-263",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-15",
-      "I-17",
-      "I-P3",
-      "I-P4"
-    ],
-    "finding": "A pipeline from consent to approved quotation is defined with six claim statuses and permitted uses.",
-    "gap": "No software, storage or retention rule was built; no real record was processed.",
-    "next": "Define a source-record schema with the ledger owner."
-  },
-  {
-    "label": "WE-264",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-13"
-    ],
-    "finding": "A synthetic example contrasts generic copy with copy drawn from tagged notes.",
-    "gap": "No real author profile; no blind comparison with generic prompting.",
-    "next": "Obtain a consenting author and run the comparison."
-  },
-  {
-    "label": "WE-265",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-07",
-      "I-08",
-      "I-10",
-      "I-14"
-    ],
-    "finding": "A three-arm comparison is outlined with verified novel items and unsupported claims as primary outcomes.",
-    "gap": "Not preregistered; no sample-size calculation, ethics review or participants.",
-    "next": "Write the preregistration and find an ethics route."
-  },
-  {
-    "label": "WE-286",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-22",
-      "I-23",
-      "I-24",
-      "I-25"
-    ],
-    "finding": "Assisted output reliably improves; the effect on later unaided writing depends on task and on the kind of help.",
-    "gap": "Only three help conditions are planned, not all six in the requirement; no expertise-by-task controls specified.",
-    "next": "Expand the design to the six conditions or justify fewer."
-  },
-  {
-    "label": "WE-287",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-22",
-      "I-24",
-      "I-25",
-      "I-26",
-      "I-27",
-      "I-28",
-      "I-29"
-    ],
-    "finding": "Evidence is mixed: harm in math practice, gain in cover letters after one day, inconclusive transfer for business email after seven.",
-    "gap": "No study found follows adult professional writers beyond a week; the longitudinal design is an outline.",
-    "next": "Track a 30- and 90-day unaided writing cohort."
-  },
-  {
-    "label": "WE-288",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-21",
-      "I-24",
-      "I-P5"
-    ],
-    "finding": "Three help levels chosen by the writer, with a stated reason for each change.",
-    "gap": "Exercises are by role, not by skill level.",
-    "next": "Add beginner and advanced versions after the pilot."
-  },
-  {
-    "label": "WE-289",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-21"
-    ],
-    "finding": "School evidence favors strategy instruction, sentence work, goals and models, though rankings shift between reviews.",
-    "gap": "Only role exercises exist; no curriculum, objectives or rubric for the ten listed areas.",
-    "next": "Draft one module, on argument, before any curriculum."
-  },
-  {
-    "label": "WE-290",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
-      "I-22",
-      "I-26",
-      "I-29",
-      "I-P5"
-    ],
-    "finding": "The author chooses the level of help, approves personal claims and is prompted to write a periodic piece unaided.",
-    "gap": "No safeguard has been tested; not checked against the WE-231 to WE-240 feedback design.",
-    "next": "Reconcile with the feedback workstream."
-  }
+ {
+  "label": "WE-018",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-07",
+   "I-12",
+   "I-15",
+   "I-17",
+   "I-P3"
+  ],
+  "finding": "Missing personal material can be requested, tagged by status, omitted or held for author review, with rules that forbid supplying it.",
+  "gap": "Not run with a real author.",
+  "next": "Run it once with a consenting author and log every tag change."
+ },
+ {
+  "label": "WE-088",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-P1"
+  ],
+  "finding": "The protocol tests distinctiveness by asking what the expert has seen that a competent stranger could not write.",
+  "gap": "No market evidence gathered here on what differentiates professionals; no real examples for developers or Echelon leaders, only synthetic ones.",
+  "next": "Join to the marketing-engineering expertise records and test real drafts with buyers."
+ },
+ {
+  "label": "WE-254",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-21",
+   "I-25"
+  ],
+  "finding": "Seven role exercises are given, each with expected performance, an independent check and an unaided transfer task.",
+  "gap": "Nobody has done them; the ratings and transfer measures are untested.",
+  "next": "Pilot two exercises with four people each."
+ },
+ {
+  "label": "WE-261",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-01",
+   "I-02",
+   "I-03",
+   "I-04",
+   "I-05",
+   "I-06",
+   "I-07",
+   "I-16",
+   "I-17",
+   "I-18",
+   "I-19",
+   "I-20"
+  ],
+  "finding": "Structured elicitation recovers more than unaided recall, but the 70 percent omission figure rests on tiny samples and one study had a single interviewee in its structured arm.",
+  "gap": "Reflective practice has no source, and the matrix does not cover interviewer bias by method.",
+  "next": "Find controlled evidence on reflective practice and on elicitation for writing."
+ },
+ {
+  "label": "WE-262",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-02",
+   "I-08",
+   "I-11",
+   "I-P1",
+   "I-P2"
+  ],
+  "finding": "Four original scripts, a shared sequence and neutral follow-ups are written.",
+  "gap": "Open and leading questions were compared from the literature only; the scripts were not run.",
+  "next": "Run the planted-premise test."
+ },
+ {
+  "label": "WE-263",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-15",
+   "I-17",
+   "I-P3",
+   "I-P4"
+  ],
+  "finding": "A pipeline from consent to approved quotation is defined with six claim statuses and permitted uses.",
+  "gap": "No software, storage or retention rule was built; no real record was processed.",
+  "next": "Define a source-record schema with the ledger owner."
+ },
+ {
+  "label": "WE-264",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-13"
+  ],
+  "finding": "A synthetic example contrasts generic copy with copy drawn from tagged notes.",
+  "gap": "No real author profile; no blind comparison with generic prompting.",
+  "next": "Obtain a consenting author and run the comparison."
+ },
+ {
+  "label": "WE-265",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-07",
+   "I-08",
+   "I-10",
+   "I-14"
+  ],
+  "finding": "A three-arm comparison is outlined with verified novel items and unsupported claims as primary outcomes.",
+  "gap": "Not preregistered; no sample-size calculation, ethics review or participants.",
+  "next": "Write the preregistration and find an ethics route."
+ },
+ {
+  "label": "WE-286",
+  "status": "experiment-designed",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-22",
+   "I-23",
+   "I-24",
+   "I-25"
+  ],
+  "finding": "Assisted output reliably improves; the effect on later unaided writing depends on task and on the kind of help.",
+  "gap": "Only three help conditions are planned, not all six in the requirement; no expertise-by-task controls specified.",
+  "next": "Expand the design to the six conditions or justify fewer."
+ },
+ {
+  "label": "WE-287",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-22",
+   "I-24",
+   "I-25",
+   "I-26",
+   "I-27",
+   "I-28",
+   "I-29"
+  ],
+  "finding": "Evidence is mixed: harm in math practice, gain in cover letters after one day, inconclusive transfer for business email after seven.",
+  "gap": "The longitudinal validation design is an outline.",
+  "next": "Track a 30- and 90-day unaided writing cohort."
+ },
+ {
+  "label": "WE-288",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-21",
+   "I-24",
+   "I-P5"
+  ],
+  "finding": "Three help levels chosen by the writer, with a stated reason for each change.",
+  "gap": "Exercises are by role, not by skill level.",
+  "next": "Add beginner and advanced versions after the pilot."
+ },
+ {
+  "label": "WE-289",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-21"
+  ],
+  "finding": "School evidence favors strategy instruction, sentence work, goals and models, though rankings shift between reviews.",
+  "gap": "Only role exercises exist; no curriculum, objectives or rubric for the ten listed areas.",
+  "next": "Draft one module, on argument, before any curriculum."
+ },
+ {
+  "label": "WE-290",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EXPERT-KNOWLEDGE-ELICITATION-PROTOCOL.md",
+   "I-22",
+   "I-26",
+   "I-29",
+   "I-P5"
+  ],
+  "finding": "The author chooses the level of help, approves personal claims and is prompted to write a periodic piece unaided.",
+  "gap": "No safeguard has been tested; not checked against the WE-231 to WE-240 feedback design.",
+  "next": "Reconcile with the feedback workstream."
+ }
 ]

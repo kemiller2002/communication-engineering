@@ -1,374 +1,374 @@
 [
-  {
-    "label": "WE-201",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-03",
-      "M-21",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Narrative structure informs better in the news studies found, but no chapter-length evidence was located.",
-    "gap": "Outline, original section fixtures, navigation and comprehension tests.",
-    "next": "Build two section fixtures and test navigation with readers."
-  },
-  {
-    "label": "WE-202",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-21",
-      "M-29",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Correction evidence is usable for journalism; verification, right of reply and attribution were not researched.",
-    "gap": "Evidence-to-story fixture and an unsupported-accusation review.",
-    "next": "Separate work item on verification standards and right of reply."
-  },
-  {
-    "label": "WE-203",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-21",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Narrative improved how well news readers were informed while lowering appreciation.",
-    "gap": "Verified technical research converted into narrative and nonnarrative versions.",
-    "next": "Convert one existing evidence record both ways and test."
-  },
-  {
-    "label": "WE-204",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-16",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Bounded numeric uncertainty is cheap in trust; no experiment on leading an executive memo with the recommendation was found.",
-    "gap": "Decision-use fixtures.",
-    "next": "Run a decision-use test that crosses position of the ask with the presence of options."
-  },
-  {
-    "label": "WE-205",
-    "status": "deferred",
-    "artifacts": [],
-    "finding": "Not researched in this stream.",
-    "gap": "Proposal examples with verified capabilities and approvals.",
-    "next": "Assign with the marketing stream."
-  },
-  {
-    "label": "WE-206",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-04",
-      "M-09",
-      "M-10",
-      "M-11",
-      "M-12",
-      "M-17",
-      "M-18",
-      "M-34",
-      "M-P3",
-      "M-P4",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Buffers did not help refusals and unaided apology text did little in the field; reason, options and remedy carry more.",
-    "gap": "Negotiation writing was barely covered; reader tests of the alternatives and specialist review are absent.",
-    "next": "Test M-P3 in one locale."
-  },
-  {
-    "label": "WE-207",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-22",
-      "M-P7",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Listening matches reading on literal content and lags on inference.",
-    "gap": "Delivery timing and comprehension tests of adapted scripts.",
-    "next": "Run the M-P7 test with a rehearsed reading."
-  },
-  {
-    "label": "WE-208",
-    "status": "deferred",
-    "artifacts": [
-      "M-22"
-    ],
-    "finding": "Only the reading and listening comparison bears on this label.",
-    "gap": "Coordinated spoken and visual script, captions, transcript.",
-    "next": "Join with the multimodal stream."
-  },
-  {
-    "label": "WE-209",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-19",
-      "M-20",
-      "M-32",
-      "M-P6",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Warning copy can change behavior without improving understanding, and clearer error text can do neither.",
-    "gap": "Copy fixtures checked against a real UI; empty states, onboarding, notifications and loading were not covered.",
-    "next": "Test one form error by next-attempt success."
-  },
-  {
-    "label": "WE-210",
-    "status": "deferred",
-    "artifacts": [],
-    "finding": "Not researched; it needs the Aevor canon and its owner.",
-    "gap": "Canon-aligned original examples.",
-    "next": "Ask the Aevor owner for the canon source and permission boundaries."
-  },
-  {
-    "label": "WE-211",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-01",
-      "M-02",
-      "M-04",
-      "M-06",
-      "M-08",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Country labels are a poor basis for choosing directness; setting moderates the difference that was found.",
-    "gap": "American and British conventions and configurable register preferences.",
-    "next": "Write a register preference schema."
-  },
-  {
-    "label": "WE-212",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-01",
-      "M-03",
-      "M-04",
-      "M-07",
-      "M-08",
-      "M-24",
-      "M-28",
-      "M-34",
-      "M-P5",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Translation quality and term preference both differ by language, so approval must be per locale.",
-    "gap": "No native reviewer took part and no localized example was produced.",
-    "next": "Recruit two in-language reviewers for one short notice."
-  },
-  {
-    "label": "WE-213",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-06",
-      "M-18",
-      "M-23",
-      "M-24",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Irony fails silently, and idiom slows second-language readers.",
-    "gap": "Fixtures with multiple interpretations and literal alternatives tested on readers.",
-    "next": "Interpretation test of one ironic paragraph in two audiences."
-  },
-  {
-    "label": "WE-214",
-    "status": "specified",
-    "artifacts": [
-      "M-07",
-      "M-P5",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Five separate sign-offs are defined: accuracy, naturalness, terminology, localization and suitability.",
-    "gap": "Scored rubrics with anchors and a worked source-to-target revision trace.",
-    "next": "Pilot the sign-offs on one translated notice."
-  },
-  {
-    "label": "WE-215",
-    "status": "researched",
-    "artifacts": [
-      "M-02",
-      "M-03",
-      "M-05",
-      "M-06",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Elaboration is nearly as effective as simplification for second-language comprehension, so difficult ideas need not be deleted.",
-    "gap": "Comprehension tests with the intended readers and with professionals.",
-    "next": "Gloss-versus-delete test on one technical page."
-  },
-  {
-    "label": "WE-216",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-01",
-      "M-08",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Existing guardrails (RP-COMM-2026-EFC6, HY-COMM-2026-F19E) are kept; suggestion tools add a new route for losing voice.",
-    "gap": "Community review and a permission procedure.",
-    "next": "Use the community-review experiment already proposed in HY-COMM-2026-F19E."
-  },
-  {
-    "label": "WE-217",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-26",
-      "M-27",
-      "M-28",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Majority preference on autism terms reversed between US and Dutch samples, and professionals differed from the people described.",
-    "gap": "Only autism terminology was examined; names and other identities were not.",
-    "next": "Add a preference field to the communication contract."
-  },
-  {
-    "label": "WE-218",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-05",
-      "M-19",
-      "M-22",
-      "M-25",
-      "M-26",
-      "M-31",
-      "M-32",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Dyslexia fonts show no reliable benefit and Easy Read is weakly tested.",
-    "gap": "Representative user testing; screen-reader, table and chart description evidence.",
-    "next": "Usability session with disabled readers on one page."
-  },
-  {
-    "label": "WE-219",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-05",
-      "M-16",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Glossing and layering are supported for learners by the elaboration result.",
-    "gap": "A tested artifact that preserves normative precision in both layers.",
-    "next": "Pair with HY-COMM-2026-CFF5 and test one specification."
-  },
-  {
-    "label": "WE-220",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-07",
-      "M-08",
-      "M-26",
-      "M-31",
-      "M-P5",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Errors must be counted per document because sentence scores hide them.",
-    "gap": "Stable fixtures, a reviewer and actual pass or fail results; no locale has been run.",
-    "next": "Build ten seeded fixtures and mark every locale unsupported until reviewed."
-  },
-  {
-    "label": "WE-276",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-29",
-      "M-30",
-      "M-33",
-      "M-P1",
-      "M-P2",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Correction evidence and a staged synthetic incident address continuity in part.",
-    "gap": "Multi-interaction fixtures with scored continuity.",
-    "next": "Extend the handbook incident into a six-turn fixture."
-  },
-  {
-    "label": "WE-278",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-09",
-      "M-10",
-      "M-11",
-      "M-12",
-      "M-13",
-      "M-14",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Immediate trust ratings can favor denial, so they cannot stand for warranted trust.",
-    "gap": "Measures separating warranted trust from popularity, and an ethical longitudinal design.",
-    "next": "Define warranted trust as agreement between trust and later-revealed facts."
-  },
-  {
-    "label": "WE-279",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-14",
-      "M-15",
-      "M-29",
-      "M-30",
-      "M-P2",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "A correction should restate the error, replace it and say how it was found.",
-    "gap": "Source-change triggers, affected-artifact mapping, ownership and version workflow.",
-    "next": "Specify the trigger and mapping steps with the governance stream."
-  },
-  {
-    "label": "WE-280",
-    "status": "deferred",
-    "artifacts": [],
-    "finding": "Not researched in this stream.",
-    "gap": "Measurement plan with confounds, privacy and stopping signals.",
-    "next": "Assign to the outcome-measurement stream."
-  },
-  {
-    "label": "WE-291",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-18",
-      "M-33",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Email writers overestimate how well tone survives.",
-    "gap": "Multi-turn fixtures and measures of repair effort.",
-    "next": "Combine with WE-276 fixtures."
-  },
-  {
-    "label": "WE-292",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-12",
-      "M-13",
-      "M-14",
-      "M-15",
-      "M-16",
-      "M-31",
-      "M-33",
-      "M-P1",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Bounded uncertainty and fuller warnings are supported elsewhere; no experiment on outage updates was found.",
-    "gap": "Time-sensitive cases with critical-error guardrails and scored results.",
-    "next": "Run the bounded-update experiment."
-  },
-  {
-    "label": "WE-293",
-    "status": "partially-investigated",
-    "artifacts": [
-      "M-09",
-      "M-10",
-      "M-11",
-      "M-12",
-      "M-13",
-      "M-17",
-      "M-34",
-      "M-P2",
-      "M-P4",
-      "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
-    ],
-    "finding": "Evidence on apology versus denial for integrity failures conflicts.",
-    "gap": "Reviewed variants separating acknowledgment from admission; specialist review.",
-    "next": "Produce three variants of one dispute letter and obtain review."
-  },
-  {
-    "label": "WE-294",
-    "status": "deferred",
-    "artifacts": [],
-    "finding": "Only correction and localization sign-offs were touched.",
-    "gap": "Role and status model with gates scaled to stakes.",
-    "next": "Assign to the editorial-operations stream."
-  }
+ {
+  "label": "WE-201",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-03",
+   "M-21",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Narrative structure informs better in the news studies found, but no chapter-length evidence was located.",
+  "gap": "Outline, original section fixtures, navigation and comprehension tests.",
+  "next": "Build two section fixtures and test navigation with readers."
+ },
+ {
+  "label": "WE-202",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-21",
+   "M-29",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Correction evidence is usable for journalism; verification, right of reply and attribution were not researched.",
+  "gap": "Evidence-to-story fixture and an unsupported-accusation review.",
+  "next": "Separate work item on verification standards and right of reply."
+ },
+ {
+  "label": "WE-203",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-21",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Narrative improved how well news readers were informed while lowering appreciation.",
+  "gap": "Verified technical research converted into narrative and nonnarrative versions.",
+  "next": "Convert one existing evidence record both ways and test."
+ },
+ {
+  "label": "WE-204",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-16",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Bounded numeric uncertainty is cheap in trust; no experiment on leading an executive memo with the recommendation was found.",
+  "gap": "Decision-use fixtures.",
+  "next": "Run a decision-use test that crosses position of the ask with the presence of options."
+ },
+ {
+  "label": "WE-205",
+  "status": "deferred",
+  "artifacts": [],
+  "finding": "Not researched in this stream.",
+  "gap": "Proposal examples with verified capabilities and approvals.",
+  "next": "Assign with the marketing stream."
+ },
+ {
+  "label": "WE-206",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-04",
+   "M-09",
+   "M-10",
+   "M-11",
+   "M-12",
+   "M-17",
+   "M-18",
+   "M-34",
+   "M-P3",
+   "M-P4",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Buffers did not help refusals and unaided apology text did little in the field; reason, options and remedy carry more.",
+  "gap": "Negotiation writing was barely covered; reader tests of the alternatives and specialist review are absent.",
+  "next": "Test M-P3 in one locale."
+ },
+ {
+  "label": "WE-207",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-22",
+   "M-P7",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Listening matches reading on literal content and lags on inference.",
+  "gap": "Delivery timing and comprehension tests of adapted scripts.",
+  "next": "Run the M-P7 test with a rehearsed reading."
+ },
+ {
+  "label": "WE-208",
+  "status": "deferred",
+  "artifacts": [
+   "M-22"
+  ],
+  "finding": "Only the reading and listening comparison bears on this label.",
+  "gap": "Coordinated spoken and visual script, captions, transcript.",
+  "next": "Join with the multimodal stream."
+ },
+ {
+  "label": "WE-209",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-19",
+   "M-20",
+   "M-32",
+   "M-P6",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Warning copy can change behavior without improving understanding, and clearer error text can do neither.",
+  "gap": "Copy fixtures checked against a real UI; empty states, onboarding, notifications and loading were not covered.",
+  "next": "Test one form error by next-attempt success."
+ },
+ {
+  "label": "WE-210",
+  "status": "deferred",
+  "artifacts": [],
+  "finding": "Not researched; it needs the Aevor canon and its owner.",
+  "gap": "Canon-aligned original examples.",
+  "next": "Ask the Aevor owner for the canon source and permission boundaries."
+ },
+ {
+  "label": "WE-211",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-01",
+   "M-02",
+   "M-04",
+   "M-06",
+   "M-08",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Country labels are a poor basis for choosing directness; setting moderates the difference that was found.",
+  "gap": "American and British conventions and configurable register preferences.",
+  "next": "Write a register preference schema."
+ },
+ {
+  "label": "WE-212",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-01",
+   "M-03",
+   "M-04",
+   "M-07",
+   "M-08",
+   "M-24",
+   "M-28",
+   "M-34",
+   "M-P5",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Translation quality and term preference both differ by language, so approval must be per locale.",
+  "gap": "No native reviewer took part and no localized example was produced.",
+  "next": "Recruit two in-language reviewers for one short notice."
+ },
+ {
+  "label": "WE-213",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-06",
+   "M-18",
+   "M-23",
+   "M-24",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Irony fails silently, and idiom slows second-language readers.",
+  "gap": "Fixtures with multiple interpretations and literal alternatives tested on readers.",
+  "next": "Interpretation test of one ironic paragraph in two audiences."
+ },
+ {
+  "label": "WE-214",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-07",
+   "M-P5",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Five separate sign-offs are defined: accuracy, naturalness, terminology, localization and suitability.",
+  "gap": "No reviewer rubrics or source-to-target trace.",
+  "next": "Pilot the sign-offs on one translated notice."
+ },
+ {
+  "label": "WE-215",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-02",
+   "M-03",
+   "M-05",
+   "M-06",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Elaboration is nearly as effective as simplification for second-language comprehension, so difficult ideas need not be deleted.",
+  "gap": "There are no comprehension tests with intended readers.",
+  "next": "Gloss-versus-delete test on one technical page."
+ },
+ {
+  "label": "WE-216",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-01",
+   "M-08",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Existing guardrails (RP-COMM-2026-EFC6, HY-COMM-2026-F19E) are kept; suggestion tools add a new route for losing voice.",
+  "gap": "Community review and a permission procedure.",
+  "next": "Use the community-review experiment already proposed in HY-COMM-2026-F19E."
+ },
+ {
+  "label": "WE-217",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-26",
+   "M-27",
+   "M-28",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Majority preference on autism terms reversed between US and Dutch samples, and professionals differed from the people described.",
+  "gap": "Only autism terminology was examined; names and other identities were not.",
+  "next": "Add a preference field to the communication contract."
+ },
+ {
+  "label": "WE-218",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-05",
+   "M-19",
+   "M-22",
+   "M-25",
+   "M-26",
+   "M-31",
+   "M-32",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Dyslexia fonts show no reliable benefit and Easy Read is weakly tested.",
+  "gap": "Representative user testing; screen-reader, table and chart description evidence.",
+  "next": "Usability session with disabled readers on one page."
+ },
+ {
+  "label": "WE-219",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-05",
+   "M-16",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Glossing and layering are supported for learners by the elaboration result.",
+  "gap": "A tested artifact that preserves normative precision in both layers.",
+  "next": "Pair with HY-COMM-2026-CFF5 and test one specification."
+ },
+ {
+  "label": "WE-220",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-07",
+   "M-08",
+   "M-26",
+   "M-31",
+   "M-P5",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Errors must be counted per document because sentence scores hide them.",
+  "gap": "Stable fixtures, a reviewer and actual pass or fail results; no locale has been run.",
+  "next": "Build ten seeded fixtures and mark every locale unsupported until reviewed."
+ },
+ {
+  "label": "WE-276",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-29",
+   "M-30",
+   "M-33",
+   "M-P1",
+   "M-P2",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Correction evidence and a staged synthetic incident address continuity in part.",
+  "gap": "Multi-interaction fixtures with scored continuity.",
+  "next": "Extend the handbook incident into a six-turn fixture."
+ },
+ {
+  "label": "WE-278",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-09",
+   "M-10",
+   "M-11",
+   "M-12",
+   "M-13",
+   "M-14",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Immediate trust ratings can favor denial, so they cannot stand for warranted trust.",
+  "gap": "Measures separating warranted trust from popularity, and an ethical longitudinal design.",
+  "next": "Define warranted trust as agreement between trust and later-revealed facts."
+ },
+ {
+  "label": "WE-279",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-14",
+   "M-15",
+   "M-29",
+   "M-30",
+   "M-P2",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "A correction should restate the error, replace it and say how it was found.",
+  "gap": "Source-change triggers, affected-artifact mapping, ownership and version workflow.",
+  "next": "Specify the trigger and mapping steps with the governance stream."
+ },
+ {
+  "label": "WE-280",
+  "status": "deferred",
+  "artifacts": [],
+  "finding": "Not researched in this stream.",
+  "gap": "Measurement plan with confounds, privacy and stopping signals.",
+  "next": "Assign to the outcome-measurement stream."
+ },
+ {
+  "label": "WE-291",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-18",
+   "M-33",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Email writers overestimate how well tone survives.",
+  "gap": "Multi-turn fixtures and measures of repair effort.",
+  "next": "Combine with WE-276 fixtures."
+ },
+ {
+  "label": "WE-292",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-12",
+   "M-13",
+   "M-14",
+   "M-15",
+   "M-16",
+   "M-31",
+   "M-33",
+   "M-P1",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Bounded uncertainty and fuller warnings are supported elsewhere; no experiment on outage updates was found.",
+  "gap": "Time-sensitive cases with critical-error guardrails and scored results.",
+  "next": "Run the bounded-update experiment."
+ },
+ {
+  "label": "WE-293",
+  "status": "partially-investigated",
+  "artifacts": [
+   "M-09",
+   "M-10",
+   "M-11",
+   "M-12",
+   "M-13",
+   "M-17",
+   "M-34",
+   "M-P2",
+   "M-P4",
+   "research/frameworks/writing/CROSS-CULTURAL-AND-ADVANCED-GENRES-HANDBOOK.md"
+  ],
+  "finding": "Evidence on apology versus denial for integrity failures conflicts.",
+  "gap": "Reviewed variants separating acknowledgment from admission; specialist review.",
+  "next": "Produce three variants of one dispute letter and obtain review."
+ },
+ {
+  "label": "WE-294",
+  "status": "deferred",
+  "artifacts": [],
+  "finding": "Only correction and localization sign-offs were touched.",
+  "gap": "Role and status model with gates scaled to stakes.",
+  "next": "Assign to the editorial-operations stream."
+ }
 ]

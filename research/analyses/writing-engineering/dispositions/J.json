@@ -1,150 +1,150 @@
 [
-  {
-    "label": "WE-138",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
-      "J-25",
-      "J-26",
-      "J-13"
-    ],
-    "finding": "Select patterns by genre, outcome and maturity fields rather than by text similarity, because keyword excerpts scored 0.47 on relational questions where typed Markdown scored 0.99.",
-    "gap": "No retriever was built; no relevance test, measured context budget or abstention test exists.",
-    "next": "Write 20 requests with expected pattern keys, five of which have no applicable pattern, and score a field filter against whole-file loading."
-  },
-  {
-    "label": "WE-266",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
-      "J-01",
-      "J-02",
-      "J-03",
-      "J-06"
-    ],
-    "finding": "Density is a relation between a text, a reader and a decision, and both maximum compression and maximum detail have counterexamples in reader experiments.",
-    "gap": "The definition has not been used by independent raters.",
-    "next": "Have two raters apply the definition to ten passages and report agreement."
-  },
-  {
-    "label": "WE-267",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
-      "J-P3",
-      "J-01",
-      "J-17",
-      "J-18"
-    ],
-    "finding": "Spaced return to a main point helped human retention, while evidence for repeating content to models is mixed.",
-    "gap": "No controlled test separating reinforcement from filler was run, and accessibility support and rhetorical reinforcement have no direct evidence here.",
-    "next": "Run the adjacent, spaced and no-restatement comparison in J-P3."
-  },
-  {
-    "label": "WE-268",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
-      "J-P1",
-      "J-P2",
-      "J-07",
-      "J-08",
-      "J-26",
-      "J-27"
-    ],
-    "finding": "Scope and certainty are what summaries lose, so a rung may drop a claim but never its limit alone; a four-rung ladder and a traceability check demonstrate it on one fact set.",
-    "gap": "One fact set, declared by its author; the check matches words and not meaning; the ladder has no version history yet.",
-    "next": "Have a second person fill the table for a different report and compare entries."
-  },
-  {
-    "label": "WE-269",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
-      "J-02",
-      "J-P1"
-    ],
-    "finding": "Three diagnoses with corrections are given, each tied to a question the reader could not answer.",
-    "gap": "Repetitive exposition, irrelevant detail and overloaded passages lack separate fixtures, and no independent reviewer has checked the corrections.",
-    "next": "Build six fixtures, one per fault, with a second reviewer blind to the intended diagnosis."
-  },
-  {
-    "label": "WE-270",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
-      "J-01",
-      "J-12"
-    ],
-    "finding": "Published results conflict by outcome: summaries won for retaining main points, and syntheses lost for later advice.",
-    "gap": "No length experiment was run or preregistered; manuals, marketing, essays and social posts were not compared.",
-    "next": "Preregister the three-length content-parity test described at the end of the handbook."
-  },
-  {
-    "label": "WE-271",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
-      "J-13",
-      "J-19",
-      "J-21",
-      "J-23",
-      "J-24",
-      "J-25"
-    ],
-    "finding": "No study found measured people and agents on the same document, so the claim that one text serves both equally is untested; the indirect evidence points to shared content and different selection.",
-    "gap": "The comparison itself: no human arm exists in any Echelon or external study retrieved.",
-    "next": "Run the crossed experiment specified in the framework."
-  },
-  {
-    "label": "WE-272",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
-      "J-25",
-      "J-27"
-    ],
-    "finding": "A small statement layer over the knowledge store's existing record type covers claims, limits, unknowns and views without a new store.",
-    "gap": "Not reviewed by the knowledge-store owner; concepts, examples and audience-specific explanations are mapped to existing records but not modeled.",
-    "next": "Propose the statement anchors to the knowledge store through Praxis."
-  },
-  {
-    "label": "WE-273",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
-      "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
-      "J-26"
-    ],
-    "finding": "A small fixture checks two views of one record and rejects a misleading third for dropping three limits.",
-    "gap": "Covers a sentence and a paragraph only; no glossary, structured agent context or retrieval fragment was derived, and the code was run outside the repository.",
-    "next": "Commit the fixture under research/prototypes with five views and planted errors."
-  },
-  {
-    "label": "WE-274",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
-      "J-25",
-      "J-26",
-      "J-13",
-      "J-19"
-    ],
-    "finding": "Existing Echelon trials already compare whole Markdown, keyword excerpts, registries and compiled packages; delivery changed time and amended-task success, not tokens per run.",
-    "gap": "No semantic (embedding) retrieval arm, exact model versions are recorded only as tiers in the reports read, and maintenance burden is unmeasured.",
-    "next": "Add an embedding arm and a second model family to the knowledge store's trial."
-  },
-  {
-    "label": "WE-275",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
-      "J-23",
-      "J-24",
-      "J-P5"
-    ],
-    "finding": "Typed links, anchors and explicit unknowns can be checked by machine while the prose stays free; truth and direction of support cannot.",
-    "gap": "Forma, Folio and Praxis interfaces were not verified, executable examples were not tried, and no human or agent test of the pair was run.",
-    "next": "Verify the interfaces with their owners, then test one record in both forms."
-  }
+ {
+  "label": "WE-138",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
+   "J-25",
+   "J-26",
+   "J-13"
+  ],
+  "finding": "Select patterns by genre, outcome and maturity fields rather than by text similarity, because keyword excerpts scored 0.47 on relational questions where typed Markdown scored 0.99.",
+  "gap": "No relevance test, context budget or abstention rule.",
+  "next": "Write 20 requests with expected pattern keys, five of which have no applicable pattern, and score a field filter against whole-file loading."
+ },
+ {
+  "label": "WE-266",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
+   "J-01",
+   "J-02",
+   "J-03",
+   "J-06"
+  ],
+  "finding": "Density is a relation between a text, a reader and a decision, and both maximum compression and maximum detail have counterexamples in reader experiments.",
+  "gap": "The definition has not been used by independent raters.",
+  "next": "Have two raters apply the definition to ten passages and report agreement."
+ },
+ {
+  "label": "WE-267",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
+   "J-P3",
+   "J-01",
+   "J-17",
+   "J-18"
+  ],
+  "finding": "Spaced return to a main point helped human retention, while evidence for repeating content to models is mixed.",
+  "gap": "No controlled test separating reinforcement from filler was run, and accessibility support and rhetorical reinforcement have no direct evidence here.",
+  "next": "Run the adjacent, spaced and no-restatement comparison in J-P3."
+ },
+ {
+  "label": "WE-268",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
+   "J-P1",
+   "J-P2",
+   "J-07",
+   "J-08",
+   "J-26",
+   "J-27"
+  ],
+  "finding": "Scope and certainty are what summaries lose, so a rung may drop a claim but never its limit alone; a four-rung ladder and a traceability check demonstrate it on one fact set.",
+  "gap": "One fact set, declared by its author; the check matches words and not meaning; the ladder has no version history yet.",
+  "next": "Have a second person fill the table for a different report and compare entries."
+ },
+ {
+  "label": "WE-269",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
+   "J-02",
+   "J-P1"
+  ],
+  "finding": "Three diagnoses with corrections are given, each tied to a question the reader could not answer.",
+  "gap": "Repetitive exposition, irrelevant detail and overloaded passages lack separate fixtures, and no independent reviewer has checked the corrections.",
+  "next": "Build six fixtures, one per fault, with a second reviewer blind to the intended diagnosis."
+ },
+ {
+  "label": "WE-270",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
+   "J-01",
+   "J-12"
+  ],
+  "finding": "Published results conflict by outcome: summaries won for retaining main points, and syntheses lost for later advice.",
+  "gap": "No length experiment was run or preregistered; manuals, marketing, essays and social posts were not compared.",
+  "next": "Preregister the three-length content-parity test described at the end of the handbook."
+ },
+ {
+  "label": "WE-271",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
+   "J-13",
+   "J-19",
+   "J-21",
+   "J-23",
+   "J-24",
+   "J-25"
+  ],
+  "finding": "No study found measured people and agents on the same document, so the claim that one text serves both equally is untested; the indirect evidence points to shared content and different selection.",
+  "gap": "The comparison itself: no human arm exists in any Echelon or external study retrieved.",
+  "next": "Run the crossed experiment specified in the framework."
+ },
+ {
+  "label": "WE-272",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
+   "J-25",
+   "J-27"
+  ],
+  "finding": "A small statement layer over the knowledge store's existing record type covers claims, limits, unknowns and views without a new store.",
+  "gap": "Not reviewed by the knowledge-store owner; concepts, examples and audience-specific explanations are mapped to existing records but not modeled.",
+  "next": "Propose the statement anchors to the knowledge store through Praxis."
+ },
+ {
+  "label": "WE-273",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/INFORMATION-DENSITY-HANDBOOK.md",
+   "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
+   "J-26"
+  ],
+  "finding": "A small fixture checks two views of one record and rejects a misleading third for dropping three limits.",
+  "gap": "Covers a sentence and a paragraph only; no glossary, structured agent context or retrieval fragment was derived, and the code was run outside the repository.",
+  "next": "Commit the fixture under research/prototypes with five views and planted errors."
+ },
+ {
+  "label": "WE-274",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
+   "J-25",
+   "J-26",
+   "J-13",
+   "J-19"
+  ],
+  "finding": "Existing Echelon trials already compare whole Markdown, keyword excerpts, registries and compiled packages; delivery changed time and amended-task success, not tokens per run.",
+  "gap": "No semantic (embedding) retrieval arm, exact model versions are recorded only as tiers in the reports read, and maintenance burden is unmeasured.",
+  "next": "Add an embedding arm and a second model family to the knowledge store's trial."
+ },
+ {
+  "label": "WE-275",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-AND-AGENT-KNOWLEDGE-REPRESENTATION.md",
+   "J-23",
+   "J-24",
+   "J-P5"
+  ],
+  "finding": "Typed links, anchors and explicit unknowns can be checked by machine while the prose stays free; truth and direction of support cannot.",
+  "gap": "Forma, Folio and Praxis interfaces were not verified, executable examples were not tried, and no human or agent test of the pair was run.",
+  "next": "Verify the interfaces with their owners, then test one record in both forms."
+ }
 ]

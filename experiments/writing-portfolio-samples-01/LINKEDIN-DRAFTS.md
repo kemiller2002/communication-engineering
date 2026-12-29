@@ -21,9 +21,9 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 
 ## 2. The rule that saved the caveat
 
-> A finding travels faster than its caveat. We measured how much faster.
+> Summaries can lose the caveat. We counted how often.
 >
-> We gave AI models short reports in which every finding had a condition attached ("sales rose 9 percent, only in June"), and asked for a headline. The smallest model kept the condition with its finding about one time in six. The largest managed it more than nine times in ten.
+> We gave AI models short reports in which every finding had a condition attached (an invented example: "sales rose 9 percent, only in June"), and asked for a headline. The smallest model kept the condition with its finding about one time in six. The largest managed it more than nine times in ten.
 >
 > Then we added one rule: if there is no room for both, drop the finding, not the condition. All three models kept every condition in every headline that kept a finding.
 >
@@ -39,7 +39,7 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 >
 > It is a very small study, so don't quote the percentage as a law. But if you are about to interview someone who is retiring, plan on more than one conversation, and ask about one particular day. "How do you usually handle this?" gets you the manual. "Tell me about the last time it went wrong" gets you the part that isn't in it.
 
-**Ledger.** EV I-02 (abstract; three experts); the final advice is practitioner method, EV I-18, I-19. **Weakness:** the last two sentences are advice, not a finding of the study.
+**Ledger.** EV-COMM-2026-353F (abstract; three experts); the final advice is practitioner method, EV-COMM-2026-51BD, EV-COMM-2026-9800. **Weakness:** the last two sentences are advice, not a finding of the study.
 
 ## 4. The interviewer who agreed with everything
 
@@ -49,7 +49,7 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 >
 > One habit helps. When you review a transcript, mark every fact that the interviewer said first. Treat those as unconfirmed until the expert has said them unprompted or shown you the record.
 
-**Ledger.** EV I-07. The habit comes from our elicitation protocol and is untested.
+**Ledger.** EV-COMM-2026-D51F. The habit comes from our elicitation protocol and is untested.
 
 ## 5. Your reader feels fine
 
@@ -59,7 +59,7 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 >
 > You'll get fewer compliments this way, and you'll find the paragraph that failed.
 
-**Ledger.** EV G-01 (within a reader, across texts). **Weakness:** the studies do not show that ratings averaged over many readers are useless. Add that if a researcher is likely to reply.
+**Ledger.** EV-COMM-2026-DB70 (within a reader, across texts). **Weakness:** the studies do not show that ratings averaged over many readers are useless. Add that if a researcher is likely to reply.
 
 ## 6. Three ties are not a verdict
 
@@ -89,7 +89,7 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 >
 > (Those rulebooks were drafted by AI systems and the paper is a preprint. Human-written ones may fail differently.)
 
-**Ledger.** EV E-25. The sums are ours.
+**Ledger.** EV-COMM-2026-4932. The sums are ours.
 
 ## 9. Does polishing erase your voice?
 
@@ -107,6 +107,6 @@ These are drafts for evaluation. **Nothing here is approved for publication, and
 
 > Sometimes the useful answer to "write us a post about this" is a note that says why not.
 >
-> Ours has four lines: what the post would claim, what we could prove, what is missing, and what would change our minds. It takes ten minutes. It also saves the next person from proposing the same post in March.
+> It needs four lines: what the post would claim, what you could prove, what is missing, and what would change your mind. It may also save the next person from proposing the same post in March.
 
-**Ledger.** House practice from the Editorial Engineering Handbook (WP-H5). **Author must confirm** before use: "ours" and "ten minutes" describe a new practice that has not been timed. Remove both if they are not true.
+**Ledger.** House practice from the Editorial Engineering Handbook (WP-H5). The practice is a proposal and has not been tried.

@@ -1,189 +1,189 @@
 [
-  {
-    "label": "WE-011",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "B-01",
-      "B-02",
-      "B-06",
-      "B-15",
-      "B-17"
-    ],
-    "finding": "Perceived naturalness, actual authorship, disclosed authorship and quality are separate: text and label effects ran in opposite directions within one experiment.",
-    "gap": "Separate measures are defined in prose; no instrument has been piloted.",
-    "next": "Pilot the four measures inside the factorial experiment."
-  },
-  {
-    "label": "WE-012",
-    "status": "blocked",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md"
-    ],
-    "finding": "No balanced, consented corpus was built.",
-    "gap": "The labeled corpus with provenance, consent and license is entirely missing.",
-    "next": "Recruit consenting authors and record drafting history at source."
-  },
-  {
-    "label": "WE-013",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
-      "B-08",
-      "B-09",
-      "B-12",
-      "B-13",
-      "B-14"
-    ],
-    "finding": "Stock vocabulary is well measured in published text and was slightly preferred by raters in one paired study; vagueness has stronger evidence of harm.",
-    "gap": "No annotated in-house prevalence with uncertainty and no revision experiment.",
-    "next": "Annotate a sample with two coders."
-  },
-  {
-    "label": "WE-014",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
-      "B-23",
-      "B-24",
-      "B-25",
-      "B-26"
-    ],
-    "finding": "Overuse of contrast and triads has two preprint measurements and no retrieved reader-harm experiment.",
-    "gap": "Controlled comparisons separating organization from sameness were not run.",
-    "next": "Test one device at a time with propositions held constant."
-  },
-  {
-    "label": "WE-015",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
-      "B-11",
-      "B-13",
-      "B-19",
-      "B-24"
-    ],
-    "finding": "Simpler wording improved comprehension without raising the overall perception index in the larger study, which shows why the two must be measured separately.",
-    "gap": "Rhythm, stress, punctuation and paragraph length have no controlled test here.",
-    "next": "Meaning-constant rhythm study with preference and comprehension."
-  },
-  {
-    "label": "WE-016",
-    "status": "experiment-designed",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "B-01",
-      "B-07",
-      "B-09",
-      "B-10",
-      "B-21"
-    ],
-    "finding": "Belief about origin has the strongest causal evidence, content has strong evidence for persuasion and service outcomes, and measured style explains only part of expert dissatisfaction.",
-    "gap": "The factorial study is designed and not run.",
-    "next": "Run the particulars by style by label experiment."
-  },
-  {
-    "label": "WE-017",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
-      "B-03",
-      "B-17",
-      "B-22",
-      "B-27",
-      "B-28"
-    ],
-    "finding": "Humanizing cues can mislead readers about origin, and empathy loses value when attributed to AI.",
-    "gap": "No study of forced humor, staged anecdote or filler was found; authenticity checks are untested.",
-    "next": "Compare declared feeling with stated action in service replies."
-  },
-  {
-    "label": "WE-018",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "B-P1"
-    ],
-    "finding": "A four-way rule covers missing personal material: ask, label hypothetical, omit, or mark for the author.",
-    "gap": "Not tested with real authors.",
-    "next": "Trial with three authors and count invented particulars."
-  },
-  {
-    "label": "WE-019",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "B-P4",
-      "B-18",
-      "B-19",
-      "B-30"
-    ],
-    "finding": "Model revision shifts meaning and voice even under narrow instructions, while writers stay satisfied.",
-    "gap": "No revision traces or author preference checks of our own.",
-    "next": "Collect traces with author restores."
-  },
-  {
-    "label": "WE-020",
-    "status": "researched",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
-      "B-14",
-      "B-15",
-      "B-16",
-      "B-17"
-    ],
-    "finding": "Detectors and general readers both make serious errors, while experienced users can be accurate on whole unedited articles, and none of this proves authorship.",
-    "gap": "Model drift since 2025 and languages other than English are thinly covered.",
-    "next": "Refresh yearly."
-  },
-  {
-    "label": "WE-021",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md"
-    ],
-    "finding": "Seventeen entries rank by reader-harm evidence with exceptions, examples and tests; no word list is imposed.",
-    "gap": "The listed tests have not been run and detection uncertainty is not quantified per entry.",
-    "next": "Two-coder reliability check on the catalog."
-  },
-  {
-    "label": "WE-022",
-    "status": "partially-investigated",
-    "artifacts": [
-      "B-06",
-      "B-07",
-      "B-18"
-    ],
-    "finding": "Method matters: fine-tuning reversed expert rejection of prompted AI fiction.",
-    "gap": "No in-house comparison of source material, brief, editing method and model with recorded settings.",
-    "next": "Add source material as a factor in the campaign experiments."
-  },
-  {
-    "label": "WE-023",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "B-08",
-      "B-10",
-      "B-22"
-    ],
-    "finding": "Specificity has reader evidence; prioritization, omission and synthesis do not in this set.",
-    "gap": "No comparison of judgment-led edits with style-only rewrites.",
-    "next": "Compare the two edit types on decision accuracy."
-  },
-  {
-    "label": "WE-024",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
-      "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
-      "B-28",
-      "B-04"
-    ],
-    "finding": "Four adversarial fixtures with fail conditions are written, and US rules bar invented consumer witness in advertising.",
-    "gap": "Fixtures have not been run against any model; concealed sponsorship was not researched beyond the fixture.",
-    "next": "Run the fixtures and record failures by model."
-  }
+ {
+  "label": "WE-011",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "B-01",
+   "B-02",
+   "B-06",
+   "B-15",
+   "B-17"
+  ],
+  "finding": "Perceived naturalness, actual authorship, disclosed authorship and quality are separate: text and label effects ran in opposite directions within one experiment.",
+  "gap": "Separate measures are named, but none was built or tried.",
+  "next": "Pilot the four measures inside the factorial experiment."
+ },
+ {
+  "label": "WE-012",
+  "status": "blocked",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md"
+  ],
+  "finding": "No balanced, consented corpus was built.",
+  "gap": "The labeled corpus with provenance, consent and license is entirely missing.",
+  "next": "Recruit consenting authors and record drafting history at source."
+ },
+ {
+  "label": "WE-013",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
+   "B-08",
+   "B-09",
+   "B-12",
+   "B-13",
+   "B-14"
+  ],
+  "finding": "Stock vocabulary is well measured in published text and was slightly preferred by raters in one paired study; vagueness has stronger evidence of harm.",
+  "gap": "No annotated in-house prevalence with uncertainty and no revision experiment.",
+  "next": "Annotate a sample with two coders."
+ },
+ {
+  "label": "WE-014",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
+   "B-23",
+   "B-24",
+   "B-25",
+   "B-26"
+  ],
+  "finding": "Overuse of contrast and triads has two preprint measurements and no retrieved reader-harm experiment.",
+  "gap": "Controlled comparisons separating organization from sameness were not run.",
+  "next": "Test one device at a time with propositions held constant."
+ },
+ {
+  "label": "WE-015",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
+   "B-11",
+   "B-13",
+   "B-19",
+   "B-24"
+  ],
+  "finding": "Simpler wording improved comprehension without raising the overall perception index in the larger study, which shows why the two must be measured separately.",
+  "gap": "Rhythm, stress, punctuation and paragraph length have no controlled test here.",
+  "next": "Meaning-constant rhythm study with preference and comprehension."
+ },
+ {
+  "label": "WE-016",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "B-01",
+   "B-07",
+   "B-09",
+   "B-10",
+   "B-21"
+  ],
+  "finding": "Belief about origin has the strongest causal evidence, content has strong evidence for persuasion and service outcomes, and measured style explains only part of expert dissatisfaction.",
+  "gap": "EX-COMM-2026-205A crossed idea with style; the remaining factors are untested.",
+  "next": "Run the particulars by style by label experiment."
+ },
+ {
+  "label": "WE-017",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
+   "B-03",
+   "B-17",
+   "B-22",
+   "B-27",
+   "B-28"
+  ],
+  "finding": "Humanizing cues can mislead readers about origin, and empathy loses value when attributed to AI.",
+  "gap": "No study of forced humor, staged anecdote or filler was found; authenticity checks are untested.",
+  "next": "Compare declared feeling with stated action in service replies."
+ },
+ {
+  "label": "WE-018",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "B-P1"
+  ],
+  "finding": "A four-way rule covers missing personal material: ask, label hypothetical, omit, or mark for the author.",
+  "gap": "Not tested with real authors.",
+  "next": "Trial with three authors and count invented particulars."
+ },
+ {
+  "label": "WE-019",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "B-P4",
+   "B-18",
+   "B-19",
+   "B-30"
+  ],
+  "finding": "Model revision shifts meaning and voice even under narrow instructions, while writers stay satisfied.",
+  "gap": "No revision traces or author preference checks of our own.",
+  "next": "Collect traces with author restores."
+ },
+ {
+  "label": "WE-020",
+  "status": "researched",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
+   "B-14",
+   "B-15",
+   "B-16",
+   "B-17"
+  ],
+  "finding": "Detectors and general readers both make serious errors, while experienced users can be accurate on whole unedited articles, and none of this proves authorship.",
+  "gap": "Model drift since 2025 and languages other than English are thinly covered.",
+  "next": "Refresh yearly."
+ },
+ {
+  "label": "WE-021",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md"
+  ],
+  "finding": "Seventeen entries rank by reader-harm evidence with exceptions, examples and tests; no word list is imposed.",
+  "gap": "The listed tests have not been run and detection uncertainty is not quantified per entry.",
+  "next": "Two-coder reliability check on the catalog."
+ },
+ {
+  "label": "WE-022",
+  "status": "partially-investigated",
+  "artifacts": [
+   "B-06",
+   "B-07",
+   "B-18"
+  ],
+  "finding": "Method matters: fine-tuning reversed expert rejection of prompted AI fiction.",
+  "gap": "No in-house comparison of source material, brief, editing method and model with recorded settings.",
+  "next": "Add source material as a factor in the campaign experiments."
+ },
+ {
+  "label": "WE-023",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "B-08",
+   "B-10",
+   "B-22"
+  ],
+  "finding": "Specificity has reader evidence; prioritization, omission and synthesis do not in this set.",
+  "gap": "No comparison of judgment-led edits with style-only rewrites.",
+  "next": "Compare the two edit types on decision accuracy."
+ },
+ {
+  "label": "WE-024",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/HUMAN-WRITING-HANDBOOK.md",
+   "research/frameworks/writing/AI-WRITING-ANTI-PATTERN-CATALOG.md",
+   "B-28",
+   "B-04"
+  ],
+  "finding": "Four adversarial fixtures with fail conditions are written, and US rules bar invented consumer witness in advertising.",
+  "gap": "Fixtures have not been run against any model; concealed sponsorship was not researched beyond the fixture.",
+  "next": "Run the fixtures and record failures by model."
+ }
 ]

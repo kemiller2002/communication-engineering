@@ -18,6 +18,18 @@ tags: [writing-engineering, evaluation, handbooks]
 keywords: [original thought, eloquence, editing, voice, limits, model judges]
 created: 2026-12-29
 updated: 2026-12-29
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T07:09:01.624Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Research State Snapshot
@@ -28,7 +40,7 @@ updated: 2026-12-29
 - **Lowest-confidence areas:** every effect on human readers
 - **Largest remaining unknown:** whether readers understand, trust or act better
 - **Active research streams:** reader study design; Aevor rule questions; elicitation
-- **Recently invalidated ideas:** that a found point improves articles; that polishing dissolves statistical voice; that a supplied point helps most
+- **Recently invalidated ideas:** that a found point improves articles; that a supplied point helps most. Not supported, by a weak test: that polishing dissolves statistical voice
 - **Priority changes:** people before more models
 
 # Executive Summary
@@ -65,13 +77,13 @@ What the fields contribute, and where they conflict:
 
 1. Conditions attached to a finding survive compression to one sentence 99 percent of the time with one explicit rule, against about 70 without it (EX-COMM-2026-2A09).
 2. A second pass improves a model's own draft (78 percent), and a plain "Improve the draft below" beats our editing guide 64 to 36 (EX-COMM-2026-1C52).
-3. A 500-word guide beat a 4,900-word one (EX-COMM-2026-E267).
-4. An AI-written stand-in for an author's point and voice made drafts worse (EX-COMM-2026-E267).
+3. A 500-word drafting guide beat a 4,900-word analysis guide (EX-COMM-2026-E267). Length is only one of the differences.
+4. An AI-written stand-in for an author's point and voice did not help and may have hurt (EX-COMM-2026-E267). It is no test of a real author.
 5. Asking models what readers clicked works better than asking what is well written (EX-COMM-2026-93A4).
 
 # Evidence Registry
 
-347 records `EV-COMM-2026-*` created on 2026-12-29. An automated check matched the title of 316 of 359 readings, and the remaining 43 were reachable, blocked to automated requests or checked by hand; one was not confirmed (`experiments/writing-citation-check/verdicts.json`). 205 readings rest on abstracts.
+347 records `EV-COMM-2026-*` created on 2026-12-29. An automated check matched the title of 316 of 359 readings, 28 more pages were reachable without a title match, 14 requests failed (four of those pages were later read by hand) and one title differs (`experiments/writing-citation-check/verdicts.json`). 205 readings rest on abstracts.
 
 # Hypothesis Registry
 
@@ -95,7 +107,7 @@ The reader study: do people retell the finding and its limit? It needs the owner
 
 # Research Backlog
 
-Sixteen ranked questions, four of which need people.
+Seventeen ranked questions, four of which need people.
 
 # Suggested Specialized Research Agents
 
@@ -159,7 +171,7 @@ JR-COMM-2026-1E85.
 
 # Appendix
 
-[Traceability matrix](../analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md), [adversarial review](../analyses/writing-engineering/ADVERSARIAL-REVIEW.md), [sample portfolio](../analyses/writing-engineering/samples/SAMPLE-PORTFOLIO.md).
+[Traceability matrix](../analyses/writing-engineering/REQUIREMENTS-TRACEABILITY-MATRIX.md), [adversarial review](../analyses/writing-engineering/ADVERSARIAL-REVIEW.md), [sample portfolio](../../experiments/writing-portfolio-samples-01/SAMPLE-PORTFOLIO.md).
 
 # Completion Checklist
 

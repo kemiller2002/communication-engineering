@@ -17,13 +17,14 @@ provenance:
     EXE-20261229T061909956Z-866423a9:
       operations: [created]
       at: 2026-12-29T06:51:49.257Z
+      last: 2026-12-29T07:11:21.713Z
       actor:
         kind: agent
         id: anthropic/claude-code
         provider: anthropic
         model: unknown
         runtime: claude-code
-derived_from: [INPUT-62c9cc73844870d6]
+derived_from: [INPUT-62c9cc73844870d6, INPUT-a0ffdb4f58c05ce9, INPUT-85aa7ee186343e0a]
 ---
 
 # Decision Record

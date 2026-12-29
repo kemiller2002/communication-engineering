@@ -1,10 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "S30RRcIC7rw=",
+  "dgSpecHash": "jebG4Sd4tEg=",
   "success": true,
-  "projectFilePath": "/tmp/claude-0/-home-user-praxis/7bcb3038-90cc-534e-8e5b-9be62aa1de8c/scratchpad/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/src/CommunicationPreflight.fsproj",
+  "projectFilePath": "/home/user/communication-engineering/research/prototypes/communication-preflight-fsharp-v0.1/src/CommunicationPreflight.fsproj",
   "expectedPackageFiles": [
-    "/root/.nuget/packages/fsharp.core/10.0.112/fsharp.core.10.0.112.nupkg.sha512"
+    "/root/.nuget/packages/fsharp.core/10.1.405/fsharp.core.10.1.405.nupkg.sha512",
+    "/root/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "/root/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
   ],
   "logs": []
 }

@@ -23,9 +23,11 @@ Two models wrote twelve pieces, twice each, under seven conditions. All conditio
 | One to three patterns the agent chose | 59% | 57% | Inconclusive |
 | A paragraph asking for quality | 57% | 50% | Inconclusive |
 | The repository's current 4,900-word guidance | 57% | 48% | Inconclusive |
-| A supplied point and voice note | 39% | 42% | Harm |
+| A supplied point and voice note | 39% | 42% | Harm by our rule, on weak grounds |
 
-The new instructions beat the older, longer guidance directly, 62 percent to 38 (corrected p = .023), at less than half the cost.
+The supplied note did not help and may have hurt. The preference is not significant after correction (p = .18), and the harm verdict came from fact flags, at least six of which punished the draft for repeating the author's own note. An AI also wrote that note, so the result says little about real authors.
+
+The new instructions beat the older, longer guidance directly, 62 percent to 38 (corrected p = .023), at less than half the cost. The two differ in purpose as well as length: the older files were written for analysis, not drafting.
 
 The ordinary request was hard to beat because it was not really ordinary. It already contained a named reader, checked facts, stated limits and a list of claims to avoid. A person who types one line into a chat window has none of that. **So this experiment holds constant the part of our method that may matter most.** The earlier trials in this repository point the same way: guidance made no measurable difference when the facts were supplied, and helped the agent notice gaps when they were not. That help was partly circular, since the guided side was shown a checklist containing seven of the eight things it was scored on finding.
 
@@ -49,17 +51,17 @@ Neither won. We crossed two ways of finding a point with two ways of finishing a
 
 ## Our best effort against ordinary drafts
 
-An agent that had read everything in this campaign wrote twelve finished samples with care. They won 51 percent. The worst loss was the game rules, at 8 percent. See the [sample portfolio](../../analyses/writing-engineering/samples/SAMPLE-PORTFOLIO.md). (EX-COMM-2026-0F93)
+An agent that had read everything in this campaign wrote twelve finished samples with care. They won 51 percent. The worst loss was the game rules, at 8 percent. See the [sample portfolio](../../../experiments/writing-portfolio-samples-01/SAMPLE-PORTFOLIO.md). (EX-COMM-2026-0F93)
 
 ## Keeping limits in short formats
 
-This is the clearest practical result. When models had to shorten a finding to one sentence or a headline, its condition survived about 70 percent of the time. One added rule, drop the finding before its condition, raised that to 99 percent (a gain of 29 points, p = .008). With more room the rule changed nothing, because conditions survived 97 to 100 percent of the time anyway. (EX-COMM-2026-2A09, EX-COMM-2026-D032)
+This is the clearest practical result. When models had to shorten a finding to one sentence or a headline, its condition survived about 70 percent of the time. One added rule, drop the finding before its condition, raised that to 99 percent (a gain of 29 points, p = .008). Most of the gain came from the smallest model, which rose from 32 percent. The largest rose from 92 to 100. With more room the rule changed nothing, because conditions survived 97 to 100 percent of the time anyway. (EX-COMM-2026-2A09, EX-COMM-2026-D032)
 
 The test counted whether the condition was present. It did not test whether anyone noticed it.
 
 ## Does repeated polishing erase an author?
 
-Less than we predicted. After three rounds of AI polishing, a statistical method still matched passages to their authors almost as well as before (47 and 44 percent against 50, where chance is about 8). But 27 to 32 percent of the three-word sequences had been replaced, and sentence lengths had become more even. A narrow instruction, change only errors or obstacles, kept 99.7 percent of the wording. The authors were public-domain essayists and memoirists, so this says nothing about whether living authors would feel misrepresented. (EX-COMM-2026-8EF7)
+We could not show that it does, and the test was weak. After three rounds of AI polishing, a statistical method still matched passages to their authors about as often as before (47 and 44 percent against 50, where chance is about 8). The intervals are wide, so a moderate loss could have gone unseen. But 27 to 32 percent of the three-word sequences had been replaced, and sentence lengths had become more even. A narrow instruction, change only errors or obstacles, kept 99.7 percent of the wording. The authors were public-domain essayists and memoirists, so this says nothing about whether living authors would feel misrepresented. (EX-COMM-2026-8EF7)
 
 ## Can the judges be trusted?
 
@@ -71,10 +73,10 @@ One judge should not have passed. In the seven-way comparison, the smallest mode
 
 | We predicted | What happened |
 |---|---|
-| A supplied point would help most | It hurt |
+| A supplied point would help most | It did not help, and may have hurt |
 | A separate edit would help little | It helped most, and our guide was the weaker way to do it |
 | A found point would beat a styled article | A draw |
-| Polishing would erase an author's statistical voice | It mostly survived |
+| Polishing would erase an author's statistical voice | We could not show that it does |
 | Models would drop limits when summarizing | They kept them, except in the shortest formats |
 
 ## Limits that apply to all of it

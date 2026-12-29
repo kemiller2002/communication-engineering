@@ -19,9 +19,9 @@ The conclusion we draw is to write pieces that a respected person in the field w
 
 ## Confidence, limits and being wrong
 
-Writers fear that admitting limits will cost authority. For uncertainty stated as a number, the measured cost is small or absent {{F-16}} {{F-17}}. Confidence does help a source until an error comes to light, and then the confident source loses more {{F-18}}. Caution therefore pays among people who check, and may not pay in front of an audience that never does.
+Writers fear that admitting limits will cost authority. For uncertainty stated as a number, the measured cost is small or absent.[^1][^2] Confidence does help a source until an error comes to light, and then the confident source loses more.[^3] Caution therefore pays among people who check, and may not pay in front of an audience that never does.
 
-Two studies of correction appear to conflict. Scientists who admitted an error after a failed replication were trusted more {{F-19}}. A news outlet that retracted a story was trusted slightly less {{F-20}}. The first set admission against refusal or silence once the failure was public. The second set retraction against readers who never learned of any problem. Together they suggest that being wrong costs a little, and hiding it after others know costs more. Correct your own errors first, in the original place, naming what changed. *Maturity: human-causal for scientists and news outlets; conjecture for consultants and founders.*
+Two studies of correction appear to conflict. Scientists who admitted an error after a failed replication were trusted more.[^4] A news outlet that retracted a story was trusted slightly less.[^5] The first set admission against refusal or silence once the failure was public. The second set retraction against readers who never learned of any problem. Together they suggest that being wrong costs a little, and hiding it after others know costs more. Correct your own errors first, in the original place, naming what changed. *Maturity: human-causal for scientists and news outlets; conjecture for consultants and founders.*
 
 ## Know the reader by the check they can run
 
@@ -42,7 +42,7 @@ Pick the one whose decision could change.
 
 The usual method is to write the article, summarize it for LinkedIn and cut the summary down for X. Limits disappear along the way without anyone deciding to remove them. Write every version from the same ledger instead. *Maturity: conjecture; a test is specified in pattern F-P5.*
 
-A ledger row holds the claim, the population, the number, the limit that must travel, the inference that must not be drawn, the source and what you actually read of it. For a finding used in our own playbooks {{F-04}}:
+A ledger row holds the claim, the population, the number, the limit that must travel, the inference that must not be drawn, the source and what you actually read of it. For a finding used in our own playbooks:[^6]
 
 - **Claim:** within the same author, LinkedIn posts twice as long drew 24% more reactions and comments.
 - **Population:** 559,149 public posts of 50 words or more, June 2025 to February 2026.
@@ -80,11 +80,11 @@ An example: "Our checkpoint rule reduces lost work" is refused under reason 2. I
 
 ## Pre-publication check
 
-The writer does not run this check alone, since people misjudge how their own self-promotion lands {{F-22}}.
+The writer does not run this check alone, since people misjudge how their own self-promotion lands.[^7]
 
 1. **Approval.** A named person approved this exact text for this account. Approval of a draft does not cover later edits. An agent never publishes, schedules or replies without separate authorization.
 2. **Voice.** The named author confirms every "I" sentence as true.
-3. **Disclosure.** Any employment, ownership, payment or gift connected to a recommended product is stated in the opening lines. US guidance gives a profile-page note, or one hidden behind "more," as examples of inadequate disclosure {{F-23}}. Add the platform label for any exchange of value {{F-07}}. Other countries differ; this is not legal advice.
+3. **Disclosure.** Any employment, ownership, payment or gift connected to a recommended product is stated in the opening lines. US guidance gives a profile-page note, or one hidden behind "more," as examples of inadequate disclosure.[^8] Add the platform label for any exchange of value.[^9] Other countries differ; this is not legal advice.
 4. **Quotations.** Each is compared with the original, with cuts marked and context kept. People mentioned are named correctly.
 5. **Claims.** Every number matches its ledger row, and the limit is in the same post.
 6. **Sensitive material.** No client, colleague, security or unreleased information, including in images and metadata.
@@ -109,3 +109,15 @@ Do not expect one account's engagement to reveal which wording is better. Assume
 ## The weakest claim here
 
 The weakest claim is that publishing results against your own interest makes readers trust your later favorable claims. It suits a company with a negative benchmark to report, which is a reason for suspicion. The test: give technical buyers the same favorable claim from the same author, preceded by an earlier null report, a favorable report or nothing. Measure how much they rely on the claim and whether that reliance matches its evidence. If the null report changes nothing, publish such results because readers need them, and stop calling it a strategy.
+
+## Sources
+
+[^1]: Anne Marthe van der Bles; Sander van der Linden; Alexandra L. J. Freeman; David J. Spiegelhalter, "The effects of communicating uncertainty on public trust in facts and numbers" (2020). Abstract only. [EV-COMM-2026-3AA8](../../evidence/EV-COMM-2026-3AA8--stating-uncertainty-cost-little-trust-and-less-when-it-was.md)
+[^2]: Abel Gustafson; Ronald E. Rice, "A review of the effects of uncertainty in public science communication" (2020). Abstract only. [EV-COMM-2026-4106](../../evidence/EV-COMM-2026-4106--the-kind-of-uncertainty-decides-the-cost-error-ranges-did.md)
+[^3]: Elizabeth R. Tenney; Robert J. MacCoun; Barbara A. Spellman; Reid Hastie, "Calibration Trumps Confidence as a Basis for Witness Credibility" (2007). Abstract only. [EV-COMM-2026-F21D](../../evidence/EV-COMM-2026-F21D--when-an-error-came-out-the-confident-source-lost-more.md)
+[^4]: Nicholas Daniel Evans; Adam K. Fetterman, "Shedding light on public perceptions of scientists who engage in wrongness admission amidst a failed replication" (2025). Abstract only. [EV-COMM-2026-2822](../../evidence/EV-COMM-2026-2822--scientists-who-admitted-being-wrong-after-a-failed.md)
+[^5]: Joshua Freitag; Madeline Gochee; Mitchell Ransden; Brendan Nyhan; Kristy Roschke, "The Corrections Dilemma: Media Retractions Increase Belief Accuracy But Decrease Trust" (2023). [EV-COMM-2026-6201](../../evidence/EV-COMM-2026-6201--a-news-outlet-s-retraction-fixed-beliefs-strongly-and-cost.md)
+[^6]: Changyang Wu; Lynnette Hui Xian Ng; Meryl Ye; Yutong Zhang; James K. He; Felix Wallis; Steve Rathje, "AI writing on social media is associated with greater engagement and productivity (extends EV-PME-L-2026-0023, which was read as abstract only)" (2026). [EV-COMM-2026-6BFD](../../evidence/EV-COMM-2026-6BFD--on-linkedin-length-and-requests-for-comments-go-with.md)
+[^7]: Irene Scopelliti; George Loewenstein; Joachim Vosgerau, "You Call It 'Self-Exuberance'; I Call It 'Bragging': Miscalibrated Predictions of Emotional Responses to Self-Promotion" (2015). Abstract only. [EV-COMM-2026-E143](../../evidence/EV-COMM-2026-E143--self-promoters-overestimate-how-pleased-readers-will-be-and.md)
+[^8]: US Federal Trade Commission, "16 CFR Part 255, Guides Concerning Use of Endorsements and Testimonials in Advertising" (2026). [EV-COMM-2026-E754](../../evidence/EV-COMM-2026-E754--us-rules-an-employee-praising-the-employer-s-product-must.md)
+[^9]: LinkedIn Help, "Post and share content on LinkedIn; Differences between posting updates and publishing articles; Label post as brand partnership" (2026). [EV-COMM-2026-742B](../../evidence/EV-COMM-2026-742B--linkedin-posts-are-limited-to-3-000-characters-and-articles.md)

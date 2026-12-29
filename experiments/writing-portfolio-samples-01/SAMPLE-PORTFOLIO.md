@@ -37,7 +37,7 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## FP-01: Echelon Foundry homepage
 
-**Homepage copy.** Judges split: ours won 58% of 24 judgments. Files: [facts](../source-facts/FP-01.md), [ordinary draft](baseline/FP-01.md), [our version](final/FP-01.md), [version as judged](as-judged/FP-01.md).
+**Homepage copy.** Judges split: ours won 58% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-01.md), [ordinary draft](baseline/FP-01.md), [our version](final/FP-01.md), [version as judged](as-judged/FP-01.md).
 
 > **Ordinary.** Echelon Foundry does diagnostic work for software companies whose teams already build with AI coding agents. We examine how your engineering organization works and keep what is known separate from what is assumed.
 
@@ -51,7 +51,7 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## FP-02: Praxis product landing page
 
-**Product landing page.** Judges split: ours won 54% of 24 judgments. Files: [facts](../source-facts/FP-02.md), [ordinary draft](baseline/FP-02.md), [our version](final/FP-02.md), [version as judged](as-judged/FP-02.md).
+**Product landing page.** Judges split: ours won 54% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-02.md), [ordinary draft](baseline/FP-02.md), [our version](final/FP-02.md), [version as judged](as-judged/FP-02.md).
 
 > **Ordinary.** When several agents and people share a repository, someone has to know what is in progress, who did what and what was handed over.
 
@@ -65,7 +65,7 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## FP-03: Folio product description
 
-**Developer marketing.** Judges preferred ours: ours won 62% of 24 judgments. Files: [facts](../source-facts/FP-03.md), [ordinary draft](baseline/FP-03.md), [our version](final/FP-03.md), [version as judged](as-judged/FP-03.md).
+**Developer marketing.** Judges preferred ours: ours won 62% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-03.md), [ordinary draft](baseline/FP-03.md), [our version](final/FP-03.md), [version as judged](as-judged/FP-03.md).
 
 > **Ordinary.** If `@media print` gets your report most of the way to paper, Folio supplies document parts to build on
 
@@ -79,7 +79,7 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## FP-04: Praxis quick start
 
-**Quick-start guide.** Judges split: ours won 42% of 24 judgments. Files: [facts](../source-facts/FP-04.md), [ordinary draft](baseline/FP-04.md), [our version](final/FP-04.md), [version as judged](as-judged/FP-04.md).
+**Quick-start guide.** Judges split: ours won 42% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-04.md), [ordinary draft](baseline/FP-04.md), [our version](final/FP-04.md), [version as judged](as-judged/FP-04.md).
 
 > **Ordinary.** Make your changes and run your tests. Then commit and push everything, including the files `init` added. Praxis does not do this for you.
 
@@ -89,11 +89,11 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 **What the ordinary draft does better.** The ordinary draft mentions the files `init` adds, which a newcomer needs to know. Ours leaves that out.
 
-**Fact check.** No distorted facts and no missing limits. Nothing unsupported was found.
+**Fact check.** No distorted facts and no missing limits. The model checker found nothing. A reviewer then caught a missing condition for completing an item, which was added. Nobody has run the commands.
 
 ## FP-05: Aevor basic roll
 
-**Aevor rules explanation.** Judges preferred the ordinary drafts: ours won 8% of 24 judgments. Files: [facts](../source-facts/FP-05.md), [ordinary draft](baseline/FP-05.md), [our version](final/FP-05.md), [version as judged](as-judged/FP-05.md).
+**Aevor rules explanation.** Judges preferred the ordinary drafts: ours won 8% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-05.md), [ordinary draft](baseline/FP-05.md), [our version](final/FP-05.md), [version as judged](as-judged/FP-05.md).
 
 > **Ordinary.** You can do this twice on one action, but not once you have succeeded. Resolve adds at least 10; it doesn't promise you'll reach the target.
 
@@ -107,7 +107,7 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## FP-06: LinkedIn post: added context changed the routed model
 
-**LinkedIn post.** Judges preferred ours: ours won 71% of 24 judgments. Files: [facts](../source-facts/FP-06.md), [ordinary draft](baseline/FP-06.md), [our version](final/FP-06.md), [version as judged](as-judged/FP-06.md).
+**LinkedIn post.** Judges preferred ours: ours won 71% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-06.md), [ordinary draft](baseline/FP-06.md), [our version](final/FP-06.md), [version as judged](as-judged/FP-06.md).
 
 > **Ordinary.** If you compare prompts with the model set to `auto`, check which model answered each one.
 
@@ -121,21 +121,21 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## FP-07: X post and thread: typed records and Markdown for agents
 
-**X post and thread.** Judges preferred ours: ours won 71% of 24 judgments. Files: [facts](../source-facts/FP-07.md), [ordinary draft](baseline/FP-07.md), [our version](final/FP-07.md), [version as judged](as-judged/FP-07.md).
+**X post and thread.** Judges preferred ours: ours won 71% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-07.md), [ordinary draft](baseline/FP-07.md), [our version](final/FP-07.md), [version as judged](as-judged/FP-07.md).
 
 > **Ordinary.** Should you replace Markdown with a typed, F#-validated format for coding agents?
 
-> **Ours.** We hoped typed records would help coding agents more than Markdown does. In our tests the syntax made no difference to accuracy.
+> **Ours.** We tested whether typed records help coding agents more than Markdown does. In our tests the syntax made no difference to accuracy.
 
-**Editorial decision.** State the disappointed hope, then the result. Tell readers to discount the most flattering number in the thread. Patterns: WP-F6, WP-F2, WP-F7.
+**Editorial decision.** State the question, then the result. Tell readers to discount the most flattering number in the thread. Patterns: WP-F6, WP-F2, WP-F7.
 
 **What the ordinary draft does better.** The ordinary thread reports how often agents falsely claimed to be finished (0, 4 and 8). That may be the most interesting result, and we left it out.
 
-**Fact check.** No distorted facts and no missing limits. Nothing unsupported was found.
+**Fact check.** No distorted facts and no missing limits. The model checker found nothing. A reviewer then caught an invented hope ("We hoped"), which was cut.
 
 ## FP-08: Article: writing guidance on complete and incomplete briefs
 
-**Long-form article.** Judges preferred the ordinary drafts: ours won 33% of 24 judgments. Files: [facts](../source-facts/FP-08.md), [ordinary draft](baseline/FP-08.md), [our version](final/FP-08.md), [version as judged](as-judged/FP-08.md).
+**Long-form article.** Judges preferred the ordinary drafts: ours won 33% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-08.md), [ordinary draft](baseline/FP-08.md), [our version](final/FP-08.md), [version as judged](as-judged/FP-08.md).
 
 > **Ordinary.** That suggests a selective policy: use the full guidance when important inputs are unresolved, and leave it out otherwise.
 
@@ -143,13 +143,13 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 **Editorial decision.** Take a position on what the reader should fix first, explain why a tie is not proof of uselessness, and offer a cheaper test than the one we ran. Patterns: WP-A1, WP-A3, WP-F4.
 
-**What the ordinary draft does better.** The ordinary version has a results table, which is faster to consult. Both versions repeat a weakness of the source: seven of the eight key items in Experiment 04 were also on the checklist.
+**What the ordinary draft does better.** The ordinary version has a results table, which is faster to consult. The first version of ours also left out that seven of the eight scored gaps were on the guided side's checklist. A reviewer caught it.
 
 **Fact check.** No distorted facts and no missing limits. The checker flagged one sentence that restates a tied score. It was left alone.
 
 ## FP-09: Newsletter item: Aevor playtest findings
 
-**Newsletter.** Judges split: ours won 42% of 24 judgments. Files: [facts](../source-facts/FP-09.md), [ordinary draft](baseline/FP-09.md), [our version](final/FP-09.md), [version as judged](as-judged/FP-09.md).
+**Newsletter.** Judges split: ours won 42% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-09.md), [ordinary draft](baseline/FP-09.md), [our version](final/FP-09.md), [version as judged](as-judged/FP-09.md).
 
 > **Ordinary.** Aevor Playtest Edition 1, set in Chicago in 1927, now has a rules snapshot dated 28 December 2026.
 
@@ -163,7 +163,7 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## FP-10: Executive memo: package the preflight tool or not
 
-**Executive memo.** Judges preferred ours: ours won 62% of 24 judgments. Files: [facts](../source-facts/FP-10.md), [ordinary draft](baseline/FP-10.md), [our version](final/FP-10.md), [version as judged](as-judged/FP-10.md).
+**Executive memo.** Judges preferred ours: ours won 62% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-10.md), [ordinary draft](baseline/FP-10.md), [our version](final/FP-10.md), [version as judged](as-judged/FP-10.md).
 
 > **Ordinary.** If neither happens, the case for packaging remains unproven.
 
@@ -171,13 +171,13 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 **Editorial decision.** Say what would end the project as well as what would advance it. Put the evidence in a table that includes the empty cell. Patterns: WP-J1, WP-J5, WP-L1.
 
-**What the ordinary draft does better.** The kill condition about classification time is ours, not the source's. The owner should confirm it.
+**What the ordinary draft does better.** The kill condition about classification time is ours and is marked as a proposal.
 
 **Fact check.** No distorted facts and no missing limits. "Nobody has tested the tool" became "in real work", since both prototypes have automated tests.
 
 ## FP-11: Diagnostic engagement: technical service description
 
-**Technical service description.** Judges preferred ours: ours won 71% of 24 judgments. Files: [facts](../source-facts/FP-11.md), [ordinary draft](baseline/FP-11.md), [our version](final/FP-11.md), [version as judged](as-judged/FP-11.md).
+**Technical service description.** Judges preferred ours: ours won 71% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-11.md), [ordinary draft](baseline/FP-11.md), [our version](final/FP-11.md), [version as judged](as-judged/FP-11.md).
 
 > **Ordinary.** The problem is stated in factual terms. "Management failed" is a weak outcome statement because it is already a judgment.
 
@@ -185,13 +185,13 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 **Editorial decision.** Describe the work as a sequence a client would live through. Tell the reader which questions to ask first, including the price we cannot state. Patterns: WP-D3, WP-L2, WP-D1.
 
-**What the ordinary draft does better.** "Usually every one of them is partly right" has no source. It should be cut or softened before anyone uses this page. The ordinary draft also gives a better list for comparing providers.
+**What the ordinary draft does better.** The ordinary draft gives a better list for comparing providers.
 
-**Fact check.** No distorted facts and no missing limits. "Usually every one of them is partly right" had no source and was replaced with a weaker statement the specification supports.
+**Fact check.** No distorted facts and no missing limits. A reviewer cut a sales claim with no source. "Usually every one of them is partly right" had no source and was replaced with a weaker statement the specification supports.
 
 ## FP-12: Research summary: AI help with job application writing
 
-**Research summary.** Judges split: ours won 42% of 24 judgments. Files: [facts](../source-facts/FP-12.md), [ordinary draft](baseline/FP-12.md), [our version](final/FP-12.md), [version as judged](as-judged/FP-12.md).
+**Research summary.** Judges split: ours won 42% of 24 judgments. Files: [facts](../../research/analyses/writing-engineering/source-facts/FP-12.md), [ordinary draft](baseline/FP-12.md), [our version](final/FP-12.md), [version as judged](as-judged/FP-12.md).
 
 > **Ordinary.** If you are a developer using an AI assistant on applications, the research supports two conclusions.
 
@@ -205,4 +205,4 @@ The word count for the ordinary draft is for the one example shown. The comparis
 
 ## Limits of this portfolio
 
-The writer and the judges belong to one model family. The writer also had far more context than the baseline did, which should have been an advantage and did not turn into one. Four ordinary drafts per pack are not four independent tests. No reader outside this project has seen any piece. When a correction was needed after judging, we made it in `final/` and kept the judged text in `as-judged/`.
+The writer and the judges belong to one model family. The writer also had far more context than the baseline did, which should have been an advantage and did not turn into one. The lead agent also wrote the author notes that scored lowest in EX-COMM-2026-E267, and several samples (FP-06, FP-07, FP-12) reuse their ideas. Four ordinary drafts per pack are not four independent tests. No reader outside this project has seen any piece. When a correction was needed after judging, we made it in `final/` and kept the judged text in `as-judged/`.

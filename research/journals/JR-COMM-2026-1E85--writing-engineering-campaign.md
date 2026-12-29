@@ -10,6 +10,18 @@ evidence_ids: []
 hypothesis_ids: [HY-COMM-2026-0700, HY-COMM-2026-6B87, HY-COMM-2026-8175, HY-COMM-2026-71BF]
 theory_ids: [TH-COMM-2026-0001]
 tags: [writing-engineering, journal]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T07:09:01.303Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Research Journal
@@ -29,14 +41,14 @@ Five trials under automatic model routing, three on complete briefs (all ties) a
 3. Built a small F# lab that pins models, and tested the judges before relying on them.
 4. Ran nine experiments, each registered before its own outputs existed. Two were follow-ups designed after seeing an earlier result: harder compression (2A09) and controls for the editing win (1C52).
 5. Wrote handbooks, a pattern library, samples and candidate instructions.
-6. Asked an independent agent to break the handbooks. It found 29 faults, five of them critical, and all were accepted.
+6. Asked an independent agent to break the handbooks. It found 29 faults, five of them critical, and all were accepted. A second agent checked coverage and conclusions, lowered 44 statuses and corrected several readings.
 
 ## Failures and dead ends
 
 - Two hypotheses about loss (that limits vanish, that voice dissolves) failed their first tests. The first survived only in a narrower form.
 - The found-point procedure did not improve articles.
 - Our own finished samples tied with ordinary drafts.
-- A supplied point and voice note made drafts worse.
+- A supplied point and voice note, written by an AI, did not help and may have hurt.
 - One judge passed admission and then proved nearly useless on close comparisons.
 - The recommended reader study had a stopping rule that could never fire, until the review caught it.
 

@@ -16,6 +16,8 @@
 
 **Commands.** `research/prototypes/writing-lab-fsharp-v0.1/README.md`. Experiments resume from their stored replies.
 
+**Checks run on 2026-12-29.** These passed: `./praxis validate`, `registry check`, `provenance audit` (0 errors, 0 warnings) and `verify`; `context:validate`; `test:lifecycle`; both preflight test suites (the F# one needed `DOTNET_ROLL_FORWARD=Major`, because .NET 8 is not installed in the cloud container); the writing lab's 36 tests; `research:validate`, `build` and `verify`; and the lab's `matrix` (300 labels, 0 problems) and `patterns` (75 patterns, 0 problems). `ui:conformance` passed 132 of 133. The failure is a text-reflow check at 768 pixels on the preflight prototype page. `main` fails it identically in the same container and passes in CI. Not run: Limen verify, which runs in CI.
+
 **Traps.** `claude-haiku-5-5` picks the second text almost every time on close comparisons, so do not use it as a preference judge. Handbook citations were generated from evidence keys; the key map is `evidence-ids.json`. The rest of this file describes earlier work and is unchanged.
 
 ---

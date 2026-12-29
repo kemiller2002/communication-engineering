@@ -125,7 +125,7 @@ let patternProblems (known: Set<string>) (p: JsonNode) =
       for e in strings "evidence" p @ strings "contradictory_evidence" p do
           if not (known.Contains e) && not (e.StartsWith "EV-") then $"{key}: unknown evidence {e}"
       // The grade comes first and stands alone; any qualification follows a semicolon, so the index cannot show half of it.
-      if not (maturities |> List.contains ((f "maturity" p).Split(';')[0].Trim())) then key + ": unknown maturity " + f "maturity" p ]
+      if not (maturities |> List.contains (((f "maturity" p).Split(';')[0]).Trim())) then key + ": unknown maturity " + f "maturity" p ]
 
 // ---- requirements ---------------------------------------------------------------------------------------------
 
@@ -239,7 +239,7 @@ let patterns (root: string) =
           "> **Example.** " + (plain "example" p).Replace("\n", "\n> "); ">"
           "> **Counterexample.** " + (plain "counterexample" p).Replace("\n", "\n> "); "" ]
         |> String.concat "\n"
-    let preface = Path.Combine(work, "pattern-library-preface.md") |> read
+    let preface = Path.Combine(work, "pattern-library-preface.txt") |> read
     let groups =
         [ "Finding something to say", "A"; "Voice and substance", "B"; "Sentences and rhetoric", "C"; "Marketing", "D"; "Manuals and rulebooks", "E"
           "Social posts", "F"; "Reader psychology", "G"; "Editing", "H"; "Learning from experts", "I"; "Density and structure", "J"; "Commercial documents", "L"; "Difficult and cross-cultural messages", "M" ]
@@ -272,7 +272,7 @@ let matrix (root: string) =
         status, $"""| {label} | {cell short} | {status} | {cell (join "finding")} | {cell (join "gap")} | {cell (join "next")} | {arts} |"""
     let lines = expected |> List.map line
     let counts = lines |> List.countBy fst |> List.sortByDescending snd |> List.map (fun (s, n) -> $"| {s} | {n} |") |> String.concat "\n"
-    let preface = Path.Combine(work, "traceability-preface.md") |> read
+    let preface = Path.Combine(work, "traceability-preface.txt") |> read
     File.WriteAllText(Path.Combine(work, "REQUIREMENTS-TRACEABILITY-MATRIX.md"),
                       preface.TrimEnd() + "\n\n## Counts\n\n| Status | Labels |\n|---|---|\n" + counts
                       + "\n\n## Matrix\n\n| Label | Requirement (shortened) | Status | What we found or built | Gap | Next | Artifacts |\n|---|---|---|---|---|---|---|\n" + resolveKeys (fun k -> Map.tryFind k alias |> Option.bind (fun o -> Map.tryFind o ids)) (lines |> List.map snd |> String.concat "\n") + "\n")

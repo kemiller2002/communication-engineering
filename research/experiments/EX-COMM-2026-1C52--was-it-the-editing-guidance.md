@@ -10,6 +10,18 @@ related_theories: []
 inputs: [experiments/writing-seven-conditions-01/, research/frameworks/writing/agent-instructions/EDIT.md]
 outputs: [experiments/writing-edit-controls-01/]
 tags: [editing, control, follow-up]
+provenance:
+  contributions:
+    EXE-20261229T061909956Z-866423a9:
+      operations: [created]
+      at: 2026-12-29T07:09:00.949Z
+      actor:
+        kind: agent
+        id: anthropic/claude-code
+        provider: anthropic
+        model: unknown
+        runtime: claude-code
+derived_from: [INPUT-62c9cc73844870d6]
 ---
 
 # Experiment (campaign label EX-W7)

@@ -234,6 +234,9 @@
     "completion": "partial",
     "confidence": "medium",
     "created": "2026-12-29",
+    "derived_from": [
+      "INPUT-62c9cc73844870d6"
+    ],
     "discipline": [
       "rhetoric",
       "psychology",
@@ -252,6 +255,23 @@
     ],
     "path": "research/packages/RP-COMM-2026-F841--writing-engineering-campaign.md",
     "priority": "high",
+    "provenance": {
+      "contributions": {
+        "EXE-20261229T061909956Z-866423a9": {
+          "actor": {
+            "id": "anthropic/claude-code",
+            "kind": "agent",
+            "model": "unknown",
+            "provider": "anthropic",
+            "runtime": "claude-code"
+          },
+          "at": "2026-12-29T07:09:01.624Z",
+          "operations": [
+            "created"
+          ]
+        }
+      }
+    },
     "related_documents": [
       "MS-COMM-2026-6108",
       "JR-COMM-2026-1E85",

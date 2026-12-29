@@ -25,7 +25,7 @@ Quality is the fit between a text and a purpose, for a reader, under a constrain
 | Naturalness and eloquence | Did they enjoy it, and do they remember a line? | Separate ratings and delayed recall |
 | Originality | Did it tell this audience something new? | Judgment by members of that audience, after a prior-art search |
 
-Two warnings come from the evidence. Readers' own sense of which texts they understood tracks tested comprehension at only about r = .18 {{G-01}}, so a comprehension *rating* does not measure comprehension. And raters have forgiven factual errors more readily than brevity {{B-21}}, so a preference score can reward the wrong draft. Correctness is therefore a gate. No amount of preference buys back a false statement, a lost limit or an invented experience.
+Two warnings come from the evidence. Readers' own sense of which texts they understood tracks tested comprehension at only about r = .18,[^1] so a comprehension *rating* does not measure comprehension. And raters have forgiven factual errors more readily than brevity,[^2] so a preference score can reward the wrong draft. Correctness is therefore a gate. No amount of preference buys back a false statement, a lost limit or an invented experience.
 
 ## What a model judge may be used for
 
@@ -96,8 +96,14 @@ Four candidates are refused promotion today, to show that the gate does somethin
 - *"Polishing with AI erases an author's statistical voice."* It failed its own preregistered test (EX-COMM-2026-8EF7).
 - *"Always tell the model to keep limits attached."* It has no effect when there is room (EX-COMM-2026-D032). The narrow version, for headlines and single sentences, remains a candidate.
 - *Our editing guide, for drafts written by a model.* A plain request to improve the draft beat it (EX-COMM-2026-1C52).
-- *"Put the important word last in the sentence."* The closest experiment we found supports clause rank instead of position {{C-08}}.
+- *"Put the important word last in the sentence."* The closest experiment we found supports clause rank instead of position.[^3]
 
 ## Comparing human, assisted and automatic workflows
 
 Not run, because it needs paid and consenting writers. The design: twelve writers of mixed experience complete three matched briefs each, one alone, one with an assistant, and one by editing a machine draft, in balanced order. Record minutes, revisions, unsupported claims and the reader outcome above. Judge the pieces without guessing who wrote them. A reader's guess about authorship is a result to report. It is never a measure of quality.
+
+## Sources
+
+[^1]: Chunliang Yang, Wenbo Zhao, Bo Yuan, Liang Luo, David R. Shanks, "Mind the Gap Between Comprehension and Metacomprehension: Meta-Analysis of Metacomprehension Accuracy and Intervention Effectiveness" (2022). [EV-COMM-2026-DB70](../../evidence/EV-COMM-2026-DB70--readers-can-barely-tell-which-texts-they-understood.md)
+[^2]: Minghao Wu; Alham Fikri Aji, "Style Over Substance: Evaluation Biases for Large Language Models" (2023). [EV-COMM-2026-28A0](../../evidence/EV-COMM-2026-28A0--raters-forgave-factual-errors-more-readily-than-brevity-or.md)
+[^3]: Linda Baker; Jody L. Wagner, "Evaluating information for truthfulness: The effects of logical subordination" (1987). [EV-COMM-2026-6B27](../../evidence/EV-COMM-2026-6B27--readers-missed-false-facts-in-subordinate-clauses-sentence.md)

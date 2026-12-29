@@ -1,410 +1,410 @@
 [
-  {
-    "label": "WE-036",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-01",
-      "H-02",
-      "H-04",
-      "H-07",
-      "H-09",
-      "H-26",
-      "H-28"
-    ],
-    "finding": "Editing helps modestly and helps weak drafts most; read-aloud proofing has direct experimental support, and no study isolates the other passes.",
-    "gap": "No isolated comparison of passes was run or found.",
-    "next": "Run one text set through each pass alone and score with blind readers."
-  },
-  {
-    "label": "WE-037",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-09"
-    ],
-    "finding": "Reading aloud found more typos and contextual errors than silent reading in two experiments.",
-    "gap": "Stumbling, overload, tone and rhythm are untested; effect sizes not read; accessibility limits noted but not studied; language limits not covered.",
-    "next": "Read the full Cushing and Bodner paper, then test stumbles aloud against reader-rated difficulty."
-  },
-  {
-    "label": "WE-093",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-14",
-      "H-17"
-    ],
-    "finding": "Five fields with separate owners are defined, with three conflict fixtures and examples.",
-    "gap": "No implementation and no test that users can keep the fields apart.",
-    "next": "Have two people sort 30 style rules into the fields and measure agreement."
-  },
-  {
-    "label": "WE-094",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-P6",
-      "H-15",
-      "H-17"
-    ],
-    "finding": "Consent, sample selection, expiry and deletion steps are written down.",
-    "gap": "No workflow or storage exists; revocation is untested; no real person has consented to a sample.",
-    "next": "Dry-run ingestion and deletion with one consenting author."
-  },
-  {
-    "label": "WE-095",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-14",
-      "H-18"
-    ],
-    "finding": "Eleven behavioral dimensions, a rule for recording them and a ban on trait inference are defined.",
-    "gap": "Only two dimensions have worked examples and ranges are not set for all eleven.",
-    "next": "Fill all eleven for one consenting author and test agreement between two describers."
-  },
-  {
-    "label": "WE-096",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
-    ],
-    "finding": "House defaults are listed as overridable preferences at version 0.1, with a statement that punctuation proves nothing about AI authorship.",
-    "gap": "Not stored in a machine-readable, versioned form.",
-    "next": "Owner approves or amends the profile."
-  },
-  {
-    "label": "WE-097",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
-    ],
-    "finding": "A six-level precedence order and three conflict fixtures are written.",
-    "gap": "The order is a preference; fixtures were not run against any system.",
-    "next": "Encode the fixtures as tests."
-  },
-  {
-    "label": "WE-098",
-    "status": "partially-investigated",
-    "artifacts": [
-      "H-20",
-      "H-29",
-      "H-32"
-    ],
-    "finding": "Outside studies favor limited model help and human revision for ownership, with no clear quality difference in one small pilot.",
-    "gap": "The seven named workflows were not compared on cost, quality or rework.",
-    "next": "Pilot three arms: ordinary request, human thesis plus marks, full pass sequence."
-  },
-  {
-    "label": "WE-099",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-32"
-    ],
-    "finding": "Skip conditions are stated for passes, audit and profiles; existing repository trials support selective preflight.",
-    "gap": "No test shows that low-risk tasks avoid the overhead in practice.",
-    "next": "Log which passes fire on 20 routine tasks."
-  },
-  {
-    "label": "WE-100",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-12",
-      "H-14",
-      "H-24"
-    ],
-    "finding": "Narrow instructions, including minimal-edit and grammar-only, do not reliably limit what models change.",
-    "gap": "The ten revision instructions were not each specified or tested.",
-    "next": "Write one fixture per instruction with an allowed-change list."
-  },
-  {
-    "label": "WE-101",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-P1",
-      "H-12",
-      "H-23"
-    ],
-    "finding": "An audit with five bins is specified; a small script flagged lost numbers, scope and negation in one constructed passage and missed a misstated status and a lost admission.",
-    "gap": "One constructed fixture, scripts not saved as a tool, no detection rate.",
-    "next": "Run the planted-drift experiment on ten passages."
-  },
-  {
-    "label": "WE-102",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-05",
-      "H-07"
-    ],
-    "finding": "Five roles with decision rights are defined; trials favor adding a missing specialist over adding process.",
-    "gap": "No observation of real handoffs and no source-of-truth record design.",
-    "next": "Trace one real piece through the roles."
-  },
-  {
-    "label": "WE-103",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-05",
-      "H-09"
-    ],
-    "finding": "Passes, error classes and skip rules are described in prose and one table.",
-    "gap": "Separate checklists for all eight named edits were deliberately not written, since trials found checklists did not improve manuscripts; accessibility gets one sentence.",
-    "next": "Decide whether any checklist earns its place after the ledger experiment."
-  },
-  {
-    "label": "WE-104",
-    "status": "specified",
-    "artifacts": [
-      "research/analyses/writing-engineering/patterns/H.json"
-    ],
-    "finding": "Six patterns follow the campaign's shared record shape with counterexamples and kill tests.",
-    "gap": "The schema is the campaign brief's, with no stable canonical ID, exclusions or review trigger field.",
-    "next": "Lead adds review trigger and canonical IDs on merge."
-  },
-  {
-    "label": "WE-105",
-    "status": "deferred",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md"
-    ],
-    "finding": "Only the commissioning question and the protected list touch the brief.",
-    "gap": "No schema and no missing-data or contradiction tests.",
-    "next": "Extend the existing communication contract with stance, voice reference, red lines and review intensity."
-  },
-  {
-    "label": "WE-106",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-P1"
-    ],
-    "finding": "The protected-fact list covers what an edit may not change.",
-    "gap": "No ledger schema with source version, owner or support strength.",
-    "next": "Reuse this repository's evidence record fields instead of inventing another ledger."
-  },
-  {
-    "label": "WE-107",
-    "status": "deferred",
-    "artifacts": [],
-    "finding": "Not investigated in this workstream.",
-    "gap": "No output contract or test variants.",
-    "next": "Assign to the workstream that owns drafting prompts."
-  },
-  {
-    "label": "WE-198",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-P3",
-      "H-06",
-      "H-11"
-    ],
-    "finding": "Agreement among expert judges is weak for manuscripts and moderate for paragraphs, so odd sentences deserve a second reading.",
-    "gap": "No independent editors were used and no disagreement analysis was run.",
-    "next": "Give two editors 30 keep-or-cut decisions with reasons."
-  },
-  {
-    "label": "WE-199",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-P4",
-      "H-02",
-      "H-12",
-      "H-20",
-      "H-22",
-      "H-23"
-    ],
-    "finding": "Gains shrink across rounds, model self-ratings inflate, and hedges and facts can erode across passes.",
-    "gap": "No version series was compared here and the two-round cap is a preference.",
-    "next": "Blind comparison of rounds one to five on 20 texts."
-  },
-  {
-    "label": "WE-200",
-    "status": "partially-investigated",
-    "artifacts": [
-      "H-07",
-      "H-08",
-      "H-11",
-      "H-28"
-    ],
-    "finding": "Published taxonomies exist: four operations at four levels, and 13 semantic intentions.",
-    "gap": "No professional manuscript histories were examined.",
-    "next": "Code a public-domain revision history with the 13 intentions."
-  },
-  {
-    "label": "WE-231",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-30"
-    ],
-    "finding": "Opt-in collection, labels, revocation and small-group limits are described.",
-    "gap": "No process, metadata schema or retention period for feedback.",
-    "next": "Draft the feedback record with a consenting author."
-  },
-  {
-    "label": "WE-232",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
-    ],
-    "finding": "Nine labels with multi-labeling and one ambiguous case are given.",
-    "gap": "Agreement between labelers unknown; only one ambiguous case.",
-    "next": "Double-label 50 real edits from public repository history."
-  },
-  {
-    "label": "WE-233",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
-    ],
-    "finding": "Preferences stay in the author's profile and general advice needs reader evidence.",
-    "gap": "No storage design or access control.",
-    "next": "Specify after an author consents."
-  },
-  {
-    "label": "WE-234",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-15",
-      "H-17"
-    ],
-    "finding": "Inference is limited to a question after three consistent edits, and only the author's yes changes the profile.",
-    "gap": "The threshold is a preference; no edit data analyzed; preference change over time not studied.",
-    "next": "Simulate the rule on public edit histories."
-  },
-  {
-    "label": "WE-235",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-23"
-    ],
-    "finding": "A source correction triggers review requests to dependent copies, never silent rewriting.",
-    "gap": "One paragraph of rule; no dependency index or test.",
-    "next": "Index which public pages cite each evidence record."
-  },
-  {
-    "label": "WE-236",
-    "status": "deferred",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
-    ],
-    "finding": "Only privacy limits for trend reports are stated.",
-    "gap": "No aggregation, categories in use or data.",
-    "next": "Wait for labeled edits under WE-232."
-  },
-  {
-    "label": "WE-237",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
-    ],
-    "finding": "The route from correction to general advice names hypothesis, reader comparison, review and approver.",
-    "gap": "Rollout and monitoring are not described.",
-    "next": "Map the steps to existing Praxis states."
-  },
-  {
-    "label": "WE-238",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-13",
-      "H-14"
-    ],
-    "finding": "Drift is directional across models, and a model upgrade reopens a profile.",
-    "gap": "Fixtures written but not run; template drift and inherited context not covered.",
-    "next": "Run fixtures on two models."
-  },
-  {
-    "label": "WE-239",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-05",
-      "H-11",
-      "H-24",
-      "H-25"
-    ],
-    "finding": "Evidence supports specialist input and human rewriting, with tools as second detectors.",
-    "gap": "No cost data; the allocation table is judgment.",
-    "next": "Time each task on five documents."
-  },
-  {
-    "label": "WE-240",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
-      "H-21",
-      "H-22"
-    ],
-    "finding": "The boundary forbids unapproved changes to instructions, publishing and training.",
-    "gap": "No review, rollback or deletion tests.",
-    "next": "Encode as repository policy with tests, subject to owner approval."
-  },
-  {
-    "label": "WE-281",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-P5"
-    ],
-    "finding": "A six-way commissioning rubric is given with worked publish and decline cases.",
-    "gap": "No evidence found on commissioning; combine, defer and redirect have no worked example; opportunity cost, timeliness and risk are barely treated.",
-    "next": "Apply the rubric to ten candidate pieces with a second judge."
-  },
-  {
-    "label": "WE-282",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-P5"
-    ],
-    "finding": "One verified repository finding was declined for announcement and one commissioned with limits.",
-    "gap": "No full differentiated briefs were produced.",
-    "next": "Triage the campaign's findings at synthesis."
-  },
-  {
-    "label": "WE-283",
-    "status": "partially-investigated",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-33",
-      "H-34"
-    ],
-    "finding": "Tables beat prose for comparing options in a large trial; other medium choices are practitioner judgment.",
-    "gap": "No selection matrix, comparison fixtures or accessible equivalents.",
-    "next": "Coordinate with visual engineering before building a matrix."
-  },
-  {
-    "label": "WE-284",
-    "status": "partially-investigated",
-    "artifacts": [
-      "H-33",
-      "H-34"
-    ],
-    "finding": "Graphics help comprehension moderately on average.",
-    "gap": "No original composition examples, captions or fidelity checks; redundancy not researched.",
-    "next": "Assign to the instructional workstream or a visual engineering item."
-  },
-  {
-    "label": "WE-285",
-    "status": "specified",
-    "artifacts": [
-      "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
-      "H-26"
-    ],
-    "finding": "A periodic review proposes merge, update or retire, with owner approval and no silent deletion.",
-    "gap": "No method for scoring benefit or cost and no portfolio reviewed.",
-    "next": "Review this repository's own handbooks for overlap after the campaign."
-  }
+ {
+  "label": "WE-036",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-01",
+   "H-02",
+   "H-04",
+   "H-07",
+   "H-09",
+   "H-26",
+   "H-28"
+  ],
+  "finding": "Editing helps modestly and helps weak drafts most; read-aloud proofing has direct experimental support, and no study isolates the other passes.",
+  "gap": "Two dispositions disagree; the acceptance condition is an isolated comparison of passes, and none was run.",
+  "next": "Run one text set through each pass alone and score with blind readers."
+ },
+ {
+  "label": "WE-037",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-09"
+  ],
+  "finding": "Reading aloud found more typos and contextual errors than silent reading in two experiments.",
+  "gap": "Stumbling, overload, tone and rhythm are untested; effect sizes not read; accessibility limits noted but not studied; language limits not covered.",
+  "next": "Read the full Cushing and Bodner paper, then test stumbles aloud against reader-rated difficulty."
+ },
+ {
+  "label": "WE-093",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-14",
+   "H-17"
+  ],
+  "finding": "Five fields with separate owners are defined, with three conflict fixtures and examples.",
+  "gap": "No implementation and no test that users can keep the fields apart.",
+  "next": "Have two people sort 30 style rules into the fields and measure agreement."
+ },
+ {
+  "label": "WE-094",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-P6",
+   "H-15",
+   "H-17"
+  ],
+  "finding": "Consent, sample selection, expiry and deletion steps are written down.",
+  "gap": "No workflow or storage exists; revocation is untested; no real person has consented to a sample.",
+  "next": "Dry-run ingestion and deletion with one consenting author."
+ },
+ {
+  "label": "WE-095",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-14",
+   "H-18"
+  ],
+  "finding": "Eleven behavioral dimensions, a rule for recording them and a ban on trait inference are defined.",
+  "gap": "Only 2 of 11 dimensions have examples, and ranges are not set.",
+  "next": "Fill all eleven for one consenting author and test agreement between two describers."
+ },
+ {
+  "label": "WE-096",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
+  ],
+  "finding": "House defaults are listed as overridable preferences at version 0.1, with a statement that punctuation proves nothing about AI authorship.",
+  "gap": "Not stored in a machine-readable, versioned form.",
+  "next": "Owner approves or amends the profile."
+ },
+ {
+  "label": "WE-097",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
+  ],
+  "finding": "A six-level precedence order and three conflict fixtures are written.",
+  "gap": "The order is a preference; fixtures were not run against any system.",
+  "next": "Encode the fixtures as tests."
+ },
+ {
+  "label": "WE-098",
+  "status": "partially-investigated",
+  "artifacts": [
+   "H-20",
+   "H-29",
+   "H-32"
+  ],
+  "finding": "Outside studies favor limited model help and human revision for ownership, with no clear quality difference in one small pilot.",
+  "gap": "The seven named workflows were not compared on cost, quality or rework.",
+  "next": "Pilot three arms: ordinary request, human thesis plus marks, full pass sequence."
+ },
+ {
+  "label": "WE-099",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-32"
+  ],
+  "finding": "Skip conditions are stated for passes, audit and profiles; existing repository trials support selective preflight.",
+  "gap": "No test shows that low-risk tasks avoid the overhead in practice.",
+  "next": "Log which passes fire on 20 routine tasks."
+ },
+ {
+  "label": "WE-100",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-12",
+   "H-14",
+   "H-24"
+  ],
+  "finding": "Narrow instructions, including minimal-edit and grammar-only, do not reliably limit what models change.",
+  "gap": "The ten revision instructions were not each specified or tested.",
+  "next": "Write one fixture per instruction with an allowed-change list."
+ },
+ {
+  "label": "WE-101",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-P1",
+   "H-12",
+   "H-23"
+  ],
+  "finding": "An audit with five bins is specified; a small script flagged lost numbers, scope and negation in one constructed passage and missed a misstated status and a lost admission.",
+  "gap": "One constructed fixture, scripts not saved as a tool, no detection rate.",
+  "next": "Run the planted-drift experiment on ten passages."
+ },
+ {
+  "label": "WE-102",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-05",
+   "H-07"
+  ],
+  "finding": "Five roles with decision rights are defined; trials favor adding a missing specialist over adding process.",
+  "gap": "No source-of-truth record design.",
+  "next": "Trace one real piece through the roles."
+ },
+ {
+  "label": "WE-103",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-05",
+   "H-09"
+  ],
+  "finding": "Passes, error classes and skip rules are described in prose and one table.",
+  "gap": "The eight checklists were not written; accessibility gets one sentence.",
+  "next": "Decide whether any checklist earns its place after the ledger experiment."
+ },
+ {
+  "label": "WE-104",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/analyses/writing-engineering/patterns/H.json"
+  ],
+  "finding": "Six patterns follow the campaign's shared record shape with counterexamples and kill tests.",
+  "gap": "The schema has no review trigger or exclusions field.",
+  "next": "Lead adds review trigger and canonical IDs on merge."
+ },
+ {
+  "label": "WE-105",
+  "status": "deferred",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md"
+  ],
+  "finding": "Only the commissioning question and the protected list touch the brief.",
+  "gap": "No schema and no missing-data or contradiction tests.",
+  "next": "Extend the existing communication contract with stance, voice reference, red lines and review intensity."
+ },
+ {
+  "label": "WE-106",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-P1"
+  ],
+  "finding": "The protected-fact list covers what an edit may not change.",
+  "gap": "No ledger schema with source version, owner or support strength.",
+  "next": "Reuse this repository's evidence record fields instead of inventing another ledger."
+ },
+ {
+  "label": "WE-107",
+  "status": "deferred",
+  "artifacts": [],
+  "finding": "Not investigated in this workstream.",
+  "gap": "No output contract or test variants.",
+  "next": "Assign to the workstream that owns drafting prompts."
+ },
+ {
+  "label": "WE-198",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-P3",
+   "H-06",
+   "H-11"
+  ],
+  "finding": "Agreement among expert judges is weak for manuscripts and moderate for paragraphs, so odd sentences deserve a second reading.",
+  "gap": "No independent editors were used and no disagreement analysis was run.",
+  "next": "Give two editors 30 keep-or-cut decisions with reasons."
+ },
+ {
+  "label": "WE-199",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-P4",
+   "H-02",
+   "H-12",
+   "H-20",
+   "H-22",
+   "H-23"
+  ],
+  "finding": "Gains shrink across rounds, model self-ratings inflate, and hedges and facts can erode across passes.",
+  "gap": "No version series was compared here and the two-round cap is a preference.",
+  "next": "Blind comparison of rounds one to five on 20 texts."
+ },
+ {
+  "label": "WE-200",
+  "status": "partially-investigated",
+  "artifacts": [
+   "H-07",
+   "H-08",
+   "H-11",
+   "H-28"
+  ],
+  "finding": "Published taxonomies exist: four operations at four levels, and 13 semantic intentions.",
+  "gap": "No professional manuscript histories were examined.",
+  "next": "Code a public-domain revision history with the 13 intentions."
+ },
+ {
+  "label": "WE-231",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-30"
+  ],
+  "finding": "Opt-in collection, labels, revocation and small-group limits are described.",
+  "gap": "No metadata schema or retention period.",
+  "next": "Draft the feedback record with a consenting author."
+ },
+ {
+  "label": "WE-232",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
+  ],
+  "finding": "Nine labels with multi-labeling and one ambiguous case are given.",
+  "gap": "Agreement between labelers unknown; only one ambiguous case.",
+  "next": "Double-label 50 real edits from public repository history."
+ },
+ {
+  "label": "WE-233",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
+  ],
+  "finding": "Preferences stay in the author's profile and general advice needs reader evidence.",
+  "gap": "No storage scope or versioning design.",
+  "next": "Specify after an author consents."
+ },
+ {
+  "label": "WE-234",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-15",
+   "H-17"
+  ],
+  "finding": "Inference is limited to a question after three consistent edits, and only the author's yes changes the profile.",
+  "gap": "The threshold is a preference; no edit data analyzed; preference change over time not studied.",
+  "next": "Simulate the rule on public edit histories."
+ },
+ {
+  "label": "WE-235",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-23"
+  ],
+  "finding": "A source correction triggers review requests to dependent copies, never silent rewriting.",
+  "gap": "One paragraph, with no dependency index.",
+  "next": "Index which public pages cite each evidence record."
+ },
+ {
+  "label": "WE-236",
+  "status": "deferred",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
+  ],
+  "finding": "Only privacy limits for trend reports are stated.",
+  "gap": "No aggregation, categories in use or data.",
+  "next": "Wait for labeled edits under WE-232."
+ },
+ {
+  "label": "WE-237",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md"
+  ],
+  "finding": "The route from correction to general advice names hypothesis, reader comparison, review and approver.",
+  "gap": "Rollout and monitoring are not described.",
+  "next": "Map the steps to existing Praxis states."
+ },
+ {
+  "label": "WE-238",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-13",
+   "H-14"
+  ],
+  "finding": "Drift is directional across models, and a model upgrade reopens a profile.",
+  "gap": "Fixtures written but not run; template drift and inherited context not covered.",
+  "next": "Run fixtures on two models."
+ },
+ {
+  "label": "WE-239",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-05",
+   "H-11",
+   "H-24",
+   "H-25"
+  ],
+  "finding": "Evidence supports specialist input and human rewriting, with tools as second detectors.",
+  "gap": "No cost data; the allocation table is judgment.",
+  "next": "Time each task on five documents."
+ },
+ {
+  "label": "WE-240",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/AUTHORIAL-VOICE-FRAMEWORK.md",
+   "H-21",
+   "H-22"
+  ],
+  "finding": "The boundary forbids unapproved changes to instructions, publishing and training.",
+  "gap": "No review, rollback or deletion tests.",
+  "next": "Encode as repository policy with tests, subject to owner approval."
+ },
+ {
+  "label": "WE-281",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-P5"
+  ],
+  "finding": "A six-way commissioning rubric is given with worked publish and decline cases.",
+  "gap": "Combine, defer and redirect have no example; timeliness, risk and opportunity cost are barely treated.",
+  "next": "Apply the rubric to ten candidate pieces with a second judge."
+ },
+ {
+  "label": "WE-282",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-P5"
+  ],
+  "finding": "One verified repository finding was declined for announcement and one commissioned with limits.",
+  "gap": "No full differentiated briefs were produced.",
+  "next": "Triage the campaign's findings at synthesis."
+ },
+ {
+  "label": "WE-283",
+  "status": "partially-investigated",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-33",
+   "H-34"
+  ],
+  "finding": "Tables beat prose for comparing options in a large trial; other medium choices are practitioner judgment.",
+  "gap": "No selection matrix, comparison fixtures or accessible equivalents.",
+  "next": "Coordinate with visual engineering before building a matrix."
+ },
+ {
+  "label": "WE-284",
+  "status": "partially-investigated",
+  "artifacts": [
+   "H-33",
+   "H-34"
+  ],
+  "finding": "Graphics help comprehension moderately on average.",
+  "gap": "No original composition examples, captions or fidelity checks; redundancy not researched.",
+  "next": "Assign to the instructional workstream or a visual engineering item."
+ },
+ {
+  "label": "WE-285",
+  "status": "specified",
+  "artifacts": [
+   "research/frameworks/writing/EDITORIAL-ENGINEERING-HANDBOOK.md",
+   "H-26"
+  ],
+  "finding": "A periodic review proposes merge, update or retire, with owner approval and no silent deletion.",
+  "gap": "No method for scoring benefit or cost and no portfolio reviewed.",
+  "next": "Review this repository's own handbooks for overlap after the campaign."
+ }
 ]

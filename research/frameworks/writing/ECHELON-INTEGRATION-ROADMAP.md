@@ -28,7 +28,7 @@ Integrate documents before software. The evidence supports a few narrow instruct
 ## Steps
 
 **1. Now, with no code.** Offer three findings to their owners as work items.
-   - *Knowledge store:* its compact card shows the opening of a record's limitations for none of the 18 records tested {{J-27}}. Proposed fix: add the first limitation to the card. Test: rerun the same probe.
+   - *Knowledge store:* its compact card shows the opening of a record's limitations for none of the 18 records tested.[^1] Proposed fix: add the first limitation to the card. Test: rerun the same probe.
    - *Website:* the homepage presents EDF without the null results that EDF's own README leads with. Proposed fix: use the limit sentence from sample FP-01 or FP-11.
    - *Aevor:* two rule questions need the owner's answer before human testing. May a helper spend Resolve on a friend's roll? That one came up at simulated tables. Does an attacking animal count as a person for *Buy Us Time*? That one came up while we rewrote the card. The Rulebook Writing Playbook also notes that nothing says which wins when a card and the game master's rules disagree.
 
@@ -79,3 +79,7 @@ A release needs a version, the evidence behind each instruction, a passing regre
 ## Cost
 
 This campaign's experiments cost tens of dollars in model calls. The expensive parts of what comes next are readers' time and the owner's attention, and neither has been estimated with the people concerned.
+
+## Sources
+
+[^1]: Echelon Knowledge Store; probe run by workstream J, "Context.fs, function summary, run over research/evidence" (2026). [EV-COMM-2026-E788](../../evidence/EV-COMM-2026-E788--the-knowledge-store-s-compact-card-carried-no-record-s.md)
