@@ -71,6 +71,8 @@ let main argv =
         Compare.conditions (List.ofArray (judges'.Split ',')) checker packs context instructions notes patterns outDir; 0
     | [ "idea-style"; judges'; checker; topics; outDir ] -> Compare.ideaStyle (List.ofArray (judges'.Split ',')) checker topics outDir; 0
     | [ "citations"; evidence; outFile ] -> Citations.run evidence outFile; 0
+    | [ "edit-controls"; judges'; checker; packs; context; instructions; notes; patterns; seven; outDir ] ->
+        Compare.editControls (List.ofArray (judges'.Split ',')) checker packs context instructions notes patterns seven outDir; 0
     | [ "portfolio"; judges'; checker; packs; finals; seven; outDir ] -> Compare.portfolio (List.ofArray (judges'.Split ',')) checker packs finals seven outDir; 0
     | [ "evidence"; root ] -> Catalog.evidence root; 0
     | [ "cites"; root ] -> Catalog.cites root; 0

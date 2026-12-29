@@ -11,6 +11,8 @@ Before drafting, write down the one thing your reader would do differently if yo
 
 Methods for having ideas can be taught, but the effect is smaller than their reputation. A 2024 meta-analysis of 169 creativity-training studies found an effect of 0.53 standard deviations, which fell to about 0.3 after correction for publication bias {{A-01}}. In school writing, inquiry and prewriting activities improved finished text by about the same amount, while setting clear goals for the product did more than twice as well {{A-19}}. The rival explanation, that good ideas come mostly from knowing the subject and choosing well, survives. We found no study that settles it. So the procedure puts little weight on generating and more on material and selection.
 
+**Our own test did not support the procedure for AI writers.** We gave two models the same evidence and asked for either the main point or a point found by a compressed version of these steps. Judged alone, the found points did somewhat better, winning 63 percent, short of statistical significance. Judged as finished articles they did no better, winning 44 to 47 percent (EX-COMM-2026-205A). The judges were models and the evidence was supplied in full. Use the procedure when you have to find the material yourself or when a wrong thesis would be costly. Do not expect it to improve an article whose evidence is already on the page.
+
 ## What kind of new is it?
 
 "Original" covers four different claims, and each owes different proof.
@@ -103,4 +105,4 @@ Writers given AI story ideas produced stories that readers rated as better and t
 
 ## The weakest claim here
 
-It is that these seven steps, taken together, improve the finished text. The parts were studied on puzzles, product ideas and school essays, mostly without rating the idea apart from the prose. To settle it, give 40 writers the same source files, assign half to the procedure and half to equal time spent as they choose, and have blind readers from a named audience rate the thesis and the article separately. If the articles do not differ, keep the ledger and the gates, which prevent errors, and drop the rest.
+It is that these seven steps, taken together, improve the finished text. For AI writers with the evidence supplied, our test found no improvement. For people it is open. The parts were studied on puzzles, product ideas and school essays, mostly without rating the idea apart from the prose. To settle it, give 40 writers the same source files, assign half to the procedure and half to equal time spent as they choose, and have blind readers from a named audience rate the thesis and the article separately. If the articles do not differ, keep the ledger and the gates, which prevent errors, and drop the rest.

@@ -73,6 +73,14 @@ let direct (m: Materials) condition (p: Packs.Pack) =
 let editPrompt (m: Materials) (p: Packs.Pack) draft =
     $"<guidance>\n{m.Edit}\n</guidance>\n\nEdit the draft below by following the guidance. The brief it was written for comes first. Return only the finished piece.\n\n{Packs.brief p}\n\n<draft>\n{draft}\n</draft>"
 
+/// Controls for the editing condition (EX-W7): the same second look at the brief, without the guidance.
+let genericEditPrompt (p: Packs.Pack) draft =
+    $"Improve the draft below. The brief it was written for comes first. Return only the finished piece.\n\n{Packs.brief p}\n\n<draft>\n{draft}\n</draft>"
+
+/// A sham edit: it changes about as many words as the guided edit did and is told not to improve anything.
+let shamEditPrompt (p: Packs.Pack) draft =
+    $"Reword about one word in twenty in the draft below. Make each change neutral: the same meaning, no better and no worse. Keep the order, structure and format, and fix nothing. The brief it was written for comes first. Return only the finished piece.\n\n{Packs.brief p}\n\n<draft>\n{draft}\n</draft>"
+
 let choosePrompt (m: Materials) (p: Packs.Pack) =
     $"{Packs.brief p}\n\nBelow is an index of writing patterns. Choose one to three that would help most with this piece. Return only JSON: {{\"patterns\": [\"X-P1\"]}}\n\n{m.Index}"
 

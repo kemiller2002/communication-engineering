@@ -187,3 +187,59 @@ let portfolio judges checker packDir finalsDir (seven: string) outDir =
         (Json.obj' [ "experiment", Json.str "EX-W6 portfolio samples against ordinary drafts"; "costUsd", Json.num (Model.totalCost (judgeReplies @ checkReplies))
                      "comparisons", Json.arr ([ row "all" (fun _ -> true) ] @ (judges |> List.map (fun j -> row $"judge {j}" (fun (x, _, _) -> x = j))) @ (Runs.writers |> List.map (fun w -> row $"writer {w}" (fun (_, _, x) -> x = w))) @ (packs |> List.map (fun p -> row p.Id (fun (_, q, _) -> q = p.Id))))
                      "checks", Json.arr found ])
+
+// ---- EX-W7 ----------------------------------------------------------------------------------------------------
+
+/// Was it the editing guidance, or any second pass? Reuses the drafts and guided edits of EX-W2.
+let editControls judges checker packDir contextDir instructionDir notes patternDir (seven: string) outDir =
+    let packs = Packs.load packDir
+    let m = Conditions.load contextDir instructionDir notes patternDir
+    let cells = [ for p in packs do for w in Runs.writers do for s in samples -> p, w, s ]
+    let earlier = [ for (p, w, s) in cells -> ("ordinary", p, w, s), Runs.request $"w2|A|{p.Id}|{s}" w Packs.writerSystem (Packs.ordinaryPrompt p) ]
+    let drafts = texts earlier (earlier |> List.map snd |> Runs.run seven "pieces.jsonl")
+    let guided = drafts |> List.map (fun ((_, p, w, s), d) -> ("guided", p, w, s), Runs.request $"w2|E|{p.Id}|{s}" w Packs.writerSystem (Conditions.editPrompt m p d))
+    let guidedTexts = texts guided (guided |> List.map snd |> Runs.run seven "pieces.jsonl")
+    let fresh =
+        [ for (_, p, w, s), d in drafts do
+            ("generic", p, w, s), Runs.request $"w7|generic|{p.Id}|{s}" w Packs.writerSystem (Conditions.genericEditPrompt p d)
+            ("sham", p, w, s), Runs.request $"w7|sham|{p.Id}|{s}" w Packs.writerSystem (Conditions.shamEditPrompt p d) ]
+    let freshReplies = fresh |> List.map snd |> Runs.run outDir "pieces.jsonl"
+    let freshTexts = texts fresh freshReplies
+    let table = drafts @ guidedTexts @ freshTexts |> List.map (fun ((k, p, w, s), t) -> (k, p.Id, w, s), t) |> Map.ofList
+    let pairs = [ "generic", "ordinary"; "guided", "generic"; "sham", "ordinary" ]
+    let items =
+        [ for a, b in pairs do
+            for p, w, s in cells do
+                match Map.tryFind (a, p.Id, w, s) table, Map.tryFind (b, p.Id, w, s) table with
+                | Some x, Some y -> ((a + " against " + b, p, w), Calibration.readerQuestion p, ({ Id = $"{a}-{b}|{p.Id}|{w}|{s}"; A = x; B = y }: Judging.Comparison))
+                | _ -> () ]
+    let scores, judgeReplies = judgeAll outDir judges true items
+    let checks = freshTexts |> List.map (fun ((k, p, w, s), t) -> k, Runs.request $"w7|check|{k}|{p.Id}|{w}|{s}" checker Calibration.checkSystem (Calibration.checkPrompt p t))
+    let checkReplies = checks |> List.map snd |> Runs.run outDir "checks.jsonl"
+    let issues = texts checks checkReplies |> List.choose (fun (k, t) -> Calibration.parseCheck t |> Option.map (fun x -> k, x))
+    let row name keep label =
+        let rows = scores |> List.filter (fun (j, (n, p, w), _) -> n = name && keep (j, p, w)) |> List.map (fun (_, (_, p: Packs.Pack, _), s) -> p.Id, s)
+        Json.obj' ([ "comparison", Json.str name; "slice", Json.str label; "judgments", Json.int' rows.Length ] @ estimate (name + label) (grouped id rows))
+    let kept k =
+        [ for p, w, s in cells do
+            match Map.tryFind (k, p.Id, w, s) table, Map.tryFind ("ordinary", p.Id, w, s) table with
+            | Some x, Some y -> Text.containment 3 y x
+            | _ -> () ] |> Stats.mean
+    Runs.writeSummary outDir "summary.json"
+        (Json.obj'
+            [ "experiment", Json.str "EX-W7 editing controls"; "costUsd", Json.num (Model.totalCost (freshReplies @ judgeReplies @ checkReplies))
+              "comparisons",
+              Json.arr
+                  [ for a, b in pairs do
+                      let n = a + " against " + b
+                      row n (fun _ -> true) "all packs"
+                      row n (fun (_, p, _) -> p.HeldOut) "held out"
+                      for w in Runs.writers do row n (fun (_, _, x) -> x = w) $"writer {w}"
+                      for j in judges do row n (fun (x, _, _) -> x = j) $"judge {j}" ]
+              "edits",
+              Json.arr
+                  [ for k in [ "guided"; "generic"; "sham" ] ->
+                      let own = issues |> List.filter (fst >> (=) k) |> List.map snd
+                      Json.obj' [ "edit", Json.str k; "threeWordSequencesKept", Json.num (kept k)
+                                  "meanWords", Json.num (table |> Map.toList |> List.filter (fun ((x, _, _, _), _) -> x = k) |> List.map (snd >> Text.wordCount >> float) |> Stats.mean)
+                                  "piecesWithFactProblem", (if k = "guided" then Json.str "see EX-W2" else Json.int' (own |> List.filter (fun x -> x.Distorted.Length + x.Unsupported.Length > 0) |> List.length)) ] ] ])

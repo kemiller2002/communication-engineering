@@ -135,6 +135,8 @@ The excellent version separates the public fact from the human one and stops. Th
 
 ## Editing in the right order
 
+First ask whether the piece needs a style pass at all. We had models edit 96 articles for rhythm, exact verbs and one memorable image, and compared them with the same articles merely corrected. The styled versions won 42 to 46 percent of model judgments, so the pass bought nothing measurable. The smallest judge liked it and the two larger ones did not (EX-COMM-2026-205A). A general request for eloquence is a poor instruction. The techniques above are for a named fault in a particular sentence.
+
 Edit for truth and argument first, then clause rank, then sound, because every later pass can disguise an earlier fault. Read the last draft aloud. In two experiments, proofreading aloud caught more errors than reading silently {{C-26}}. That is *human-causal* evidence for typos, grammar, and word choice. That it also exposes bad rhythm is *practitioner* belief, and it excludes writers for whom speech is not the easy channel.
 
 ## When eloquence should be refused
