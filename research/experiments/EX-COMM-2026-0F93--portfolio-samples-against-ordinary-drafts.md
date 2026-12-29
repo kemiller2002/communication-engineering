@@ -2,7 +2,7 @@
 id: EX-COMM-2026-0F93
 title: Do the finished portfolio samples beat ordinary drafts?
 research_area: writing-evaluation
-status: active
+status: completed
 created: 2026-12-29
 author_agent: anthropic/claude-code
 tests_hypotheses: []
@@ -32,4 +32,18 @@ This is a demonstration, not a test of a method. The writer had far more context
 
 ## Results
 
-Pending. Recorded after the run.
+**No improvement.** The samples won 51.4 percent of 288 judgments (95 percent interval 40.6 to 60.8, p = .86), so the rule for improvement was not met.
+
+| Slice | Win rate | 95% interval |
+|---|---|---|
+| Judge `claude-haiku-5-5` | 46.9% | 38.5 to 53.1 |
+| Judge `claude-sonnet-5-6` | 44.8% | 34.4 to 56.3 |
+| Judge `claude-opus-5-6` | 62.5% | 42.7 to 80.2 |
+| Baselines written by `claude-sonnet-5-6` | 59.7% | 47.2 to 70.8 |
+| Baselines written by `claude-opus-5-6` | 43.1% | 32.6 to 52.1 |
+
+By pack: FP-01 58, FP-02 54, FP-03 63, FP-04 42, FP-05 8, FP-06 71, FP-07 71, FP-08 33, FP-09 42, FP-10 63, FP-11 71, FP-12 42 percent.
+
+The checker found no distorted fact and no omitted limit in any sample, and flagged unsupported statements in seven of twelve. On reading each flag, four samples were corrected: FP-01, FP-10, FP-11 and FP-12. The rest were false alarms, or statements supported in another pack or in the pack's own notes. The judged versions are kept in `samples/as-judged/` and the comparison was not rerun. Cost: $3.93.
+
+**Reading.** A writer with the whole campaign in context, writing with care, did not beat an ordinary request that already contained good facts, a named reader and explicit limits. The likely reason is that the fact pack does most of the work that the handbooks recommend. That explanation is untested. The clearest loss, on game rules, went to drafts that used numbered steps where ours used prose.
