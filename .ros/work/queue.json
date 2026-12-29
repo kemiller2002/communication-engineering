@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "repository": "communication-engineering",
-  "nextSeq": 12,
+  "nextSeq": 13,
   "items": [
     {
       "id": "CE-LIFECYCLE-001",
@@ -229,6 +229,29 @@
       "attachments": [],
       "createdAt": "2026-11-30T12:09:45.900Z",
       "updatedAt": "2026-11-30T13:00:42Z",
+      "createdBy": "unknown",
+      "createdByActor": {
+        "kind": "agent",
+        "id": "anthropic/claude-code",
+        "provider": "anthropic",
+        "model": "unknown",
+        "runtime": "claude-code"
+      },
+      "source": "manual",
+      "sourceReference": null
+    },
+    {
+      "id": "WI-0012",
+      "title": "Communication Engineering writing research campaign: intake of WE-001-300, evidence, experiments, deliverables",
+      "description": null,
+      "tags": [
+        "writing,campaign"
+      ],
+      "priority": "high",
+      "status": "ready",
+      "attachments": [],
+      "createdAt": "2026-12-29T06:19:03.646Z",
+      "updatedAt": "2026-12-29T06:19:09.000Z",
       "createdBy": "unknown",
       "createdByActor": {
         "kind": "agent",

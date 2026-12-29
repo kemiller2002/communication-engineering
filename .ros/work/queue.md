@@ -14,3 +14,4 @@
 | WI-0009 | Upgrade to echelon-current 1.42.0 (praxis 3.7.2->3.25.0, ordo 1.5.0->1.20.0, limen 0.9.0->0.9.1) | complete |  | medium |
 | WI-0010 | Upgrade to echelon-current 1.43.0 (Praxis 3.25.0 -> 3.26.0) | complete |  | medium |
 | WI-0011 | Adopt visual-engineering/UI-LAYOUT-INTERACTION@1.0.0 conformance for the research site (GH-19) | complete |  | medium |
+| WI-0012 | Communication Engineering writing research campaign: intake of WE-001-300, evidence, experiments, deliverables | ready | writing,campaign | high |

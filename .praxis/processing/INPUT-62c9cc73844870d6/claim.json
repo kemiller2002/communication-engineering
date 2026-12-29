@@ -1,0 +1,25 @@
+{
+  "schema": "praxis.inbox-claim/1",
+  "claimId": "INPUT-62c9cc73844870d6",
+  "state": "claimed",
+  "source": {
+    "path": ".praxis/inbox/documents/writing-engineering-requirements-2026-12-28.md",
+    "fileName": "writing-engineering-requirements-2026-12-28.md",
+    "sha256": "53b918f1edb1a70afaa66fbd28d4597f0b1cc5105df8597b83c0929e14d8b891",
+    "size": 48409
+  },
+  "claimedAt": "2026-12-29T06:19:10.285Z",
+  "claimant": {
+    "kind": "agent",
+    "id": "anthropic/claude-code",
+    "provider": "anthropic",
+    "model": "unknown",
+    "runtime": "claude-code"
+  },
+  "executionId": "EXE-20261229T061909956Z-866423a9",
+  "derivations": [],
+  "noDerivationReason": null,
+  "closedAt": null,
+  "releaseReason": null,
+  "rejectionReason": null
+}
