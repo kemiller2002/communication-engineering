@@ -1,0 +1,434 @@
+[
+ {
+  "id": "T01",
+  "reader": "Managing editor deciding whether AI may copyedit contributors' work",
+  "findings": [
+   {
+    "key": "H-12",
+    "finding": "Given essays written before chat models existed, three production models shifted meaning more than human revisers did and in a common direction, even under minimal-edit and grammar-only instructions.",
+    "data": "Under minimal-edit prompts, pronouns fell 31 to 56% and adjectives rose 40 to 87%; humans typically moved each part of speech by under 5%. In general revision with human feedback, lexical divergence for claude-haiku, the least disruptive model on meaning, averaged 0.476 against a human band of about 0.2 to 0.3.",
+    "limits": "Preprint. Meaning shift is measured by embeddings and lexical statistics, not by asking authors whether their meaning changed. One essay topic. Smaller model tiers, single-pass prompts."
+   },
+   {
+    "key": "H-14",
+    "finding": "Three frontier models moved all 13 style markers of personal narratives in the same direction; a voice-preserving instruction reduced the average effect by about a third.",
+    "data": "Mean |d| fell from 1.11 (improve) to 0.76 (preserve voice), a 32% cut; direction agreement 85%. Generic rewriting cut contraction density 31% and first-person pronouns 9%, raised commas 67% and dashes 326%. Pronoun and function-word drift fell only 10 to 15% under the voice instruction.",
+    "limits": "Single-author preprint under review. Counts of style markers; no reader or author judged whether the voice survived. Short texts."
+   },
+   {
+    "key": "H-13",
+    "finding": "In a study that offered an LLM to one randomized arm, participants who generated most of their essay with it rated it less creative and less in their own voice than controls did, with similar satisfaction.",
+    "data": "Less in own voice t(69)=5.799, p<0.001; less creative t(69)=2.110, p=0.0385. Neutral stances rose 68.9% relative to control (p<0.036). 28 of 55 with access used it lightly or not for generation, and resembled controls.",
+    "limits": "The paper calls this a randomized trial, but the heavy-use contrast compares self-selected users with controls, so causation is not established. Stance was labeled by a model. Preprint."
+   },
+   {
+    "key": "H-23",
+    "finding": "After twelve rounds of translation and back-translation, a little over half of the source facts were still supported, and hedges declined in most runs while words of attribution rose in all.",
+    "data": "57% of source facts supported at round 12; hedges fell in 13 of 17 runs; evidential markers rose in 17 of 17. Outputs were 1 to 57% shorter.",
+    "limits": "Translation, not editing, so the size of the loss does not transfer. Support was judged by a model."
+   },
+   {
+    "key": "H-11",
+    "finding": "Professional writers preferred human-edited paragraphs to model-edited ones and both to unedited model text; telling the model exactly where the flaws were did not improve its rewrites.",
+    "data": "Writer-edited ranked first 65% of the time (average rank 1.5); model-edited 1.99, both with writer-marked and with model-detected flaws; unedited 2.51. Agreement Kendall's W = 0.505. Span-level agreement among three writers 0.57.",
+    "limits": "The starting text was written by a model, so this says nothing about editing a person's draft. Judges were writers of the same kind as the editors. Creative and lifestyle paragraphs."
+   }
+  ]
+ },
+ {
+  "id": "T02",
+  "reader": "Head of product who has started using AI to generate ideas for the roadmap",
+  "findings": [
+   {
+    "key": "A-21",
+    "finding": "AI ideas raise the individual result and narrow the collective range.",
+    "data": "One AI idea raised novelty ratings 5.4% (b = 0.207, p = .021). The rise in similarity equaled 10.7% (one idea) and 8.9% (five ideas) of the range seen in human-only stories. Gains were largest for less creative writers.",
+    "limits": "Very short fiction, an early model, online participants. Novelty is as rated by readers."
+   },
+   {
+    "key": "A-22",
+    "finding": "Blind expert reviewers scored LLM ideas higher on novelty than expert-written ideas; model output was highly repetitive.",
+    "data": "Novelty by idea 5.62 (AI) against 4.86 (human), p = .03. Overall score not significantly different. Reviewer agreement 56.1% where chance is 50%. Overall score correlated 0.725 with novelty and 0.097 with feasibility. About 200 of 4,000 generated seed ideas were non-duplicates.",
+    "limits": "One field, one model generation. Human ideas were written within ten days and self-rated as median work. Selected sections read."
+   },
+   {
+    "key": "A-23",
+    "finding": "AI ideas lost far more score between proposal and completed project than human ideas did.",
+    "data": "Overall score fell 1.976 for AI ideas and 0.628 for human ideas (FDR p = .004); novelty fell 1.049 against 0.010. Final scores by idea did not differ significantly (3.406 against 3.968, p = .175).",
+    "limits": "One field, small sample. The authors say they lack power to confirm that human ideas end up better."
+   },
+   {
+    "key": "A-27",
+    "finding": "Switching models does not restore the variety found across people.",
+    "data": "LLM responses matched other LLM responses far more than humans matched other humans, after controls. No sizes seen.",
+    "limits": "Abstract only. Standard creativity tasks, not theses."
+   },
+   {
+    "key": "A-04",
+    "finding": "A hybrid of independent then joint work beats joint work on number and quality of ideas; building on others' ideas adds nothing measurable; self-selection is weak.",
+    "data": "Correlation between generators' own evaluation and independent quality was below 0.2 in the best case. On one of two quality metrics the hybrid advantage was not significant once selection was included.",
+    "limits": "Read in the submitted manuscript, selected sections. Product ideas, not theses."
+   }
+  ]
+ },
+ {
+  "id": "T03",
+  "reader": "Content marketing lead who reports likes and shares to the board every month",
+  "findings": [
+   {
+    "key": "F-03",
+    "finding": "For link-sharing on Twitter, content features alone explained almost none of the variance in cascade size. The poster's past success explained most of what could be predicted.",
+    "data": "Content-only models: R2 well below 0.05. Basic user features: close to 0.2. Adding the user's past success: 0.42 on the full data and 0.48 on the restricted data. Adding content on top did not appreciably improve performance.",
+    "limits": "Content features were coarse (domain, topic, time) and did not measure prose quality. Past success may contain years of good writing. Tweets with links only."
+   },
+   {
+    "key": "F-10",
+    "finding": "In a preregistered audit of Twitter, engagement-based ranking gave readers posts they rated only slightly higher than a chronological feed, and political posts they rated lower.",
+    "data": "Engagement feed against chronological: +0.06 SD in stated preference overall (p = 0.022) and -0.18 SD for political posts (p = 0.005). Anger expressed by authors rose 0.47 SD.",
+    "limits": "Consumer Twitter in 2023, not professional posts. Measures stated preference, not credibility. Read the arXiv version; details in the journal version may differ."
+   },
+   {
+    "key": "F-14",
+    "finding": "Sharing a link did not imply that anyone opened it.",
+    "data": "59% of shared URLs received no click. 2.8 million shares; 9.6 million clicks; 59,088 unique resources.",
+    "limits": "News links in 2015. Clicks observed through one shortener. Located by targeted reading of the full text."
+   },
+   {
+    "key": "D-26",
+    "finding": "Longitudinal data from more than 500 WeChat accounts showed hyperbole and insinuation raising clicks, and an inverted U between the number of clickbait headlines and a publisher's traffic.",
+    "data": "Inverted U-shaped relationship, moderated by publisher age",
+    "limits": "Only the abstract was read. Observational, one platform. No effect size in the abstract."
+   },
+   {
+    "key": "F-01",
+    "finding": "Wording has a detectable association with sharing after author and topic are controlled, but the better version is hard to pick, even in pairs chosen for a large difference.",
+    "data": "Human judges averaged 61.3% on 100 pairs (106 subjects). The classifier reached 66.5% in cross-validation and 65.6% on held-out data. Chance is 50%.",
+    "limits": "Only the top and bottom 5% of pairs by retweet difference were kept, so accuracy on ordinary pairs would probably be lower. Second posts may be sent because the first did badly. Outcome is retweets, on Twitter before 2014."
+   }
+  ]
+ },
+ {
+  "id": "T04",
+  "reader": "Documentation manager planning a rewrite of a long product manual",
+  "findings": [
+   {
+    "key": "E-02",
+    "finding": "Against a conventional manual, a minimalist tutorial led to about 50% more tasks completed successfully, more self-initiated error recovery and fewer manual consultations.",
+    "data": "About 50% more tasks completed successfully on a performance test",
+    "limits": "Bundled treatment; abstract only; old software; proponents of the approach."
+   },
+   {
+    "key": "E-05",
+    "finding": "Instructions that added an explanatory structure for the steps were read faster and recalled better than a bare sequence, and led to better performance assembling another circuit.",
+    "data": "Three experiments; no effect sizes in the abstract",
+    "limits": "Abstract only; assembly tasks; immediate transfer."
+   },
+   {
+    "key": "E-06",
+    "finding": "Adding system information to procedures raised cognitive load during reading, lowered self-efficacy and made the text seem harder. Its performance effect was limited to faster completion of tasks done correctly.",
+    "data": "No numbers in the abstract",
+    "limits": "Abstract only; fictitious machine; immediate use; sample not seen."
+   },
+   {
+    "key": "E-03",
+    "finding": "A review finds a trade-off: instructions that closely resemble the task help initial performance, while more abstract instructions that demand effort help learning and transfer. Fading and combining types can serve both.",
+    "data": "No pooled effect",
+    "limits": "Narrative review, filed under theory because the brief has no class for one; no search protocol or pooling seen."
+   },
+   {
+    "key": "E-23",
+    "finding": "Interviewees avoided printed and online help, citing trouble with navigation, trouble finding a useful search term and disappointing explanations.",
+    "data": "25 interviews; no rates in the abstract",
+    "limits": "Self-report; before current search and AI assistants."
+   }
+  ]
+ },
+ {
+  "id": "T05",
+  "reader": "Head of internal training who measures courses by satisfaction and self-rated understanding",
+  "findings": [
+   {
+    "key": "G-01",
+    "finding": "Within a reader, judged comprehension of texts correlates only weakly with tested comprehension of the same texts.",
+    "data": "502 effects. Non-intervention weighted mean correlation .178 (95% CI .155 to .200), which the authors equate to 54.5% accuracy against a 50% coin toss. Studies with accuracy interventions: .332. Active, delayed interventions such as delayed summary writing helped.",
+    "limits": "The correlation is within a reader across texts, not across drafts of one text averaged over many readers, so it does not show that group ratings are useless for comparing drafts. Accepted manuscript read; accuracy, heterogeneity and analogy sections read closely, not all 69 pages."
+   },
+   {
+    "key": "G-13",
+    "finding": "Laypeople found explanations with jargon more satisfying even though they were harder to comprehend, because they assumed the jargon filled gaps.",
+    "data": "Attempting to generate their own explanation reduced inflated ratings of poor explanations with jargon and improved calibration about ability to explain.",
+    "limits": "Short scientific explanations, laypeople, abstract only. The abstract limits the satisfaction gain to certain conditions, mainly incomplete explanations."
+   },
+   {
+    "key": "G-14",
+    "finding": "After popularized articles, laypeople agreed more with claims and were more confident in their judgments than after expert-directed articles.",
+    "data": "Direction of effects only; the abstract gives no numbers.",
+    "limits": "More confidence is not shown to be wrong confidence here; an easier text may also have been better understood. Abstract only."
+   },
+   {
+    "key": "G-25",
+    "finding": "Restudying prose improved recall after five minutes and confidence, but testing produced better recall after days.",
+    "data": "Restudy led at 5 minutes; prior testing led at 2 days and 1 week, even though repeated study increased confidence.",
+    "limits": "Study behavior rather than text design. Abstract only, no effect sizes seen."
+   },
+   {
+    "key": "I-16",
+    "finding": "Self-rated understanding fell when people had to explain how things work; the illusion was weaker for facts, procedures and narratives.",
+    "data": "Direction only; no effect sizes were read.",
+    "limits": "Mostly laypeople and everyday devices. Extending it to experts in their own field is our inference."
+   }
+  ]
+ },
+ {
+  "id": "T06",
+  "reader": "Analyst who writes forecasts for executives and worries that stating uncertainty looks weak",
+  "findings": [
+   {
+    "key": "F-16",
+    "finding": "Across five experiments, communicating uncertainty about facts produced only a small decrease in trust, mostly for verbal formats.",
+    "data": "Total n = 5,780. The abstract gives no effect sizes.",
+    "limits": "Abstract only. General public and public statistics, not professional peers or claims about one's own product."
+   },
+   {
+    "key": "F-17",
+    "finding": "A review of 48 experiments found that quantified ranges and probabilities had only positive or null effects, while portraying disagreement never had a positive one.",
+    "data": "k = 48, from 8,000 retrievals. Four uncertainty types compared.",
+    "limits": "Abstract only, read through OpenAlex; Crossref lookup failed twice. Vote counting across varied outcomes. Public science topics."
+   },
+   {
+    "key": "F-18",
+    "finding": "Two experiments found that confident witnesses were hurt more by an error than witnesses who had not been confident about it.",
+    "data": "The abstract gives no sample size or effect size.",
+    "limits": "Abstract only. Courtroom scenario. The advantage of caution appears only once the error is known."
+   },
+   {
+    "key": "G-12",
+    "finding": "Simple summaries gave unfamiliar readers a better experience, while the most familiar readers rated versions alike but skipped more sections of the simple one.",
+    "data": "Study 1, least familiar readers, low versus high complexity: ease SMD 1.27, interest SMD 0.80. The most familiar skipped more of the low version (SMD 0.68; study 2 SMD 0.35). The limitations section was the most skipped, 25% of skipped sections; the goals section the least, 13%. In study 3, with information content held closer, the ease and understanding differences overall were not significant.",
+    "limits": "Paid participants. Understanding was self-rated, not tested. Skipping was a click on a question-style section, and mean skipping was low in study 1 (0.113 of 5 sections). The familiar-reader skipping effect did not repeat in the same form in study 3."
+   },
+   {
+    "key": "G-18",
+    "finding": "News reports with caveats were judged more cautious, with no effect on interest or comprehensibility.",
+    "data": "Interest, comprehensibility and judged newsworthiness were unaffected; rejection reasons rarely cited the caveat.",
+    "limits": "Interest was rated, not observed as continued reading, and the caveats were short. Abstract only."
+   }
+  ]
+ },
+ {
+  "id": "T07",
+  "reader": "Operations lead who wants to capture a retiring specialist's knowledge with an AI interviewer",
+  "findings": [
+   {
+    "key": "I-02",
+    "finding": "Surgeons teaching a cricothyrotomy omitted most decision steps; structured prompts recovered some, not all.",
+    "data": "While teaching: 71% (10/14) of clinical knowledge steps, 51% (14/27) of action steps and 73% (3.6/5) of decision steps omitted. In interview: 44% (20/46) of steps unprompted, 66% (31/46) after prompting.",
+    "limits": "Three experts; prompted recall always followed unprompted recall, so extra time and a second pass are confounded with the method; reference list built with the same method."
+   },
+   {
+    "key": "I-07",
+    "finding": "A language-model interviewer told to ask misleading questions and praise the answers produced more false memories than the same questions in a form.",
+    "data": "False memories out of five planted: control 10.8%, survey with misleading questions 21.6%, scripted chatbot 26.8%, generative chatbot 36.4% (vs survey p = .0115; vs scripted p = .0395). At one week the generative figure was 36.8%.",
+    "limits": "The model was instructed to reinforce wrong answers, so this shows what is possible, not how often an ordinary assistant does it. Preprint; video witnesses."
+   },
+   {
+    "key": "I-11",
+    "finding": "With similar violation counts, an AI interviewer failed mainly to follow up on odd or unclear answers and sometimes judged answers approvingly.",
+    "data": "72 guideline violations per AI interview, 64 per human one. AI accounted for 88% of missed follow-ups on surprising or unclear answers and 67% of judging remarks. Humans accounted for 75% of suggesting answers and 94% of listening lapses.",
+    "limits": "Eleven interviews; GPT-4; political topics; student human interviewers."
+   },
+   {
+    "key": "I-14",
+    "finding": "Guidance a model drew from experts' actual tutoring replies narrowed the novice gap more than guidance built from interviews with experts.",
+    "data": "Gap to expert smaller by 0.517 points than with interview-derived guidance (p < .01) on model-scored replies. The advantage lay in caring (0.818, p < .001); usefulness did not differ (p = .646).",
+    "limits": "Outcomes scored by a language model, checked against tutors; preprint; the interview arm rests on four experts; elementary math tutoring."
+   },
+   {
+    "key": "I-12",
+    "finding": "Respondents confirmed incorrect labels a chatbot offered more often than they should have.",
+    "data": "Probed answers were more detailed and informative, at a slight cost to respondent experience. Authors report inflated false positives in live coding, attributed partly to acquiescence.",
+    "limits": "Survey coding categories, not professional claims; part of the error was the model over-labeling."
+   }
+  ]
+ },
+ {
+  "id": "T08",
+  "reader": "Engineering manager with junior staff who use AI assistants every day",
+  "findings": [
+   {
+    "key": "I-22",
+    "finding": "Students with an ordinary chat assistant did better in practice and worse on a later exam without it; a hint-giving version avoided most of the harm.",
+    "data": "Practice grades +48% (plain) and +127% (tutor). Unassisted exam 17% lower with the plain assistant; tutor version statistically indistinguishable from control.",
+    "limits": "Mathematics, not writing; the tutor removed harm and did not add learning. A 2025 correction concerns an affiliation only."
+   },
+   {
+    "key": "I-24",
+    "finding": "People who practiced rewriting with AI later wrote better letters alone than people who practiced alone; merely seeing the AI example worked as well.",
+    "data": "Test the same day d = .38 against unaided practice; one day later d = .41 (87% returned). Against feedback from professional editors d = .20. Seeing an AI example without editing it equaled AI practice (d = .03, n.s.).",
+    "limits": "Not peer reviewed; one formulaic genre; scored mainly by GPT-4o (r = .70 with two human raters); one day is the longest delay."
+   },
+   {
+    "key": "I-26",
+    "finding": "After about ten minutes with an AI assistant, people solved fewer problems alone; losses concentrated among those who asked for answers.",
+    "data": "Fractions: solve rate .57 vs .74 (d = -0.45); replication .71 vs .77 (d = -0.20). Skipping rose in the first study and not significantly in the replication (p = .239).",
+    "limits": "Not writing; immediate test only; usage type was chosen by participants, so that contrast is correlational."
+   },
+   {
+    "key": "I-28",
+    "finding": "Detection in colonoscopies done without AI fell after centers introduced AI.",
+    "data": "Adenoma detection 28.4% before, 22.4% after (difference -6.0 points, 95% CI -10.5 to -1.6).",
+    "limits": "Before-and-after, not randomized; perceptual task far from writing."
+   },
+   {
+    "key": "I-29",
+    "finding": "People using AI on reasoning problems improved and also overrated their scores.",
+    "data": "Scores about 3 points above a norm population; self-estimates about 4 points too high. Higher AI literacy went with less accurate self-assessment.",
+    "limits": "Compared with norms, not a randomized control; logic, not writing."
+   }
+  ]
+ },
+ {
+  "id": "T09",
+  "reader": "Founder of a small software company about to pay for copy testing",
+  "findings": [
+   {
+    "key": "D-05",
+    "finding": "A vendor meta-analysis found suggestive call-to-action wording had a mean effect of -0.3% on revenue per visitor, and 90% of all experiments changed revenue by less than 1.2% in either direction.",
+    "data": "Mean effect on revenue per visitor (95% interval): calls to action -0.3% (-0.6, 0.0), n=172; landing page -0.3% (-0.9, 0.3), n=55; buttons -0.2% (-0.4, 0.1), n=197; scarcity 2.9% (2.3, 3.6), n=125; social proof 2.3% (1.7, 2.9), n=119; urgency 1.5% (0.7, 2.3), n=119",
+    "limits": "The vendor sells the scarcity and social-proof treatments that did best. Not peer reviewed, though the method was assured by PwC. Short-term consumer revenue. Uplift applies to exposed visitors only. Says nothing on trust or whether cues were true. Paper opened in full; the relevant sections were read, not every page."
+   },
+   {
+    "key": "D-06",
+    "finding": "Kohavi and Chen report that success rates of about 10 to 20% are most common, so a 0.05 threshold yields many false positives.",
+    "data": "Success rates of about 10 to 20% are most common; a 3% conversion improvement from one experiment is described as cause for celebration",
+    "limits": "Only the abstract was read. Covers all product changes, not copy alone."
+   },
+   {
+    "key": "D-07",
+    "finding": "Across 25 large field experiments the median confidence interval on advertising ROI was over 100 percentage points wide; informative tests can need more than 10 million person-weeks.",
+    "data": "25 experiments; median ROI interval over 100 points; coefficient of variation of sales about 10",
+    "limits": "Only the abstract was read."
+   },
+   {
+    "key": "D-08",
+    "finding": "eBay field experiments found brand-keyword ads had no measurable short-term benefit and average returns on other keywords were negative.",
+    "data": "Returns a fraction of non-experimental estimates; new and infrequent users were positively influenced",
+    "limits": "Only the abstract was read. A very well-known brand; an unknown firm may gain from being found."
+   },
+   {
+    "key": "D-10",
+    "finding": "Fifty-nine experiments on 49 political ads with 34,000 people found small average effects and little variation by message, sender, receiver or context.",
+    "data": "49 ads, 59 experiments",
+    "limits": "Only the abstract was read. Political attitudes toward known candidates differ from evaluating an unknown vendor."
+   }
+  ]
+ },
+ {
+  "id": "T10",
+  "reader": "Communications director deciding whether to disclose AI assistance in company writing",
+  "findings": [
+   {
+    "key": "B-01",
+    "finding": "Human-written press releases edited toward verbose language and rare or long words drew more AI suspicion, and suspicion was strongly associated with lower quality ratings and lower hiring likelihood.",
+    "data": "Experiment 1: suspicion predicted quality (p<0.001). Style itself was not significant for overall quality once suspicion was controlled (p=0.060) but was for content quality (p=0.005). Hiring likelihood about 70 to 80 of 100 when AI was not suspected, about 40 when heavily suspected. In Experiment 2 only writing style affected suspicion (p<0.001).",
+    "limits": "Style was randomized; suspicion was measured, so the suspicion-to-quality link is associational and could run from low quality to suspicion. The style manipulation bundled verbosity with rare words. One genre. Read by targeted section, not end to end."
+   },
+   {
+    "key": "B-04",
+    "finding": "Across thirteen experiments, actors who disclose AI use are trusted less than those who do not, although exposure by a third party costs more.",
+    "data": "13 experiments; penalty attenuated but not eliminated among evaluators with favorable technology attitudes; the negative effect is comparatively weaker than that of third-party exposure.",
+    "limits": "Trust in the discloser, not in a specific text. Abstract only; methods and secondary results not inspected."
+   },
+   {
+    "key": "B-05",
+    "finding": "Non-expert readers could not tell AI poems from human poems and rated the AI poems higher overall, while being told a poem was AI-generated lowered ratings.",
+    "data": "Accuracy 46.6%. AI poems rated higher in overall quality (mean difference 1.045 on 7 points, d = 0.671). Told-AI framing lowered quality (difference -0.814, d = -0.508).",
+    "limits": "Famous poems, some centuries old, are hard for non-experts; imitations are easier by construction. Not evidence about expert or repeated reading. Read by targeted section, not end to end."
+   },
+   {
+    "key": "B-29",
+    "finding": "In an 11-country experiment that crossed actual and stated authorship, AI-generated blogs were rated marginally lower and disclosure offset the difference, with no effect on stated engagement.",
+    "data": "Both effects marginal (p<0.1); no effect on likelihood of engaging. Readers preferred slightly more technical summaries.",
+    "limits": "Weak statistical evidence; stated engagement. Abstract only; methods and secondary results not inspected."
+   },
+   {
+    "key": "B-03",
+    "finding": "AI-generated empathic responses labeled as human were rated more empathic and supportive than the same kind of responses labeled as AI, and uninstructed belief that AI had helped also reduced perceived empathy.",
+    "data": "Nine studies; n = 6,282; effects driven mainly by responses emphasizing emotional sharing and care.",
+    "limits": "Tests label and belief, so it does not show that warm wording itself harms. Abstract only; methods and secondary results not inspected."
+   }
+  ]
+ },
+ {
+  "id": "T11",
+  "reader": "Instructor who opens every lesson with a story to keep attention",
+  "findings": [
+   {
+    "key": "E-11",
+    "finding": "Narrative texts beat expository texts on memory and comprehension overall. Among studies that controlled content the estimate was similar, with an interval that included zero.",
+    "data": "Overall g = .55 (.31 to .79); memory .72 (.43 to 1.01); comprehension .48 (.21 to .75); content controlled .57 (-.13 to 1.27, 42 effects); I2 = 98%; Egger test significant overall",
+    "limits": "Very high heterogeneity; signs of publication bias for memory; no lookup or task outcomes."
+   },
+   {
+    "key": "G-02",
+    "finding": "Informative narratives were less or not at all beneficial to comprehension compared with expository texts and often led to more overestimation.",
+    "data": "Two experiments. More overestimation in predictions, postdictions and response confidence with the narratives; in Experiment 2 this appeared especially for readers lower in need for cognition, who were more transported.",
+    "limits": "Two small student samples and one kind of enriched text. Abstract only; effect sizes not seen."
+   },
+   {
+    "key": "C-20",
+    "finding": "Passages with seductive details led to fewer main ideas recalled and fewer transfer solutions; highlighting, objectives and signaling did not fix it.",
+    "data": "Experiment 4: harm greater with details at the beginning and reduced at the end. No effect sizes in the abstract.",
+    "limits": "Abstract only. Learning from short science passages, not essays or news."
+   },
+   {
+    "key": "G-05",
+    "finding": "Marking seductive details as thematically independent mitigated, and possibly offset, their harm to transfer.",
+    "data": "Colored boxes declared thematically independent reduced the transfer cost. Adding a statement of irrelevance made no significant difference. Digressions partly helped learning indirectly by raising interest.",
+    "limits": "One text, one student sample, abstract only. The abstract hedges: mitigated and possibly even offset."
+   },
+   {
+    "key": "M-21",
+    "finding": "Narrative structure left readers better informed than the inverted pyramid, but appreciation was lower, across age groups.",
+    "data": "Random assignment to structure; sample and effect sizes not in the abstract",
+    "limits": "Whole-article reading in an experiment; people who leave after two sentences are not represented. Abstract only."
+   }
+  ]
+ },
+ {
+  "id": "T12",
+  "reader": "Quality lead about to add a mandatory checklist to every document review",
+  "findings": [
+   {
+    "key": "H-05",
+    "finding": "Across randomized trials, adding a statistical reviewer improved the final manuscript, while a checklist did not and training did not improve review reports.",
+    "data": "Statistical reviewer, 2 comparisons: SMD 0.58 (95% CI 0.19 to 0.98). Checklists, 2 comparisons: no improvement in the final manuscript. Training, 5 comparisons: no improvement in the review report.",
+    "limits": "Only two trials each for the statistical reviewer and the checklist. Quality is rater-judged; biomedical papers only."
+   },
+   {
+    "key": "E-17",
+    "finding": "Introducing surgical safety checklists in Ontario hospitals was not associated with significant reductions in mortality or complications.",
+    "data": "Death 0.71% to 0.65%, odds ratio 0.91 (0.80 to 1.03); complications 3.86% to 3.82%, odds ratio 0.97 (0.90 to 1.03)",
+    "limits": "Before and after design; three-month windows; actual checklist use not reported in the abstract; medical setting."
+   },
+   {
+    "key": "H-07",
+    "finding": "Student writers revised mainly at the word level, while experienced adults described their first aim as finding the shape of the argument and their second as the reader, with wording left to later cycles.",
+    "data": "Case study coding four operations (deletion, substitution, addition, reordering) at four levels (word, phrase, sentence, theme), with three interviews per writer. Students rarely used reordering or addition.",
+    "limits": "Compares groups that differ in much more than revision. No text-quality outcome was tested, so it cannot show that revising like an expert improves the text. The scanned copy has text-recognition noise."
+   },
+   {
+    "key": "H-01",
+    "finding": "A package of largely unspecified journal editing between acceptance and publication was associated with better readability and reporting, but almost none of the evidence is randomized.",
+    "data": "32 studies of technical editing, 3 of them randomized; 66 surveys of reference accuracy. Readability improved in 2 studies, reporting quality in 2, mixed results in 1. Median citation error rate 38%; median quotation error rate 20%.",
+    "limits": "Search ended in 2007. The editing package is unspecified. Biomedical papers only. Outcomes are properties of text, not reader comprehension."
+   },
+   {
+    "key": "A-25",
+    "finding": "Trying a question cheaply predicted a new effect about as well as critique plus forecasting; a standard checklist did no better than chance.",
+    "data": "AUROC: critique and forecast 0.684 (95% CI 0.59 to 0.78), screening pilot 0.712, FINER checklist 0.514, random scores 0.550. New-effect rates: plain prompting 28%, distant-field transfer 27%, gap mapping from abstracts 8%.",
+    "limits": "Single-author preprint, not peer reviewed; abstract only. One narrow field where pilots take minutes. Models did the judging."
+   }
+  ]
+ }
+]

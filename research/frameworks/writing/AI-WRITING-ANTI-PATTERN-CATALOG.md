@@ -54,7 +54,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 
 ### 4. Care that nobody felt
 
-**Symptom.** A message declares understanding and names nothing the recipient went through. **Mechanism.** Warmth is applied as a tone setting. **Harm.** People rated empathic responses lower when they were attributed to AI, and suspecting unlabeled help had a similar effect {{B-03}}. Those studies changed who the reader thought was speaking. They did not show that warm wording itself fails.
+**Symptom.** A message declares understanding and names nothing the recipient went through. **Mechanism.** Warmth is applied as a tone setting. **Harm.** People rated empathic responses lower when they were attributed to AI, and suspecting that AI had helped a human-labeled reply lowered ratings too {{B-03}}. Those studies changed who the reader thought was speaking. They did not show that warm wording itself fails.
 
 **When the form is right.** When a real person means it. In grief, "I am so sorry" needs no supporting data.
 
@@ -111,7 +111,7 @@ All examples describe one invented library, and all use only these facts. A "bef
 
 ### 9. The position that evaporates
 
-**Symptom.** A recommendation becomes a survey of considerations. **Mechanism.** Models lean toward balance, and each revision softens the stance a little. **Harm.** Heavy model use came with nearly 70% more essays that took no side, and those writers were as satisfied as anyone {{B-18}}. The author loses a view without noticing. The effect on readers was not measured.
+**Symptom.** A recommendation becomes a survey of considerations. **Mechanism.** Models lean toward balance, and each revision softens the stance a little. **Harm.** Heavy model use came with nearly 70% more essays that took no side, and those writers reported no less satisfaction {{B-18}}. The author loses a view without noticing. The effect on readers was not measured.
 
 **When the form is right.** When the evidence really is divided, say so and name what would decide it.
 

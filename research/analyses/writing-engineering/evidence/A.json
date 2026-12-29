@@ -650,5 +650,28 @@
       "WE-162",
       "WE-170"
     ]
+  },
+  {
+    "key": "A-29",
+    "title": "Missing requirements make model output fragile, and listing every requirement is not a dependable cure",
+    "claim": "Underspecified prompts regress more often across model or prompt changes, while specifying everything does not consistently help.",
+    "source_title": "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts",
+    "source_author": "Chenyang Yang; Yike Shi; Qianou Ma; Michael Xieyang Liu; Christian Kästner; Tongshuang Wu",
+    "source_uri": "https://arxiv.org/abs/2505.13360",
+    "doi": "10.48550/arXiv.2505.13360",
+    "source_date": "2025-05-19",
+    "study_class": "model-evaluation",
+    "access": "abstract",
+    "population": "LLM prompts with stated and unstated requirements",
+    "data": "Models inferred unspecified requirements 41.1% of the time; underspecified prompts were twice as likely to regress; requirements-aware optimization improved performance 4.8% on average over baselines.",
+    "interpretation": "Earlier published work already covers the general idea behind Candidate C in the handbook, and warns against turning it into longer prompts.",
+    "limitations": "Abstract only (version 3). Application prompts, not writing briefs; no human readers.",
+    "counterevidence": "Clarifying is not the same as adding every requirement; the study limits the second.",
+    "confidence": "medium",
+    "retrieved": "2026-12-29",
+    "labels": [
+      "WE-164",
+      "WE-168"
+    ]
   }
 ]

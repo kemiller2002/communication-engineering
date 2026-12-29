@@ -41,9 +41,9 @@ People should also take a break after serious preparation; the average benefit i
 
 ## Analogies: near first, and say where they break
 
-Common advice says to borrow from distant fields. On one innovation platform, ideas drawn from nearer sources were more likely to be shortlisted by experts {{A-05}}. Start with a neighboring field and accept an analogy only if you can state its mechanism, its limit and a prediction that could fail.
+On one innovation platform, ideas drawn from nearer sources were more likely to be shortlisted by experts {{A-05}}. Start with a neighboring field and accept an analogy only if you can state its mechanism, its limit and a prediction that could fail.
 
-Here is one that passes. A quality check built from the same checklist as the work it grades resembles an acceptance test written by the programmer who wrote the code. In both, whatever the author forgot is missing twice. The likeness breaks at correction: the programmer eventually sees production fail, while a document may never report back. It predicts that an answer key written by someone who has never seen the checklist will show a smaller advantage for the checklist. If not, discard the analogy.
+Here is one that passes. A quality check built from the same checklist as the work it grades resembles an acceptance test written by the programmer who wrote the code. In both, whatever the author forgot is missing twice. The likeness breaks at correction: the programmer eventually sees production fail, while a document may never report back. It transfers only where one source shaped both the work and the check. It predicts that an answer key written by someone who has never seen the checklist will show a smaller advantage for the checklist. If not, discard the analogy.
 
 ## Comparing candidate ideas
 
@@ -58,7 +58,7 @@ The rubric therefore starts with two gates. *Support:* does the ledger hold evid
 | Explanatory power | Restates the result | Says why results differ, and could be wrong |
 | Usefulness | Nothing changes | A decision changes, and you can name it |
 
-Record surprise in a separate column, unscored, as a reminder to check harder. Davis argued that interesting theories deny something their audience assumes {{A-10}}. That helps you find the assumption. It does not show the assumption is false. If you cannot name someone who acts on the belief you are attacking, the piece is posturing. The rubric is `house-preference` built on these warnings. Nobody but its author has used it.
+Record surprise in a separate column, unscored, as a reminder to check harder. Davis argued that interesting theories deny something their audience assumes {{A-10}}, which does not make the assumption false. If you cannot name someone who acts on the belief you are attacking, the piece is posturing. The rubric is `house-preference` built on these warnings. Nobody but its author has used it.
 
 ## Worked example: three theses from our own results
 
@@ -73,17 +73,17 @@ The material is five small experiments in this repository, each comparing an ord
 | Readers of the guided versions would decide better. | Speculation; no reader took part |
 | A manager sends "write an update to leadership" with no decision named. | Hypothetical scenario |
 
-**Candidate A: "Writing guidance doubles the quality of an unclear brief."** Rejected at the support gate. The arithmetic of Experiment 04 is right, but the score counted missing items noticed, and the guided response had been given a list that covers nearly all of them. Asking whether the result could have come out otherwise is what exposed this. Experiment 05, at 6.5 against 10, was not a doubling either.
+**Candidate A: "Writing guidance doubles the quality of an unclear brief."** Rejected at the support gate. The score counted missing items noticed, and the guided response had been given a list that covers nearly all of them. Asking whether the result could have come out otherwise is what exposed this. Experiment 05, at 6.5 against 10, was not a doubling either.
 
-**Candidate B: "Modern models no longer need writing guidance."** Rejected at the support gate, though it was the most quotable of the three. It rests on three ties at full marks. A test on which both sides score the maximum cannot show that guidance is useless, only that the test had no room to show a benefit. Guidance could have lost those tests, but it could not have won them.
+**Candidate B: "Modern models no longer need writing guidance."** Rejected at the support gate, though it was the most quotable. It rests on three ties at full marks. A test on which both sides score the maximum cannot show that guidance is useless, only that the test had no room to show a benefit. Guidance could have lost those tests, but it could not have won them.
 
-**Candidate C: "Fix the request before you tune the writing instructions."** Chosen. In these tests, guidance made no measured difference when the request held the facts and decisions, and it changed what got noticed when they were missing. I score it 2 for specificity, 1 for nonobviousness, since any experienced editor knows it although many buyers of AI tools act otherwise, 1 for explanatory power and 2 for usefulness: the manager spends the next hour on a request form instead of a style prompt. It is a synthesis, not a discovery, and it must carry its limits: one model, two incomplete tasks, a key close to the treatment and no readers.
+**Candidate C: "Fix the request before you tune the writing instructions."** Chosen, after the prior search cut it down. In these tests, guidance made no measured difference when the request held the facts and decisions, and it changed what got noticed when they were missing. But the general point is in print: an earlier study found that underspecified prompts are fragile, and that specifying every requirement does not consistently help {{A-29}}. So the piece must credit that work, and "fix" has to mean settling the open decisions, not lengthening the prompt. I score it 2 for specificity, 1 for nonobviousness, 1 for explanatory power and 2 for usefulness, since the manager spends the next hour on the request instead of the style prompt. It is a synthesis with narrow limits: one model, two incomplete tasks, a key close to the treatment and no readers.
 
 The thesis changes the opening.
 
 > **Before:** Clear communication has never mattered more. As teams adopt AI, our research shows that structured guidance can dramatically improve results.
 
-> **After:** We gave an AI model writing guidance in five tasks. In three, the request already said everything it needed to, and the guidance changed no score. In the other two, the request left open such things as which readers it was for. The guided version noticed every gap we had listed, and the ordinary one missed about half. Look at your requests before you buy a better prompt. We have not yet tested whether readers benefit.
+> **After:** We gave an AI model writing guidance in five tasks. In three, the request already said everything it needed to, and the guidance changed no score. In the other two, the request left open such things as which readers it was for. The guided version noticed every gap we had listed, and the ordinary one missed about half. Look at your requests before you buy a better prompt. Whether readers benefit is untested.
 
 ## Questions worth a study
 
@@ -95,9 +95,9 @@ Likewise, distant analogies may be worse, or only harder to map. Give half the p
 
 Stop if no candidate passes both gates, if the best one scores 0 on usefulness, or if the piece would say what its audience already says. A second review asks four questions of a finished draft: what does it add, where did that come from, who would act on it, and what would be lost if we did not publish? Four weak answers mean stop, however good the sentences are.
 
-Stopping should be useful to the person who asked. For Candidate A it would read: "I would not write this one. The title promises better briefs, and our scores count items noticed. Ten readers per version, deciding from each brief, would let us say it or drop it. Until then I can offer a 60-word note on what we saw." Do not apply the rule to routine notices. A maintenance announcement owes its reader accuracy, not a thesis.
+Stopping should be useful to the person who asked. For Candidate A it would read: "I would not write this one. The title promises better briefs, and our scores count items noticed. A test with readers deciding from each brief would tell us. Until then I can offer a 60-word note on what we saw." Do not apply the rule to routine notices. A maintenance announcement owes its reader accuracy, not a thesis.
 
-One cost falls outside any single piece. Writers given AI story ideas produced stories that readers rated as better and that resembled one another more {{A-21}}. Starting from your own ledger is the practical defense.
+Writers given AI story ideas produced stories that readers rated as better and that resembled one another more {{A-21}}. Starting from your own ledger is the practical defense.
 
 ## The weakest claim here
 

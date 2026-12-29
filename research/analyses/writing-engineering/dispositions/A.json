@@ -61,10 +61,11 @@
     "status": "partially-investigated",
     "artifacts": [
       "research/frameworks/writing/ENGINEERING-ORIGINAL-THOUGHT-HANDBOOK.md",
+      "A-29",
       "A-P1",
       "A-P2"
     ],
-    "finding": "Three thesis candidates were derived from this repository's experiments, and checking the answer key ruled one out.",
+    "finding": "Three thesis candidates were derived from this repository's experiments, and checking the answer key and prior work ruled out one and narrowed another.",
     "gap": "All candidates come from one small body of results; none has been read by its intended audience.",
     "next": "Repeat with a second set of findings and an outside reviewer."
   },

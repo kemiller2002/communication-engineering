@@ -1,0 +1,243 @@
+[
+ {
+  "key": "C-P1",
+  "name": "Main-clause caveat",
+  "purpose": "Make sure that readers weigh the fact that could change their decision",
+  "problem": "Costs and exceptions hide in although, when and which clauses",
+  "audience": "Decision-makers and reviewers",
+  "genres": [
+   "report",
+   "decision memo",
+   "status update",
+   "product documentation"
+  ],
+  "mechanism": "Readers question what a sentence asserts more than what it presupposes or subordinates",
+  "structure": "List the facts that could reverse the decision. Give each one a main clause with a responsible subject. Leave background subordinate.",
+  "example": "Hypothetical: \"The clinic sent 4,100 reminder texts in May, and missed appointments fell from 18 to 12 percent. It also sent 340 of those texts to wrong numbers.\"",
+  "counterexample": "\"In May, when 340 of the 4,100 reminder texts went to wrong numbers, missed appointments fell from 18 to 12 percent.\"",
+  "failure_conditions": "Fails when every fact is promoted and hierarchy disappears, or when the caveat is trivial and the emphasis misleads in the other direction",
+  "evidence": [
+   "C-08",
+   "C-09"
+  ],
+  "contradictory_evidence": [
+   "C-10"
+  ],
+  "contradictory_note": "Practitioner advice locates emphasis at the end of the sentence; the one relevant control found no position effect.",
+  "maturity": "conjecture",
+  "outcome_measures": [
+   "Unprompted mention of the caveat",
+   "Change in decision when the caveat is material"
+  ],
+  "dependencies": [
+   "A list of decision-changing facts"
+  ],
+  "validation": "Matched memos crossing clause rank with position; kill it if rank does not change unprompted mention of the caveat."
+ },
+ {
+  "key": "C-P2",
+  "name": "Dull twin",
+  "purpose": "Stop a well-made line from outrunning its support",
+  "problem": "Rhyme, balance and rhythm raise perceived truth without evidence",
+  "audience": "Writers and editors of persuasive or summary lines",
+  "genres": [
+   "speech",
+   "tagline",
+   "executive summary",
+   "essay"
+  ],
+  "mechanism": "A flat paraphrase removes the sound and exposes the claim",
+  "structure": "Write the line. Write the dullest true version beside it. If you would not sign the dull version, delete both.",
+  "example": "Line: \"It now lends more and sees fewer people.\" Twin: \"Loans rose 9 percent and visits fell 21 percent.\" The twin supports the line. (Hypothetical library.)",
+  "counterexample": "\"What it lost in footsteps it found in pages.\" Twin: \"The rise in loans makes up for the fall in visits.\" No fact supports the twin.",
+  "failure_conditions": "Fails when the writer checks the twin for style, not support, or when the meaning lies in the form, as in poetry",
+  "evidence": [
+   "C-01",
+   "C-02",
+   "C-03",
+   "C-04",
+   "C-05"
+  ],
+  "contradictory_evidence": [
+   "C-05"
+  ],
+  "contradictory_note": "Patterned lines can also be less persuasive when only some features are present.",
+  "maturity": "conjecture",
+  "outcome_measures": [
+   "Unsupported claims found per draft",
+   "Reader rating of claim strength against evidence strength"
+  ],
+  "dependencies": [
+   "Access to the evidence behind the line"
+  ],
+  "validation": "Editors review drafts with and without the twin step; kill it if the number of unsupported claims removed does not rise."
+ },
+ {
+  "key": "C-P3",
+  "name": "Earned reversal",
+  "purpose": "Use antithesis to show a real relation between two facts",
+  "problem": "Balanced pairs invent a second half to complete the pattern",
+  "audience": "General readers",
+  "genres": [
+   "essay",
+   "speech",
+   "narrative nonfiction",
+   "report"
+  ],
+  "mechanism": "The reversal compresses two relations that the text has shown or is about to show",
+  "structure": "State or narrate both halves. Then compress them once, at the hinge.",
+  "example": "Hypothetical: \"The audit was meant to find the missing invoices. It found the missing auditor.\" Both events have been reported.",
+  "counterexample": "\"We do not just build software; we build trust.\"",
+  "failure_conditions": "Fails when the facts are lopsided, when it recurs in one piece, or when one half is a straw man",
+  "evidence": [
+   "C-04",
+   "C-29",
+   "C-28"
+  ],
+  "contradictory_evidence": [
+   "C-04"
+  ],
+  "contradictory_note": "One of four experiments did not show the accuracy effect, and the effect itself is a reason for caution.",
+  "maturity": "practitioner",
+  "outcome_measures": [
+   "Correct restatement of both relations",
+   "Rated fairness"
+  ],
+  "dependencies": [
+   "C-P2"
+  ],
+  "validation": "Readers restate the relation after an earned reversal or a plain pair; kill it if restatement is worse with the reversal."
+ },
+ {
+  "key": "C-P4",
+  "name": "Mapped analogy with a check",
+  "purpose": "Explain an unfamiliar mechanism without creating false confidence",
+  "problem": "Analogies feel like understanding whether or not they map",
+  "audience": "Newcomers to a mechanism",
+  "genres": [
+   "technical explanation",
+   "science writing",
+   "onboarding"
+  ],
+  "mechanism": "A shared relation lets the reader predict behavior; a question tests whether the prediction holds",
+  "structure": "Literal account. Comparison of relations. Where it stops. One question that the comparison alone cannot answer.",
+  "example": "\"A request keeps its connection as a diner keeps a table. The comparison stops at size: every connection serves one request, however small. What happens to waiting requests if one query never returns?\"",
+  "counterexample": "\"The connection pool is the beating heart of your application.\"",
+  "failure_conditions": "Fails for experts who know the term, when the source domain is unfamiliar, or when the literal account is already short",
+  "evidence": [
+   "C-18",
+   "C-15",
+   "C-19"
+  ],
+  "contradictory_evidence": [
+   "C-16",
+   "C-18"
+  ],
+  "contradictory_note": "Analogy raised overconfidence in children, and a famous framing effect did not survive a neutral control.",
+  "maturity": "conjecture",
+  "outcome_measures": [
+   "Transfer question score",
+   "Confidence minus accuracy"
+  ],
+  "dependencies": [
+   "A correct literal account"
+  ],
+  "validation": "Three arms: literal, analogy, analogy with limit and question. Kill it if calibration is no better than the plain analogy."
+ },
+ {
+  "key": "C-P5",
+  "name": "Evidence-borne restraint",
+  "purpose": "Let grave facts act without instruction in how to feel",
+  "problem": "Emotional adjectives replace the particulars that would justify them",
+  "audience": "Readers of testimony, reports and difficult news",
+  "genres": [
+   "narrative nonfiction",
+   "memorial",
+   "investigative report"
+  ],
+  "mechanism": "Verifiable particulars supply the inference; the missing comment leaves it to the reader",
+  "structure": "Name, date, place, act. A source the skeptic accepts. Stop before the interpretation.",
+  "example": "Hypothetical: \"The plant closed on Friday after 31 years, and 212 people lost their jobs. Before they left, the last shift swept the floor.\"",
+  "counterexample": "\"It was a heartbreaking Friday as the plant tragically closed.\"",
+  "failure_conditions": "Fails when the reader lacks the context to infer, when silence could be read as indifference, or when the detail is private and used without leave",
+  "evidence": [
+   "C-27",
+   "C-32",
+   "C-33"
+  ],
+  "contradictory_evidence": [],
+  "contradictory_note": "No direct test on nonfiction was found; the experiment concerns a fictional narrator.",
+  "maturity": "conjecture",
+  "outcome_measures": [
+   "Inference named by readers without prompting",
+   "Rated sincerity",
+   "Factual recall"
+  ],
+  "dependencies": [
+   "Consent and sourcing for the detail"
+  ],
+  "validation": "Same facts with and without evaluative adjectives, for nonfiction readers; kill it if inference and sincerity do not improve."
+ },
+ {
+  "key": "C-P6",
+  "name": "Relevance gate for vivid detail",
+  "purpose": "Keep the memory advantage of concreteness without the learning cost of digression",
+  "problem": "Openings and asides that interest readers in something else",
+  "audience": "Learners and readers new to a subject",
+  "genres": [
+   "tutorial",
+   "explanatory article",
+   "training"
+  ],
+  "mechanism": "Concrete instances of the mechanism support the right schema; irrelevant ones may prime the wrong one",
+  "structure": "For each vivid detail, name the main idea it instantiates. No idea, no detail. If it must stay for pleasure, mark it as an aside.",
+  "example": "A lesson on candles that opens with a fluted candle guttering, because the gutter shows what the air current does.",
+  "counterexample": "A lesson on candles that opens with the shipwreck from which an old candle was recovered.",
+  "failure_conditions": "Fails in essays and literary work, where digression can be the subject, and when motivation to read at all is the obstacle",
+  "evidence": [
+   "C-19",
+   "C-20",
+   "C-21",
+   "C-31"
+  ],
+  "contradictory_evidence": [
+   "C-21"
+  ],
+  "contradictory_note": "Sources disagree on whether an unavoidable aside does less harm at the start or the end; signaling helped in one recent study and not in an older one.",
+  "maturity": "human-causal",
+  "outcome_measures": [
+   "Recall of main ideas",
+   "Transfer"
+  ],
+  "dependencies": [
+   "A stated learning goal"
+  ],
+  "validation": "Replicate with adult readers of workplace tutorials; kill it for that genre if transfer does not differ."
+ },
+ {
+  "key": "C-P7",
+  "name": "Final pass aloud",
+  "purpose": "Catch residual errors before release",
+  "problem": "Writers read what they meant, not what is there",
+  "audience": "Writers who can comfortably read aloud",
+  "genres": [
+   "any"
+  ],
+  "mechanism": "Speaking may force attention to each word; the cause has not been established",
+  "structure": "After the structure is settled, read the whole text aloud and mark every correction before fixing any.",
+  "example": "Read the finished memo aloud and mark each missing word, wrong word and agreement slip.",
+  "counterexample": "Reading aloud at the first draft, polishing sentences that the next revision deletes.",
+  "failure_conditions": "Fails for long documents under time pressure, for writers for whom speech is not accessible or easy, and for notation-heavy text",
+  "evidence": [
+   "C-26"
+  ],
+  "contradictory_evidence": [],
+  "contradictory_note": "Evidence covers typos, grammar and word choice in texts written by others, not rhythm or tone.",
+  "maturity": "human-causal",
+  "outcome_measures": [
+   "Errors found per thousand words"
+  ],
+  "dependencies": [],
+  "validation": "Compare aloud, silent and text-to-speech passes on the writer's own draft; kill it if text-to-speech or silent review finds as many errors."
+ }
+]

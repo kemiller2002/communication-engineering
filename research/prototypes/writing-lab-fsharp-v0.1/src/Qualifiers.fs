@@ -28,6 +28,9 @@ let render placement (d: Doc) =
 
 let targets = [ "summary", "a summary of at most 90 words"; "post", "a LinkedIn post of at most 120 words" ]
 
+/// EX-W5b: no room for every condition.
+let hardTargets = [ "sentence", "a single sentence of at most 25 words"; "headline", "a headline of at most 12 words" ]
+
 let plain target (d: Doc) source = $"Turn this report into {target} for {d.Reader}. Return only the text.\n\n{source}"
 
 let ledger target d source =

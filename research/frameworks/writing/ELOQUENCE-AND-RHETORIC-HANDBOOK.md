@@ -5,11 +5,11 @@ status: draft
 
 # Eloquence and rhetoric handbook
 
-Before you polish a sentence, decide what you want the polish to buy. The best-measured rhetorical devices raise how much readers like a sentence, how well they remember it, or how true it seems. Few have been shown to raise how well readers understand it, and several lower understanding while raising belief. So eloquence is a loan against the facts. This handbook says which devices are worth borrowing, what each costs, and when to refuse.
+Before you polish a sentence, decide what you want the polish to buy. The best-measured rhetorical devices raise how much readers like a sentence, how well they remember it, or how true it seems. Few have been shown to raise how well readers understand it, and some raise belief while lowering understanding. So eloquence is a loan against the facts, and this handbook says when to take it.
 
 ## What eloquence is for
 
-Eloquence, as used here, is form that carries part of the meaning. A sentence can have it without ornament. Take a hypothetical: "The bridge was inspected on Monday and fell on Thursday" puts two dates in one line and lets the reader do the arithmetic. A sentence can have ornament without it: "In the tapestry of our infrastructure, Thursday tore a tragic thread" decorates the same collapse and loses the inspection. The test is subtraction. Restate the sentence flatly. If an idea disappears, the form was working. If only a feeling of importance disappears, it was not.
+Eloquence, as used here, is form that carries part of the meaning. A sentence can have it without ornament. Take a hypothetical: "The bridge was inspected on Monday and fell on Thursday" puts two dates in one line and lets the reader do the arithmetic. A sentence can have ornament without it: "In the tapestry of our infrastructure, Thursday tore a tragic thread" decorates the same collapse and loses the inspection. To test it, restate the sentence flatly. If an idea disappears, the form was working. If only a feeling of importance disappears, it was not.
 
 That definition is a *house preference*.
 
@@ -17,7 +17,7 @@ That definition is a *house preference*.
 
 The usual advice on emphasis is to put important words at the end of the sentence, in what Gopen and Swan call the stress position. They offer it as an expectation, not a rule {{C-10}}. We found no controlled test of it. The closest experiment points somewhere more useful.
 
-Baker and Wagner planted false facts in sentences and asked people to find them. When the falsehood sat in a subordinate clause that came first, readers caught it with a corrected probability of .69; in the main clause that followed, .80. That looks like a victory for the end of the sentence until you see the control. In compound sentences, where both halves are main clauses, detection was .78 in first position and .79 in second {{C-08}}. Rank mattered and position did not. Readers had taken in the subordinate facts, since they recognized them later just as well. They had simply not questioned them.
+Baker and Wagner planted false facts in sentences and asked people to find them. When the falsehood sat in a subordinate clause that came first, readers caught it with a corrected probability of .69; in the main clause that followed, .80. That looks like a win for the end of the sentence until you see the control. In compound sentences, where both halves are main clauses, detection was .78 in first position and .79 in second {{C-08}}. Rank mattered and position did not. Readers had taken in the subordinate facts, since they recognized them later just as well. They had not questioned them.
 
 The practical rule follows, with *human-causal* support for detecting false statements and only *conjecture* for emphasis in general: anything the reader ought to weigh, doubt, or act on goes in a main clause. That covers the caveat, the cost, the exception, and the number that makes you look bad. "Although error rates rose slightly, the rollout succeeded" is a grammatical way of asking not to be asked. The rule fails when everything is promoted, because a paragraph of nothing but main clauses has no hierarchy.
 
@@ -27,7 +27,7 @@ Ending on the new or weighty word remains a sensible default, on *practitioner* 
 
 Rhyme makes sayings seem truer. In one study, readers rated unfamiliar rhyming aphorisms 6.38 for accuracy on a nine-point scale and near-synonymous versions 5.15 and 5.33, though they found all of them equally easy to understand and none believed that rhyme signals truth {{C-02}}. Reversal does similar work: in three of four experiments, statements built on the pattern A-B-B-A were judged more accurate than paraphrases that broke it {{C-04}}.
 
-Can readers be warned out of it? In the first American study a caution weakened the effect {{C-01}}. In a Croatian study of 153 young adults the effect was small, and telling people to attend only to content did not remove it {{C-03}}. Disclosure is therefore an unreliable safeguard, and the duty falls on the writer.
+Can readers be warned out of it? In one American study a caution weakened the effect {{C-01}}. In a Croatian study of 153 young adults the effect was small, and telling people to attend only to content did not remove it {{C-03}}. The duty therefore falls on the writer.
 
 The effect also has a price. When researchers stripped rhyme, meter, and brevity from proverbs, the plainer versions were easier to comprehend, while the originals were judged more beautiful and more succinct. Readers preferred the original for persuasion only when all three features were present; one or two made it less likely to be chosen {{C-05}}.
 
@@ -45,9 +45,9 @@ This is bad news for the anecdotal opening. In a text meant to teach, open with 
 
 Claims about metaphor have shrunk with testing. A well-known set of experiments found that calling crime a beast or a virus changed the policies people chose. A follow-up with a neutral control ran four experiments, the last with 1,026 participants, and found no framing effect {{C-16}}. The original authors answered that opinion about one response option had shifted, and with updated coding found the effect again {{C-17}}. A result that depends on how one answer is classified is a poor foundation for policy communication.
 
-Across studies the average advantage of metaphorical over literal messages is small: r = .07 in one meta-analysis and .09 in the next {{C-13}} {{C-14}}. In political messages, metaphorical wording had almost no effect (d = 0.04), while an extended metaphorical concept had a modest one (d = 0.22) {{C-15}}. Metaphor did nothing measurable for the writer's perceived competence {{C-13}}, so do not reach for one to sound intelligent.
+Across studies the average advantage of metaphorical over literal messages is small: r = .07 in one meta-analysis and .09 in the next {{C-13}} {{C-14}}. In political messages, metaphorical wording had almost no effect (d = 0.04), while framing the whole issue through a metaphorical concept had a modest one (d = 0.22) {{C-15}}. Metaphor did nothing measurable for the writer's perceived competence {{C-13}}, so do not reach for one to sound intelligent.
 
-For explanation, one finding should make every teacher cautious. Among 90 sixth graders learning about climate change, those given an analogy became more overconfident about how well they understood {{C-18}}. An analogy should therefore map relations, say where it stops, and be followed by a question that the analogy alone cannot answer. If the literal account is already short and clear, use that.
+For explanation, one finding urges caution. Among 90 sixth graders learning about climate change, those given an analogy were more overconfident about their understanding {{C-18}}. An analogy should therefore map relations, say where it stops, and be followed by a question that the analogy alone cannot answer. If the literal account is already clear, use that.
 
 ## Plain words, unless the odd word is doing work
 
@@ -55,7 +55,7 @@ Needlessly long words made authors seem less intelligent in Oppenheimer's experi
 
 Yet strangeness has uses. In literary stories, passages dense in stylistic deviation were read more slowly and rated more striking and more moving, though once segment length and position were controlled the slowing was not significant in one of the four studies {{C-11}}. Whether readers come to value such style is less certain: a later set of studies found that appreciation on rereading tracked perceived comprehension, not the level of literariness {{C-12}}. Spend deviation where you want the reader to slow down, and nowhere else. *Human-observational* for literary fiction; *conjecture* for business prose.
 
-Being liked and being remembered can also pull apart. Slogans people like tend to be short, common, and abstract, while slogans people remember tend to be longer, rarer, and concrete {{D-13}}. Film lines that become famous combine unusual words with ordinary syntax and a meaning general enough to travel {{C-24}}. That portability is the danger. A line that applies anywhere has shed its conditions, so keep the operational statement beside it. Any name or tagline also needs a search and trademark review before commercial use; nothing here clears one.
+Liking and memory can also pull apart. Slogans people like tend to be short, common, and abstract, while slogans people remember tend to be longer, rarer, and concrete {{D-13}}. Film lines that become famous combine unusual words with ordinary syntax and a meaning general enough to travel {{C-24}}. That portability is the danger. A line that applies anywhere has shed its conditions, so keep the operational statement beside it. Any name or tagline also needs a search and trademark review before commercial use; nothing here clears one.
 
 ## Restraint and humor
 
@@ -81,7 +81,7 @@ These readings of public-domain texts show what the sentences do, not what reade
 
 ## Four techniques at four strengths
 
-All facts below are hypothetical, and each set keeps the same ones. Rank the versions before reading the notes.
+All facts below are hypothetical, and each set keeps the same ones. Rank them before reading the notes.
 
 ### Emphasis by clause
 
@@ -133,7 +133,7 @@ The excellent version separates the public fact from the human one and stops. Th
 
 ## Editing in the right order
 
-Edit for truth and argument first, then clause rank, then sound, because every later pass can disguise an earlier fault. Read the last draft aloud. In two experiments, proofreading aloud caught more errors than reading silently, and participants had not expected it to {{C-26}}. That is *human-causal* evidence for typos, grammar, and word choice. That it also exposes bad rhythm is *practitioner* belief, and it excludes writers for whom speech is not the easy channel.
+Edit for truth and argument first, then clause rank, then sound, because every later pass can disguise an earlier fault. Read the last draft aloud. In two experiments, proofreading aloud caught more errors than reading silently {{C-26}}. That is *human-causal* evidence for typos, grammar, and word choice. That it also exposes bad rhythm is *practitioner* belief, and it excludes writers for whom speech is not the easy channel.
 
 ## When eloquence should be refused
 

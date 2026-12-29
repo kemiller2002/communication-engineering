@@ -65,5 +65,9 @@ let main argv =
     | [ "headlines"; csv; outDir ] -> headlineCalibration csv outDir; 0
     | [ "calibrate"; packs; outDir ] -> Runs.calibration packs outDir; 0
     | [ "voice"; books; outDir ] -> Runs.voice books outDir; 0
-    | [ "qualifiers"; fixture; outDir ] -> Runs.qualifiers fixture outDir; 0
-    | _ -> eprintfn "usage: headlines CSV OUTDIR"; 2
+    | [ "qualifiers"; fixture; outDir ] -> Runs.qualifiers Qualifiers.targets fixture outDir; 0
+    | [ "qualifiers-hard"; fixture; outDir ] -> Runs.qualifiers Qualifiers.hardTargets fixture outDir; 0
+    | [ "conditions"; judges'; checker; packs; context; instructions; notes; patterns; outDir ] ->
+        Compare.conditions (List.ofArray (judges'.Split ',')) checker packs context instructions notes patterns outDir; 0
+    | [ "idea-style"; judges'; checker; topics; outDir ] -> Compare.ideaStyle (List.ofArray (judges'.Split ',')) checker topics outDir; 0
+    | _ -> eprintfn "usage: see README.md for the commands and their arguments"; 2

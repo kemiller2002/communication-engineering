@@ -19,6 +19,9 @@
     <Compile Include="Voice.fs" />
     <Compile Include="Qualifiers.fs" />
     <Compile Include="Runs.fs" />
+    <Compile Include="Conditions.fs" />
+    <Compile Include="IdeaStyle.fs" />
+    <Compile Include="Compare.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
 </Project>

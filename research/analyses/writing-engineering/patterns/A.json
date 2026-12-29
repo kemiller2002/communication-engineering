@@ -182,7 +182,7 @@
     ],
     "mechanism": "Naming what is missing turns a refusal into a request someone can answer.",
     "structure": "No draft; what was examined; which test failed; what material would change the answer; the smallest useful alternative.",
-    "example": "'I would not write this. The five runs do not show whether readers did better, and the title promises that they did. With ten readers per version I could. Meanwhile, here is a 60-word note on what we saw.'",
+    "example": "'I would not write this. The five runs do not show whether readers did better, and the title promises that they did. A test with real readers would tell us. Meanwhile, here is a 60-word note on what we saw.'",
     "counterexample": "A 900-word article on 'why communication matters.'",
     "failure_conditions": "Fails when the reader needs a routine notice, which owes accuracy and not originality.",
     "evidence": [

@@ -61,7 +61,7 @@
       "G-09"
     ],
     "contradictory_note": "Some high-knowledge readers learned more at a deeper level when links were missing.",
-    "maturity": "human-causal",
+    "maturity": "conjecture",
     "outcome_measures": [
       "bridging-inference score",
       "time to decision",
@@ -70,7 +70,7 @@
     "dependencies": [
       "Reader knowledge measured, not assumed"
     ],
-    "validation": "Two by two test with working professionals: background kept or cut, relations kept or cut. Kill if relations make no difference to inference scores. The grade rests on students, so treat professional use as conjecture until then."
+    "validation": "Two by two test with working professionals: background kept or cut, relations kept or cut. Kill if relations make no difference to inference scores. Randomized evidence exists for students; use with professionals is an extension, hence the grade."
   },
   {
     "key": "G-P3",
@@ -133,7 +133,7 @@
       "G-03"
     ],
     "contradictory_note": "Narrative is remembered well, so a story that carries the causal point should be in the main text.",
-    "maturity": "human-causal",
+    "maturity": "conjecture",
     "outcome_measures": [
       "transfer question on the main mechanism",
       "recall of the aside",
@@ -165,7 +165,7 @@
     ],
     "contradictory_evidence": [],
     "contradictory_note": "Metacomprehension accuracy is within readers across texts; averaged ratings may still rank drafts usefully.",
-    "maturity": "human-causal",
+    "maturity": "human-observational",
     "outcome_measures": [
       "case accuracy",
       "accuracy of retelling against a fixed key",

@@ -1,0 +1,196 @@
+[
+  {
+    "key": "J-P1",
+    "name": "Bind the limit to the claim",
+    "purpose": "Keep a finding true when it is excerpted.",
+    "problem": "Limits written in a separate section are lost when a reader skims or a tool extracts one paragraph.",
+    "audience": "Any reader who may see only part of the text, human or agent.",
+    "genres": [
+      "research report",
+      "technical documentation",
+      "executive summary",
+      "evidence record"
+    ],
+    "mechanism": "The limit that changes the reader's decision shares a sentence with the claim, so nothing can quote one without the other. Remaining limits stay in their own section.",
+    "structure": "Decision, then result with its condition, in one sentence. Secondary limits follow or are linked.",
+    "example": "Agents given packages solved 32 of 32 tasks on a synthetic benchmark built by the compiler's author.",
+    "counterexample": "Packages raise success to 100%. (Limitations, page 9: the benchmark is synthetic.)",
+    "failure_conditions": "Fails when every limit is treated as decisive: the sentence becomes unreadable and the reader cannot tell which limit matters. More than one or two per claim means the claim is too broad.",
+    "evidence": [
+      "J-07",
+      "J-09",
+      "J-11",
+      "J-27"
+    ],
+    "contradictory_evidence": [
+      "J-10"
+    ],
+    "contradictory_note": "The randomized trial shows a caveat in the source is often not carried by the next writer.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "share of excerpts that keep the limit",
+      "reader's stated scope of the finding"
+    ],
+    "dependencies": [],
+    "validation": "Give readers and agents the same report with the limit bound or in a separate section, then ask where the finding applies. Kill the pattern if the scope answers do not differ."
+  },
+  {
+    "key": "J-P2",
+    "name": "Detail ladder",
+    "purpose": "Publish one fact set at several lengths without changing its meaning.",
+    "problem": "Each short version is rewritten from the last one and drifts toward certainty.",
+    "audience": "Teams that need a sentence, a paragraph and a reference for the same finding.",
+    "genres": [
+      "research report",
+      "product documentation",
+      "executive brief"
+    ],
+    "mechanism": "Every rung is written from the source, and a table records each fact as retained, linked or omitted. A rung may drop a claim, but not a claim's limit while keeping the claim.",
+    "structure": "Fact table first, then the longest rung, then shorter ones, each from the table.",
+    "example": "The knowledge-store ladder in INFORMATION-DENSITY-HANDBOOK.md.",
+    "counterexample": "Asking a model to shorten its own previous summary twice more.",
+    "failure_conditions": "Not worth it for facts used once, or when the rungs have different owners who will not maintain the table.",
+    "evidence": [
+      "J-07",
+      "J-08",
+      "J-26"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "No study found tested a retained-or-omitted table on readers.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "qualifiers lost per rung",
+      "agreement between rungs on a fixed question set"
+    ],
+    "dependencies": [
+      "J-P1"
+    ],
+    "validation": "Blind raters answer the same scope questions from ladder rungs and from ordinary summaries of equal length."
+  },
+  {
+    "key": "J-P3",
+    "name": "Space the point, drop the detail",
+    "purpose": "Help a person keep the main idea.",
+    "problem": "Writers restate a point in adjacent sentences, where repetition is least useful, and bury it in detail.",
+    "audience": "Human readers who must remember a small number of points later.",
+    "genres": [
+      "training",
+      "briefing",
+      "long-form essay"
+    ],
+    "mechanism": "A return to the main point after intervening material acts as spaced rereading; side detail competes for attention.",
+    "structure": "State the point, develop it, return to it later in a form that adds a consequence. Move detail to a reference.",
+    "example": "Opening: 'Adopt packages as advice, not as a gate.' Three sections later: 'Because nobody has tried them on real work, the gate waits for that trial.'",
+    "counterexample": "'Packages are advisory. They should not be a gate. In other words, treat them as advice.'",
+    "failure_conditions": "Not for lookup material, nor for text delivered to an agent, where a second statement is a second place to drift. Not when the detail is what the reader must learn.",
+    "evidence": [
+      "J-01"
+    ],
+    "contradictory_evidence": [
+      "J-02",
+      "J-12"
+    ],
+    "contradictory_note": "Explicit help and summary can reduce deep understanding or later use for some readers. The cited experiment concerns textbook material, so use in briefings is an extension.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "delayed recall of main points",
+      "delayed application to a new case"
+    ],
+    "dependencies": [],
+    "validation": "Compare adjacent restatement, spaced return and no restatement at equal length, with a one-week test."
+  },
+  {
+    "key": "J-P4",
+    "name": "One owner, many views",
+    "purpose": "Serve two audiences without two sources of truth.",
+    "problem": "A machine copy and a human copy of the same fact diverge.",
+    "audience": "Maintainers of documentation read by people and agents.",
+    "genres": [
+      "technical documentation",
+      "governance",
+      "knowledge base"
+    ],
+    "mechanism": "A fact is stated in one record; other pages link to it or are generated from it and carry its revision.",
+    "structure": "Record with an ID; views that name the ID and the revision; a check that fails when a revision moves.",
+    "example": "A quick reference row that ends 'from compiler-results.md at 8305b8b'.",
+    "counterexample": "An llms.txt file maintained by hand beside the documentation it summarizes.",
+    "failure_conditions": "Costs more than it saves in a small repository with one maintainer. Breaks down when a view needs reasoning the record does not contain.",
+    "evidence": [
+      "J-23",
+      "J-22",
+      "J-25"
+    ],
+    "contradictory_evidence": [
+      "J-20"
+    ],
+    "contradictory_note": "One study associates agent files with faster runs, so a hand-written view can still earn its place.",
+    "maturity": "model-judged",
+    "outcome_measures": [
+      "stale statements found per audit",
+      "time to update a changed fact"
+    ],
+    "dependencies": [],
+    "validation": "Change ten facts in a test corpus and count the views left stale under each arrangement."
+  },
+  {
+    "key": "J-P5",
+    "name": "Declare the gap",
+    "purpose": "Stop a reader from filling silence with a guess.",
+    "problem": "Missing information looks the same as information that does not exist.",
+    "audience": "People and agents acting on procedures or research.",
+    "genres": [
+      "technical documentation",
+      "research report",
+      "API reference"
+    ],
+    "mechanism": "An explicit unknown, with what was tried, gives the reader a reason to stop or ask.",
+    "structure": "Name the missing item, say what was checked, say who can supply it.",
+    "example": "'Rate limits: not known. The service returned no limit header in our test. Ask the platform team before running a batch.'",
+    "counterexample": "Leaving the rate-limit section out.",
+    "failure_conditions": "Becomes noise when it lists everything nobody has studied. Declare only gaps that a reader's next step would hit.",
+    "evidence": [
+      "J-23"
+    ],
+    "contradictory_evidence": [],
+    "contradictory_note": "The cited experiment showed the cost of undeclared gaps; it did not test declared ones.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "wrong actions taken at the gap",
+      "calls or minutes spent before stopping"
+    ],
+    "dependencies": [],
+    "validation": "Add a declared-gap arm to a missing-step experiment and compare cost and false success reports."
+  },
+  {
+    "key": "J-P6",
+    "name": "Section that survives alone",
+    "purpose": "Make a section usable when it is reached by search or retrieved as a fragment.",
+    "problem": "Pronouns, 'as above' and vague headings fail outside the page.",
+    "audience": "Human searchers and retrieval systems.",
+    "genres": [
+      "technical documentation",
+      "knowledge base",
+      "handbook"
+    ],
+    "mechanism": "An informative heading and a first sentence that names its subject carry the context that the page would have supplied.",
+    "structure": "Heading states the subject and condition; first sentence names the subject; the rest may rely on the section only.",
+    "example": "'Timeouts when the export exceeds 10,000 rows' followed by 'An export of more than 10,000 rows is split into batches.' (hypothetical product)",
+    "counterexample": "'Limitations' followed by 'It also fails in this case.'",
+    "failure_conditions": "Hurts an essay or argument read in order, where re-establishing the subject each time is filler.",
+    "evidence": [
+      "J-24",
+      "J-04"
+    ],
+    "contradictory_evidence": [
+      "J-13"
+    ],
+    "contradictory_note": "Retrieval gains from headings are small, and models did better on shuffled than coherent long inputs.",
+    "maturity": "model-judged",
+    "outcome_measures": [
+      "retrieval rank of the right section",
+      "time to answer from a search landing"
+    ],
+    "dependencies": [],
+    "validation": "Rewrite ten sections of one manual to this rule and compare both retrieval rank and human time to answer."
+  }
+]

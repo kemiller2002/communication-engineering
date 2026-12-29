@@ -140,13 +140,13 @@ let voice (gutenbergDir: string) outDir =
 
 // ---- EX-W5 ----------------------------------------------------------------------------------------------------
 
-let qualifiers (fixture: string) outDir =
+let qualifiers targets (fixture: string) outDir =
     let docs = File.ReadAllText fixture |> Json.tryParse |> Option.get |> Qualifiers.parse
     let cells =
         [ for m in judges do
             for placement in [ Qualifiers.Adjacent; Qualifiers.EndSection ] do
                 for rule, build in [ "plain", Qualifiers.plain; "ledger", Qualifiers.ledger ] do
-                    for tName, target in Qualifiers.targets do
+                    for tName, target in targets do
                         for d in docs do
                             for rep in 1..2 ->
                                 (m, placement, rule, tName, d), request $"w5|{placement}|{rule}|{tName}|{d.Id}|{rep}" m Packs.writerSystem (build target d (Qualifiers.render placement d)) ]
@@ -169,7 +169,7 @@ let qualifiers (fixture: string) outDir =
         [ for m in judges do
             for p in [ Qualifiers.Adjacent; Qualifiers.EndSection ] do
                 for r in [ "plain"; "ledger" ] do
-                    for t, _ in Qualifiers.targets do
+                    for t, _ in targets do
                         cell
                             (fun (a, b, c, d, _, _, _) -> a = m && b = p && c = r && d = t)
                             [ "model", Json.str m; "placement", Json.str (string p); "rule", Json.str r; "target", Json.str t ] ]

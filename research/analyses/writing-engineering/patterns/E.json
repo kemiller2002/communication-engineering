@@ -1,0 +1,248 @@
+[
+  {
+    "key": "E-P1",
+    "name": "Step with a visible finish",
+    "purpose": "Let a reader complete an unfamiliar procedure and know that it worked.",
+    "problem": "Procedures say what to do and not what should then be true, so readers continue past a failure.",
+    "audience": "First-time or occasional users",
+    "genres": [
+      "how-to guide",
+      "quick start",
+      "operating procedure"
+    ],
+    "mechanism": "A checkable result after the risky step lets the reader catch an error where it happened.",
+    "structure": "What you need; one action per step; what you should now see; what to do if you see something else.",
+    "example": "\"Run `node check-pregens.mjs`. The last line starts with PASS. If it starts with FAIL, each line under it names a character and the rule that was broken.\"",
+    "counterexample": "\"Run the script to validate the data.\"",
+    "failure_conditions": "Adds clutter where every step already gives unmistakable feedback, and misleads when the described result is out of date.",
+    "evidence": [
+      "E-01",
+      "E-02",
+      "E-12"
+    ],
+    "contradictory_evidence": [
+      "E-17"
+    ],
+    "contradictory_note": "A sound checklist, issued by mandate, showed no significant gain, so the pattern still depends on use.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "unassisted completion",
+      "critical errors",
+      "errors the reader caught alone"
+    ],
+    "dependencies": [
+      "a verified run of the procedure"
+    ],
+    "validation": "Randomize readers to the same procedure with and without the results. Kill it if unnoticed failures do not fall."
+  },
+  {
+    "key": "E-P2",
+    "name": "Reason that predicts a step",
+    "purpose": "Decide which background belongs in a procedure.",
+    "problem": "Background is added because it is true, and it makes the task feel harder.",
+    "audience": "Readers who will meet variants of the task",
+    "genres": [
+      "how-to guide",
+      "manual",
+      "explanation"
+    ],
+    "mechanism": "Knowledge of how parts connect lets a reader infer a step they forgot. Other knowledge has to be carried for nothing.",
+    "structure": "Write the step. Ask what the reader could work out from the explanation. Keep the explanation if the answer is a step or a recovery. Otherwise move it.",
+    "example": "\"The checker reads the dice model from another folder, so run it inside the full repository.\" The reader can now diagnose a missing-module error.",
+    "counterexample": "\"The checker is written in modern JavaScript and was designed for reliability.\"",
+    "failure_conditions": "Fails in emergencies and for one-time tasks, where even a good reason costs time.",
+    "evidence": [
+      "E-04",
+      "E-05"
+    ],
+    "contradictory_evidence": [
+      "E-06"
+    ],
+    "contradictory_note": "System information raised load and lowered confidence, with little performance gain, on a fictitious machine.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "completion when a step is missing",
+      "transfer to a variant",
+      "reading time"
+    ],
+    "dependencies": [
+      "a mechanism the writer understands"
+    ],
+    "validation": "Remove one step from both versions. Kill it if readers with the reason recover it no more often."
+  },
+  {
+    "key": "E-P3",
+    "name": "Warning at the hand",
+    "purpose": "Get a precaution read and followed.",
+    "problem": "Warnings collected at the front are skipped.",
+    "audience": "Anyone doing a task with one dangerous moment",
+    "genres": [
+      "how-to guide",
+      "product label",
+      "operating procedure"
+    ],
+    "mechanism": "The reader is already attending to the step, and the precaution is worded as part of it.",
+    "structure": "Precaution as an action, then the step it protects, then the consequence in a clause. Any block required by law stays as well.",
+    "example": "Hypothetical: \"4. Close the gas valve. Then loosen the fitting. If you smell gas, stop and leave the room.\"",
+    "counterexample": "A front page headed \"Important safety information\" with fourteen bullets, and a step 4 that says \"Loosen the fitting.\"",
+    "failure_conditions": "Fails when the danger begins before step 1, or when every step carries a warning.",
+    "evidence": [
+      "E-16"
+    ],
+    "contradictory_evidence": [
+      "E-17"
+    ],
+    "contradictory_note": "The human-causal grade covers that one product only; other tasks are an extension. A 2023 review cited there found little proof of warning design changing real-world compliance.",
+    "maturity": "human-causal",
+    "outcome_measures": [
+      "precaution performed",
+      "reading of the precaution"
+    ],
+    "dependencies": [
+      "a hazard analysis by someone qualified"
+    ],
+    "validation": "Observe the protected action, not recall. Kill it if placement makes no difference on a second product."
+  },
+  {
+    "key": "E-P4",
+    "name": "Exception beside its rule",
+    "purpose": "State a rule with an exception so that the person holding it can apply both.",
+    "problem": "The rule sits in one file and its exception in another, so two careful readers rule differently.",
+    "audience": "Players, administrators, anyone who applies a rule under time pressure",
+    "genres": [
+      "rulebook",
+      "policy",
+      "specification",
+      "game card"
+    ],
+    "mechanism": "The reader looks up one place and stops. An exception anywhere else is not an exception for that reader.",
+    "structure": "The rule in one sentence. The boundary as a test the reader can apply. The other case, stated in full.",
+    "example": "See the rewritten card in RULEBOOK-WRITING-PLAYBOOK.md, built from two existing Aevor passages.",
+    "counterexample": "A card that says one thing, with a page that only the game master reads saying \"whatever the card says.\"",
+    "failure_conditions": "Fails when exceptions outnumber cases. Use a table or change the rule.",
+    "evidence": [
+      "E-28",
+      "E-25",
+      "E-18"
+    ],
+    "contradictory_evidence": [
+      "E-28"
+    ],
+    "contradictory_note": "The simulated tables also forgot clear rules, so placement alone does not secure use.",
+    "maturity": "model-judged",
+    "outcome_measures": [
+      "same ruling from separate readers",
+      "time to rule",
+      "rules questions asked aloud"
+    ],
+    "dependencies": [
+      "one owner for each rule"
+    ],
+    "validation": "Give two groups the split and the joined text and five planted situations. Kill it if rulings agree equally."
+  },
+  {
+    "key": "E-P5",
+    "name": "Size in place of an adverb",
+    "purpose": "Make a limit apply the same way whoever reads it.",
+    "problem": "Words such as small, briefly and near send each reader to their own scale.",
+    "audience": "Referees, reviewers and operators",
+    "genres": [
+      "rulebook",
+      "policy",
+      "specification"
+    ],
+    "mechanism": "A stated number, reach or duration can be checked. An adverb has to be interpreted.",
+    "structure": "Name the dimension, give the bound, then give one case on each side of it.",
+    "example": "Aevor: \"one person, or one thing you could hold in your hands, within arm's reach.\"",
+    "counterexample": "\"It works only in a small way.\"",
+    "failure_conditions": "Fails when the bound is arbitrary and people will rightly argue with it, or when judgment is the point.",
+    "evidence": [
+      "E-29",
+      "E-19"
+    ],
+    "contradictory_evidence": [
+      "E-29"
+    ],
+    "contradictory_note": "A redraft in the same test made agreement worse, so a number does not guarantee agreement.",
+    "maturity": "model-judged",
+    "outcome_measures": [
+      "agreement between independent readers",
+      "confidence"
+    ],
+    "dependencies": [
+      "authority to set the bound"
+    ],
+    "validation": "Repeat with people from different tables. Kill it if spread does not narrow."
+  },
+  {
+    "key": "E-P6",
+    "name": "Four-way sentence sort",
+    "purpose": "Keep atmosphere from being read as a rule, and rules from hiding in atmosphere.",
+    "problem": "A vivid sentence and a binding one share a paragraph and a voice.",
+    "audience": "Rulebook and product writers",
+    "genres": [
+      "rulebook",
+      "world description",
+      "manual"
+    ],
+    "mechanism": "Sorting forces the writer to decide what each sentence does before choosing its look and place.",
+    "structure": "Mark every sentence binding, advice, flavor or in-world evidence. Give each its own place and one stated signal. Check in-world text for claims a reader will act on.",
+    "example": "\"It does not come back after a fight\" is binding. \"It is your character's determination\" is flavor.",
+    "counterexample": "An atmospheric line that is also the only notice of a real penalty.",
+    "failure_conditions": "Overdone in a short friendly game, where labels read like a contract.",
+    "evidence": [
+      "E-27",
+      "E-13",
+      "E-28"
+    ],
+    "contradictory_evidence": [
+      "E-27"
+    ],
+    "contradictory_note": "Even the model convention gives italics more than one meaning. No source tested whether players confuse the two.",
+    "maturity": "practitioner",
+    "outcome_measures": [
+      "rule questions answered from flavor text",
+      "rules missed inside flavor"
+    ],
+    "dependencies": [
+      "a stated precedence order"
+    ],
+    "validation": "Plant one binding line in atmosphere and one flavor line among rules. Kill it if unlabeled text does as well."
+  },
+  {
+    "key": "E-P7",
+    "name": "Skippable scaffolding",
+    "purpose": "Serve novices and experts from one document.",
+    "problem": "One averaged explanation is too thin for beginners and in the way of experts.",
+    "audience": "Mixed-expertise readers",
+    "genres": [
+      "API guide",
+      "manual",
+      "rulebook"
+    ],
+    "mechanism": "Guidance helps those without prior knowledge and hinders those with it, so each needs to be able to leave.",
+    "structure": "Complete reference entry first or linked; a worked first use beside it; explanation behind a heading that says what question it answers.",
+    "example": "Hypothetical: a page whose first screen is the finished command, with \"First time? Do this example\" linked next to it.",
+    "counterexample": "A tutorial whose only statement of the limit is in paragraph nine.",
+    "failure_conditions": "Fails when layers drift apart, or when readers misjudge their own level.",
+    "evidence": [
+      "E-08",
+      "E-07",
+      "E-23"
+    ],
+    "contradictory_evidence": [
+      "E-14"
+    ],
+    "contradictory_note": "In segmenting studies, readers with high prior knowledge gained more in retention, against the simple novice-only story.",
+    "maturity": "conjecture",
+    "outcome_measures": [
+      "time to correct answer by expertise",
+      "first-use completion",
+      "contradictions between layers"
+    ],
+    "dependencies": [
+      "one source for shared facts"
+    ],
+    "validation": "The three-arm test in HY-COMM-2026-CFF5. Kill it if one good layer does as well."
+  }
+]
