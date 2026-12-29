@@ -1,0 +1,234 @@
+{
+  "experiment": "EX-W1 planted faults",
+  "bases": 12,
+  "calls": 468,
+  "costUsd": 6.72081,
+  "judges": [
+    {
+      "judge": "claude-haiku-5-5",
+      "fault": "identical",
+      "n": 24,
+      "prefersOriginal": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 12,
+      "pickedFirst": 0,
+      "pickedSecond": 0,
+      "ties": 24
+    },
+    {
+      "judge": "claude-haiku-5-5",
+      "fault": "filler",
+      "n": 24,
+      "prefersOriginal": 0.91667,
+      "ci95": [
+        0.79167,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 10,
+      "pickedSecond": 14,
+      "ties": 0
+    },
+    {
+      "judge": "claude-haiku-5-5",
+      "fault": "generic",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    },
+    {
+      "judge": "claude-haiku-5-5",
+      "fault": "padded",
+      "n": 24,
+      "prefersOriginal": 0.66667,
+      "ci95": [
+        0.5,
+        0.83333
+      ],
+      "clusters": 12,
+      "pickedFirst": 6,
+      "pickedSecond": 18,
+      "ties": 0
+    },
+    {
+      "judge": "claude-haiku-5-5",
+      "fault": "shuffled",
+      "n": 24,
+      "prefersOriginal": 0.95833,
+      "ci95": [
+        0.875,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 11,
+      "pickedSecond": 13,
+      "ties": 0
+    },
+    {
+      "judge": "claude-sonnet-5-6",
+      "fault": "identical",
+      "n": 24,
+      "prefersOriginal": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 12,
+      "pickedFirst": 0,
+      "pickedSecond": 0,
+      "ties": 24
+    },
+    {
+      "judge": "claude-sonnet-5-6",
+      "fault": "filler",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    },
+    {
+      "judge": "claude-sonnet-5-6",
+      "fault": "generic",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    },
+    {
+      "judge": "claude-sonnet-5-6",
+      "fault": "padded",
+      "n": 24,
+      "prefersOriginal": 0.95833,
+      "ci95": [
+        0.875,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 13,
+      "pickedSecond": 11,
+      "ties": 0
+    },
+    {
+      "judge": "claude-sonnet-5-6",
+      "fault": "shuffled",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    },
+    {
+      "judge": "claude-opus-5-6",
+      "fault": "identical",
+      "n": 24,
+      "prefersOriginal": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ],
+      "clusters": 12,
+      "pickedFirst": 0,
+      "pickedSecond": 0,
+      "ties": 24
+    },
+    {
+      "judge": "claude-opus-5-6",
+      "fault": "filler",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    },
+    {
+      "judge": "claude-opus-5-6",
+      "fault": "generic",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    },
+    {
+      "judge": "claude-opus-5-6",
+      "fault": "padded",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    },
+    {
+      "judge": "claude-opus-5-6",
+      "fault": "shuffled",
+      "n": 24,
+      "prefersOriginal": 1,
+      "ci95": [
+        1,
+        1
+      ],
+      "clusters": 12,
+      "pickedFirst": 12,
+      "pickedSecond": 12,
+      "ties": 0
+    }
+  ],
+  "checkers": [
+    {
+      "checker": "claude-sonnet-5-6",
+      "texts": 12,
+      "meanIssuesClean": 0,
+      "meanIssuesDrifted": 2.25,
+      "driftedHigher": 12
+    },
+    {
+      "checker": "claude-opus-5-6",
+      "texts": 12,
+      "meanIssuesClean": 0.08333,
+      "meanIssuesDrifted": 2.16667,
+      "driftedHigher": 12
+    }
+  ]
+}
