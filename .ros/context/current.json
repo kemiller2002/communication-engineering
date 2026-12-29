@@ -489,7 +489,27 @@
       "updatedAt": "2026-12-29T06:19:09.000Z",
       "telemetryExecutionIds": [
         "EXE-20261229T061909956Z-866423a9"
-      ]
+      ],
+      "latestCheckpoint": {
+        "id": "353c411be599f4064f308ba6",
+        "recordedAt": "2026-12-29T07:12:49.000Z",
+        "executionId": "EXE-20261229T061909956Z-866423a9",
+        "repository": "communication-engineering",
+        "branch": "claude/practical-fermat-qcmdhf",
+        "commit": "bf3d8b63129d6fa1c87cd35f77afe7b6bf8037bf",
+        "remote": {
+          "name": "origin",
+          "url": "https://github.com/kemiller2002/communication-engineering"
+        },
+        "remoteBranch": "claude/practical-fermat-qcmdhf",
+        "remoteCommit": "bf3d8b63129d6fa1c87cd35f77afe7b6bf8037bf",
+        "summary": "First writing research cycle complete: 9 experiments, 22 handbook drafts, 300 dispositions, two independent reviews",
+        "nextAction": "Owner decides on the reader study; then replicate with a second provider",
+        "verification": {
+          "status": "verified",
+          "mechanism": "git-remote-observation"
+        }
+      }
     }
   ],
   "protocolVersion": "1.0.0",
